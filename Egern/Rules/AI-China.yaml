@@ -126,6 +126,17 @@ domain_suffix_set:
 - zhiexa.com
 - zhipuai.cn
 - zhipucn.com
+
+# Added 2026-11-30 from VPSDance/ai-proxy-rules
+- modelscope.cn
+- modelscope.com
+- moonshot.ai
+- ppio.cn
+- ppio.com
+- qoder.cn
+- qoder.com.cn
+- siliconflow.cn
+- stepfun.com
 domain_set:
 - chat.gecko-pas.com
 - api.moonshot.cn
@@ -135,3 +146,9 @@ domain_set:
 - token-plan-cn.xiaomimimo.com
 - api.minimaxi.com
 - yiyan.baidu.com
+
+# Added 2026-11-30 from VPSDance/ai-proxy-rules
+- api.hunyuan.cloud.tencent.com
+- ernie.baidu.com
+- hunyuan.tencentcloudapi.com
+- qianfan.baidubce.com

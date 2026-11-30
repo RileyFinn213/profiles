@@ -138,3 +138,18 @@ host-suffix, z.ai, proxy
 host-suffix, zhiexa.com, proxy
 host-suffix, zhipuai.cn, proxy
 host-suffix, zhipucn.com, proxy
+
+# Added 2026-11-30 from VPSDance/ai-proxy-rules
+host, api.hunyuan.cloud.tencent.com, proxy
+host, ernie.baidu.com, proxy
+host, hunyuan.tencentcloudapi.com, proxy
+host, qianfan.baidubce.com, proxy
+host-suffix, modelscope.cn, proxy
+host-suffix, modelscope.com, proxy
+host-suffix, moonshot.ai, proxy
+host-suffix, ppio.cn, proxy
+host-suffix, ppio.com, proxy
+host-suffix, qoder.cn, proxy
+host-suffix, qoder.com.cn, proxy
+host-suffix, siliconflow.cn, proxy
+host-suffix, stepfun.com, proxy
