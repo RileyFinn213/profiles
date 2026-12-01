@@ -19,19 +19,30 @@ DOMAIN,www.7sefun.top
 DOMAIN,api.changzhang.tv
 # 片库
 DOMAIN,4k03.pianku.online
-# 咸鱼 Rex
+# 咸鱼
 DOMAIN,qqq.qhome2027.pro
-# Direct IP observations. These can change or be shared with other apps.
-# 追剧达人 Rex
+
+# 动漫/影视相关站点
+DOMAIN-SUFFIX,ani.girigirilove.com
+DOMAIN-SUFFIX,anime1.me
+DOMAIN-SUFFIX,api.xifanacg.com
+DOMAIN-SUFFIX,tv.yydsys.cc
+DOMAIN-SUFFIX,tv.214521.xyz
+DOMAIN-SUFFIX,tvpanpan.site
+DOMAIN-SUFFIX,mmpanpan.site
+DOMAIN-SUFFIX,lmentor.dpdns.org
+DOMAIN-SUFFIX,xsz102.com
+DOMAIN-SUFFIX,jugaoqing.com
+DOMAIN-SUFFIX,tuxianimg.com
+
+# Direct IP observations
+# 追剧达人
 IP-CIDR,23.224.44.130/32,no-resolve
-# 小黄人 Rex
+# 小黄人
 IP-CIDR,110.42.3.227/32,no-resolve
-# 粉猪 Rex
+# 粉猪
 IP-CIDR,198.16.60.3/32,no-resolve
-# 蒙太奇 Rex
+# 蒙太奇
 IP-CIDR,23.225.14.70/32,no-resolve
-# Diagnostic observations only: search failed or timed out, not active rules.
-# 稀饭动漫: api.xifanacg.com
-# 皮库 Rex: 43.248.128.122, xmino.oss-cn-beijing.aliyuncs.com
-# 小柿子 Rex: b7816625c.xsz102.com
-# 剧下饭 Rex: manian.jugaoqing.com
+# 皮库（来自截图）
+IP-CIDR,43.248.128.122/32,no-resolve
