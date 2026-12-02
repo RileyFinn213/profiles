@@ -1,3 +1,9 @@
 # Source: Surge/Rules/Emby.list
 # Synced from this repository; preserve upstream attribution and usage terms.
 no_resolve: true
+ip_cidr_set:
+- 23.224.44.130/32
+- 110.42.3.227/32
+- 198.16.60.3/32
+- 23.225.14.70/32
+- 43.248.128.122/32

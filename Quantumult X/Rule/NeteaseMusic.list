@@ -29,3 +29,4 @@ ip-cidr, 39.105.175.128/32, proxy
 ip-cidr, 59.111.128.0/17, proxy
 ip-cidr, 59.111.19.33/32, proxy
 ip-cidr, 59.111.21.14/31, proxy
+host-suffix, yunxinfw.com, proxy

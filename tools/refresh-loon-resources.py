@@ -1,3 +1,4 @@
+from reject_ad import excluded
 from pathlib import Path
 import json,subprocess,concurrent.futures
 ROOT=Path(__file__).resolve().parents[1]
@@ -8,6 +9,7 @@ def convert(item):
  for line in p.stdout.splitlines():
   line=line.strip()
   if not line or line.startswith(('#',';','//')):continue
+  if item['filename']=='rejectAd.list' and excluded(line):continue
   if ',' not in line:line='DOMAIN-SUFFIX,'+line[1:] if line.startswith('.') else 'DOMAIN,'+line
   if item['no_resolve'] and line.split(',')[0] in ['IP-CIDR','IP-CIDR6','IP-ASN','GEOIP'] and 'no-resolve' not in line.split(','):line+=',no-resolve'
   rules.append(line)

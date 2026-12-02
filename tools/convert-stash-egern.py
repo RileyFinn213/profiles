@@ -1,3 +1,4 @@
+from reject_ad import excluded
 import json,re,yaml,urllib.request,concurrent.futures
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
@@ -52,6 +53,7 @@ def one(item,data):
  for num,line in enumerate(data.splitlines(),1):
   x=line.split(' //',1)[0].strip()
   if not x or x.startswith(('#',';','//')):continue
+  if item['name']=='rejectAd' and excluded(x):continue
   before+=1
   if item.get('domainset'):x='DOMAIN-SUFFIX,'+x[1:] if x.startswith('.') else 'DOMAIN,'+x
   a=split_top(x);typ=a[0]

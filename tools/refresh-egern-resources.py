@@ -1,3 +1,4 @@
+from reject_ad import excluded
 from pathlib import Path
 import yaml,json,urllib.request,concurrent.futures
 ROOT=Path(__file__).resolve().parents[1]
@@ -38,6 +39,7 @@ def generate(item):
  for num,line in enumerate(text.splitlines(),1):
   line=line.strip()
   if not line or line.startswith(('#',';','//')):continue
+  if name=='rejectAd' and excluded(line):continue
   obj=parse_expr(line);typ=next(iter(obj));v=obj[typ]
   dest=nr if v.get('no_resolve') and typ in ['ip_cidr','ip_cidr6','asn','geoip'] else normal
   dest.setdefault(typ+'_set',[]).append(v['match']);count+=1

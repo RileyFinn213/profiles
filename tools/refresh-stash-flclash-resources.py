@@ -1,3 +1,4 @@
+from reject_ad import excluded
 from pathlib import Path
 import subprocess,json,yaml,re,concurrent.futures
 ROOT=Path(__file__).resolve().parents[1]
@@ -9,6 +10,7 @@ def fetch(item):
  for line in p.stdout.splitlines():
   line=line.strip()
   if not line or line.startswith(('#',';','//')):continue
+  if name=='rejectAd' and excluded(line):continue
   if ',' not in line:line='DOMAIN-SUFFIX,'+line[1:] if line.startswith('.') else 'DOMAIN,'+line
   rules.append(line)
  assert rules,name
