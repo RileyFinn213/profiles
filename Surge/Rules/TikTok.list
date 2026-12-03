@@ -1,8 +1,5 @@
-# TikTok.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/TikTok.list
-# Source: Rabbit-Spec/Surge/Rules/TikTok.list
-# Preserve upstream attribution and usage requirements.
+# 用途：TikTok 分流
+# 相关域名：tiktok.com、tiktokv.com、musical.ly、byteoversea.com 等
 DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiktokv.com
 DOMAIN-SUFFIX,musical.ly

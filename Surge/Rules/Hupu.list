@@ -1,7 +1,5 @@
-# Hupu.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/Hupu.list
-# Preserve upstream attribution and usage requirements.
+# 用途：虎扑分流
+# 相关域名：hupu.com、hoopchina.com、shihuo.cn 等
 DOMAIN-KEYWORD,hupu
 DOMAIN-SUFFIX,hoopchina.com
 DOMAIN-SUFFIX,kanqiu.com
@@ -9,8 +7,6 @@ DOMAIN-SUFFIX,hpstatic.cn
 DOMAIN-SUFFIX,hupustatic.com
 DOMAIN-SUFFIX,shihuo.cn
 DOMAIN-SUFFIX,shihuoapi.com
-
-# MagicRule 域名补充
 DOMAIN-SUFFIX,hoopchina.com.cn
 DOMAIN-SUFFIX,hupu.com
 DOMAIN-SUFFIX,hupucdn.com

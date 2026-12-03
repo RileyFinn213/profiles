@@ -1,7 +1,5 @@
-# SubStore.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/SubStore.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Sub-Store 本地服务直连
+# 覆盖范围：localhost、.local 及局域网 IP
 DOMAIN-SUFFIX,local
 DOMAIN,localhost
 DOMAIN-KEYWORD,sub-store

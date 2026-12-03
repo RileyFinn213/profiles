@@ -1,67 +1,24 @@
-#!name=广告拦截合集-规则
-#!desc=(F)针对部分APP和小程序广告进行拦截，某些APP要清除缓存或者重新安装APP，拦截广告才会生效！可以配置到规则或者插件
-#!author=奶思
-#!homepage=https://github.com/fmz200/wool_scripts
-#!icon=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/gif/naisi-01.gif
-#!raw-url=https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/rejectAd.list
-#!tg-channel=https://t.me/inaisi
-#!tag = 去广告, fmz200
-#!system = iOS, iPadOS
-#!system_version =
-#!loon_version =
-#!date=2026-04-26 09:30:00
-#!support=约9392行
-#!proxy-select=REJECT
-#############################################
-# "REJECT"        策略返回 HTTP 状态码 404,不附带任何额外内容
-# "REJECT-200"    策略返回 HTTP 状态码 200,不附带任何额外内容
-# "REJECT-img"    策略返回 HTTP 状态码 200,同时附带 1px gif
-# "REJECT-dict"   策略返回 HTTP 状态码 200,同时附带一个空的 JSON 对象
-# "REJECT-array"  策略返回 HTTP 状态码 200,同时附带一个空的 JSON 数组
-# 1.2.3.4/24      /24表示网络的子网掩码长度，即前24位是网络部分，后8位是主机部分。这种表示法常用于描述特定范围内的IP地址
-# 6.7.8.9/32      /32表示整个32位的IP地址都用于表示这一个地址，即单独的一个IP地址
-#############################################
-
-
-
-# >>>>>>>>>>>>>>> ✅ 0 ✅ <<<<<<<<<<<<<<
-
-
-
-# >>>>>>>>>>>>>>> ✅ 1 ✅ <<<<<<<<<<<<<<
-# > 12123
+# 用途：App 广告拦截合集（配 REJECT 使用）
+# 相关域名：各 App 广告与统计域名（baidu.com、sina.com.cn、sogou.com、qq.com 等广告子域）
 DOMAIN-SUFFIX, v3.fstats.xyz
 DOMAIN-SUFFIX, wss.haoyundmn.com
 DOMAIN-SUFFIX, new.xiongzhangad.com
 DOMAIN-SUFFIX, alexametrics.com
 DOMAIN-KEYWORD, in-page-push
-
-# > 17173（网络游戏门户网站）
 DOMAIN-SUFFIX, ad.17173.com 
 DOMAIN-SUFFIX, cvda.17173.com 
 DOMAIN-SUFFIX, log1.17173.com 
 DOMAIN-SUFFIX, vda.17173.com 
 DOMAIN-SUFFIX, s.17173cdn.com 
-
-# > 178游戏网
 DOMAIN-SUFFIX, market.178.com
 DOMAIN-SUFFIX, tuiguang.178.com
-
-# > 18183游戏网
 DOMAIN-SUFFIX, img1.18183.com
 DOMAIN-SUFFIX, eezdx.erc.18183.com
 DOMAIN-SUFFIX, zpe.klre.18183.com
-
-# > 1905电影网
 DOMAIN-SUFFIX, mlog.m1905.cn
 DOMAIN-SUFFIX, vodlog.m1905.cn
 DOMAIN-SUFFIX, afp.m1905.com
 DOMAIN-SUFFIX, counter.m1905.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ 2 ✅ <<<<<<<<<<<<<<
-# > 2345网址导航
 DOMAIN-SUFFIX, dl.2345.com
 DOMAIN-SUFFIX, download.2345.com
 DOMAIN-SUFFIX, ggcode.2345.com
@@ -73,11 +30,6 @@ DOMAIN-SUFFIX, zhushou.2345.com
 DOMAIN-SUFFIX, tg.jifen.2345.com
 DOMAIN-SUFFIX, update.minipage.2345.com
 DOMAIN-SUFFIX, g.wan.2345.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ 3 ✅ <<<<<<<<<<<<<<
-# > 360
 DOMAIN-SUFFIX, pjogndc8ixoidna.360doc.cn
 DOMAIN-SUFFIX, w5sac788c1.360doc.cn
 DOMAIN-SUFFIX, 360shopping.com.cn
@@ -103,29 +55,14 @@ DOMAIN-SUFFIX, s.sh.qihoo.com
 DOMAIN-SUFFIX, spro.so.com
 DOMAIN-SUFFIX, mbrowser.news.so.com
 DOMAIN-SUFFIX, tran.news.so.com
-
-# > 365日历
 DOMAIN-SUFFIX, ad.365rili.com
-
-# > 39健康网
 DOMAIN-SUFFIX, app-g.39.net 
 DOMAIN-SUFFIX, d.39.net 
 DOMAIN-SUFFIX, dpvc.39.net 
 DOMAIN-SUFFIX, thetestpage.39.net 
-
-
-
-# >>>>>>>>>>>>>>> ✅ 4 ✅ <<<<<<<<<<<<<<
-
-
-
-# >>>>>>>>>>>>>>> ✅ 5 ✅ <<<<<<<<<<<<<<
-# > 51CTO学堂
 DOMAIN-SUFFIX, gg.51cto.com 
 DOMAIN-SUFFIX, gg2.51cto.com 
 DOMAIN-SUFFIX, gg3.51cto.com 
-
-# > 58同城
 DOMAIN, track.58.com
 DOMAIN, tracklog.58.com
 DOMAIN-SUFFIX, 58mingri.cn
@@ -143,28 +80,8 @@ DOMAIN-SUFFIX, track.58.com
 DOMAIN-SUFFIX, tracklog.58.com
 DOMAIN-SUFFIX, zzpush.58.com
 DOMAIN-SUFFIX, jump.luna.58.com
-
-# > 58汽车
 DOMAIN-SUFFIX, 58.xgo.com.cn
 DOMAIN-SUFFIX, imp.xgo.com.cn
-
-
-
-# >>>>>>>>>>>>>>> ✅ 6 ✅ <<<<<<<<<<<<<<
-
-
-
-# >>>>>>>>>>>>>>> ✅ 7 ✅ <<<<<<<<<<<<<<
-
-
-
-# >>>>>>>>>>>>>>> ✅ 8 ✅ <<<<<<<<<<<<<<
-
-
-
-# >>>>>>>>>>>>>>> ✅ 9 ✅ <<<<<<<<<<<<<<
-# 9to5Mac
-# 网页版去广告
 DOMAIN-SUFFIX, ad-delivery.net
 DOMAIN-SUFFIX, spot.im
 DOMAIN-SUFFIX, revjet.com
@@ -194,11 +111,6 @@ DOMAIN-SUFFIX, ads.stickyadstv.com
 DOMAIN-SUFFIX, adnxs.com
 DOMAIN-SUFFIX, presage.io
 DOMAIN-SUFFIX, mradx.net
-
-
-
-# >>>>>>>>>>>>>>> ✅ A ✅ <<<<<<<<<<<<<<
-# > Adobe
 DOMAIN-SUFFIX, 3dns-2.adobe.com 
 DOMAIN-SUFFIX, 3dns-3.adobe.com 
 DOMAIN-SUFFIX, activate.adobe.com 
@@ -220,22 +132,15 @@ DOMAIN-SUFFIX, hlrcv.stage.adobe.com
 DOMAIN-SUFFIX, activate.wip3.adobe.com 
 DOMAIN-SUFFIX, ereg.wip3.adobe.com 
 DOMAIN-SUFFIX, lmlicenses.wip4.adobe.com 
-# Marketo
 DOMAIN-SUFFIX, marketo.com
 DOMAIN-SUFFIX, asia.marketo.com
 DOMAIN-SUFFIX, pages2.marketo.com
 DOMAIN-SUFFIX, marketo.net
 DOMAIN-SUFFIX, munchkin.marketo.net
-
-# > Adobe Flash China Special Edition
 DOMAIN, geo2.adobe.com
-
-# > Akamai
 DOMAIN-SUFFIX, appnext-a.akamaihd.net 
 DOMAIN-SUFFIX, lbstatic-a.akamaihd.net 
 DOMAIN-SUFFIX, toots-a.akamaihd.net 
-
-# > Apple
 DOMAIN, advertising.apple.com
 DOMAIN, api-adservices.apple.com
 DOMAIN, apple.comscoreresearch.com
@@ -253,7 +158,6 @@ DOMAIN, webproxy-advp.iad-apple.com
 DOMAIN, webproxy-advp.iad-apple.com.akadns.net
 DOMAIN-SUFFIX,advp.apple.com
 DOMAIN-SUFFIX,iadsdk.apple.com
-# 安全浏览限制解除
 DOMAIN, lookup.api.bsb.baidu.com
 DOMAIN, proxy.safebrowsing.apple
 DOMAIN, safebrowsing.g.applimg.com
@@ -263,8 +167,6 @@ DOMAIN, token.safebrowsing.apple
 DOMAIN, vs6.bj2ct.u3.ucweb.com
 DOMAIN-SUFFIX,safebrowsing.apple
 DOMAIN-SUFFIX,u3.ucweb.com
-
-# > Amazon
 DOMAIN-SUFFIX, amazon-adsystem.com
 DOMAIN-SUFFIX, mads.amazon.com
 DOMAIN-SUFFIX, sdb.amazonaws.com
@@ -275,104 +177,18 @@ DOMAIN-SUFFIX, kbnetworkz.s3.amazonaws.com
 DOMAIN-SUFFIX, secretmedia.s3.amazonaws.com
 DOMAIN-SUFFIX, smblock.s3.amazonaws.com
 DOMAIN-SUFFIX, whistleout.s3.amazonaws.com
-
-# > AOL（美国在线）
 DOMAIN-SUFFIX, adinfo.aol.com
 DOMAIN-SUFFIX, dynamic.aol.com
 DOMAIN-SUFFIX, free.aol.com
 DOMAIN-SUFFIX, mads.aol.com
 DOMAIN-SUFFIX, cdn.komentary.aol.com
-
-# > 爱拍
 DOMAIN-SUFFIX, apas.aipai.com
 DOMAIN-SUFFIX, atiws.aipai.com
 DOMAIN-SUFFIX, mlog.aipai.com
-
-# > 爱卡汽车网
 DOMAIN-SUFFIX, d0.xcar.com.cn
 DOMAIN-SUFFIX, dw.xcar.com.cn
 DOMAIN-SUFFIX, pv.xcar.com.cn
-
-# > 阿里系
-# DOMAIN-SUFFIX, alistatic.cn
-# DOMAIN-SUFFIX, cnzz.cn
-# DOMAIN-SUFFIX, sinaaliyun.cn
-# DOMAIN-SUFFIX, taobaoaliyun.cn
-# DOMAIN-SUFFIX, taobayun.cn
-# DOMAIN-SUFFIX, ucaliyun.cn
-# DOMAIN-SUFFIX, p4p.1688.com
-# DOMAIN-SUFFIX, aecpm.alicdn.com
-# DOMAIN-SUFFIX, afp.alicdn.com
-# DOMAIN-SUFFIX, afpmm.alicdn.com
-# DOMAIN-SUFFIX, asearch.alicdn.com
-# DOMAIN-SUFFIX, atanx.alicdn.com
-# DOMAIN-SUFFIX, atanx2.alicdn.com
-# DOMAIN-SUFFIX, gen.alicdn.com
-# DOMAIN-SUFFIX, gma.alicdn.com
-# DOMAIN-SUFFIX, nbsdk-baichuan.alicdn.com
-# DOMAIN-SUFFIX, strip.alicdn.com
-# DOMAIN-SUFFIX, unidesk.alicdn.com
-# DOMAIN-SUFFIX, g.aligames.com
-# DOMAIN-SUFFIX, optimus-ads.amap.com.w.alikunlun.com
-# DOMAIN-SUFFIX, osfota.cdn.aliyun.com
-# DOMAIN-SUFFIX, oa-panther.data.aliyun.com
-# DOMAIN-SUFFIX, oss-accelerate.aliyuncs.com
-# DOMAIN-SUFFIX, dressimage.img-cn-beijing.aliyuncs.com
-# DOMAIN-SUFFIX, adash.man.aliyuncs.com
-# DOMAIN-SUFFIX, ooss.oss.aliyuncs.com
-# DOMAIN-SUFFIX, cc58.oss-cn-beijing.aliyuncs.com
-# DOMAIN-SUFFIX, img-dsp.oss-cn-beijing.aliyuncs.com
-# DOMAIN-SUFFIX, xz-development.oss-cn-beijing.aliyuncs.com
-# DOMAIN-SUFFIX, com-eonsun-owl.oss-cn-hangzhou.aliyuncs.com
-# DOMAIN-SUFFIX, com-eonsun-owl-user.oss-cn-hangzhou.aliyuncs.com
-# DOMAIN-SUFFIX, cootek-dialer-download.oss-cn-hangzhou.aliyuncs.com
-# DOMAIN-SUFFIX, fs-uc-nearme-com-cn.oss-cn-hangzhou.aliyuncs.com
-# DOMAIN-SUFFIX, cdn-ads.oss-cn-shanghai.aliyuncs.com
-# DOMAIN-SUFFIX, jiayi1.oss-cn-shanghai.aliyuncs.com
-# DOMAIN-SUFFIX, aliyuncss.com
-# DOMAIN-SUFFIX, aliyunxin.com
-# DOMAIN-SUFFIX, p4psearch.china.alibaba.com
-# DOMAIN-SUFFIX, crm-eve.b2b.alibaba-inc.com
-# DOMAIN-SUFFIX, huichuan-mc.sm.cn
-# DOMAIN-SUFFIX, image.zzd.sm.cn
-# DOMAIN-SUFFIX, tanx.com
-# DOMAIN-SUFFIX, mmstat.com
-# DOMAIN-SUFFIX, ac.mmstat.com
-# DOMAIN-SUFFIX, go.mmstat.com
-# DOMAIN-SUFFIX, gxb.mmstat.com
-# DOMAIN-SUFFIX, hz.mmstat.com
-# DOMAIN-SUFFIX, p3p.mmstat.com
-# DOMAIN-SUFFIX, res.mmstat.com
-# DOMAIN-SUFFIX, yt.mmstat.com
-# DOMAIN-SUFFIX, tbaocdn.com
-# DOMAIN-SUFFIX, strip.taobaocdn.com
-# DOMAIN-SUFFIX, alog.umeng.co
-# DOMAIN-SUFFIX, alog.umeng.com
-# DOMAIN-SUFFIX, alogs.umeng.com
-# DOMAIN-SUFFIX, ar.umeng.com
-# DOMAIN-SUFFIX, errlog.umeng.com
-# DOMAIN-SUFFIX, plbslog.umeng.com
-# DOMAIN-SUFFIX, ulogs.umeng.com
-# DOMAIN-SUFFIX, alog.umengcloud.com
-# DOMAIN-SUFFIX, alogs.umengcloud.com
-# DOMAIN-SUFFIX, ulogs.umengcloud.com
-# DOMAIN-SUFFIX, hao.uc.cn
-# DOMAIN-SUFFIX, woodpecker.uc.cn
-# DOMAIN-SUFFIX, api.mp.uc.cn
-# DOMAIN-SUFFIX, api.open.uc.cn
-# DOMAIN-SUFFIX, puds.test.uae.uc.cn
-# DOMAIN-SUFFIX, picture.duokan.com
-# DOMAIN-SUFFIX, v2.fm.n.duokanbox.com
-# DOMAIN-SUFFIX, app-monitor.ele.me
-# DOMAIN-SUFFIX, client-api.ele.me
-# DOMAIN-SUFFIX, grand.ele.me
-# DOMAIN-SUFFIX, mobile-pubt.ele.me
-# DOMAIN-SUFFIX, newton-api.ele.me
-
-# > 阿里云
 IP-CIDR, 203.107.1.1/24, no-resolve
-
-# > 爱奇艺
 DOMAIN, api.iqiyi.com
 DOMAIN, cr-status.iqiyi.com
 DOMAIN, f74f7f7765f8a2f6.ngaa.net.cn
@@ -418,14 +234,8 @@ IP-CIDR, 101.227.97.240/32, no-resolve
 IP-CIDR, 101.227.200.11/32, no-resolve
 IP-CIDR, 101.227.200.28/32, no-resolve
 IP-CIDR, 124.192.153.42/32, no-resolve
-
-
-# >>>>>>>>>>>>>>> ✅ B ✅ <<<<<<<<<<<<<<
-# > bshare
 DOMAIN-SUFFIX, bshare.cn
 DOMAIN-SUFFIX, bshare.optimix.asia
-
-# > Braze
 DOMAIN-SUFFIX,iad.appboy.com
 DOMAIN-SUFFIX,iad-03.appboy.com
 DOMAIN-SUFFIX,iad-01.braze.com
@@ -435,8 +245,6 @@ DOMAIN-SUFFIX,iad-04.braze.com
 DOMAIN-SUFFIX,iad-05.braze.com
 DOMAIN-SUFFIX,iad-06.braze.com
 DOMAIN-SUFFIX,iad-08.braze.com
-
-# > 百度
 DOMAIN-SUFFIX,duapps.com
 DOMAIN-SUFFIX,cpro.baidu.com
 DOMAIN-SUFFIX,pos.baidu.com
@@ -585,56 +393,33 @@ DOMAIN-SUFFIX,mobads-logs.baidu.com
 DOMAIN-SUFFIX,nsclick.baidu.com
 DOMAIN, hm.baidu.com
 DOMAIN, hmma.baidu.com
-
-# > 百度地图
 DOMAIN, afd.baidu.com
 DOMAIN, afdconf.baidu.com
 DOMAIN, httpdns.baidubce.com
 DOMAIN, lc.map.baidu.com
-
-# > 百度贴吧
-# 屏蔽域名dns查询
 IP-CIDR, 180.76.76.200/32, no-resolve
-
-# > 百词斩
 DOMAIN, advertise.baicizhan.com
 DOMAIN, advertise.baicizhan.org
-
-# > 百姓网
 DOMAIN-SUFFIX, admx.baixing.com
 DOMAIN-SUFFIX, tu.baixing.com
 DOMAIN-SUFFIX, d.admx.baixing.com
 DOMAIN-SUFFIX, bd-js.baixing.net
 DOMAIN-SUFFIX, bd-s.baixing.net
 DOMAIN-SUFFIX, script-bd.baixing.net
-
-# > 爆米花
 DOMAIN-SUFFIX, a.baomihua.com
 DOMAIN-SUFFIX, djs.baomihua.com
 DOMAIN-SUFFIX, resource.baomihua.com
-
-# > 百意
 DOMAIN-SUFFIX, bayimob.com
 DOMAIN-SUFFIX, hdggcdn.bayimob.com
 DOMAIN-SUFFIX, interaction.bayimob.com
-
-# > BBC
 DOMAIN-SUFFIX, visualscience.external.bbc.co.uk
-
-# > Bing
 DOMAIN-SUFFIX, bat.bing.com
 DOMAIN-SUFFIX, c.bing.com
-
-# > 笔趣阁
 DOMAIN-SUFFIX, j.biquge520.cc
 DOMAIN-SUFFIX, m.biquge5200.cc
 DOMAIN-SUFFIX, tt.biquge.la
-
-# > 宝宝树
 DOMAIN-SUFFIX, titan.babytree.com
 DOMAIN-SUFFIX, titan01.babytree.com
-
-# > 暴风影音
 DOMAIN-SUFFIX, active.baofeng.com
 DOMAIN-SUFFIX, logger.baofeng.com
 DOMAIN-SUFFIX, midinfo.baofeng.com
@@ -680,38 +465,21 @@ DOMAIN-SUFFIX, pvlog.moviebox.baofeng.net
 DOMAIN-SUFFIX, rec.moviebox.baofeng.net
 DOMAIN-SUFFIX, nclog.pad.baofeng.net
 DOMAIN-SUFFIX, jfm4.pop.baofeng.net
-
-# > 奔图
 DOMAIN-SUFFIX, ad.pantum.com
-
-# > 崩坏3
 DOMAIN-SUFFIX, ad.bh3.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ C ✅ <<<<<<<<<<<<<<
-# > 财新网
 DOMAIN-SUFFIX, apollo.caixin.com
 DOMAIN-SUFFIX, logstat.caixin.com
 DOMAIN-SUFFIX, promote.caixin.com
-
-# > CNN
 DOMAIN-SUFFIX, customad.cnn.com
 DOMAIN-SUFFIX, gdyn.cnn.com
 DOMAIN-SUFFIX, metrics.cnn.com
 DOMAIN-SUFFIX, cnn.dyn.cnn.com
 DOMAIN-SUFFIX, i.l.cnn.net
-
-# > CSDN
 DOMAIN-SUFFIX, ad.csdn.net
 DOMAIN-SUFFIX, counter.csdn.net
 DOMAIN-SUFFIX, dc.csdn.net
 DOMAIN-SUFFIX, dc2.csdn.net
 DOMAIN-SUFFIX, medal.blog.csdn.net
-
-# > C&J Marketing
-# https://www.zhihu.com/question/46746200
-# 苏州思杰马克丁软件有限公司
 DOMAIN-SUFFIX, alienskins.cn
 DOMAIN-SUFFIX, anydeskchina.cn
 DOMAIN-SUFFIX, betterzipcn.com
@@ -726,117 +494,59 @@ DOMAIN-SUFFIX, mindmanager.cn
 DOMAIN-SUFFIX, officesoftcn.com
 DOMAIN-SUFFIX, photozoomchina.com
 DOMAIN-SUFFIX, xitongqingli.com
-
-# > Camera360
 DOMAIN, dispatcher.360in.com
 DOMAIN, ad.360in.com
 DOMAIN, exp.360in.com
-
-# > 创维
 DOMAIN-SUFFIX,hoisin.coocaa.com
 DOMAIN-SUFFIX,hoisin.coocaatv.com
 DOMAIN, data-hoisin.coocaa.com
-
-# > 车来了
 DOMAIN-SUFFIX,atrace.chelaile.net.cn
 DOMAIN, logs.chelaile.net.cn
 DOMAIN, ad.chelaile.net.cn
-
-
-
-# >>>>>>>>>>>>>>> ✅ D ✅ <<<<<<<<<<<<<<
-# > 当当网
 DOMAIN-SUFFIX, a.dangdang.com
 DOMAIN-SUFFIX, schprompt.dangdang.com
 DOMAIN-SUFFIX, t.dangdang.com
-
-# > 斗鱼直播
 DOMAIN-SUFFIX, wan.douyu.com
 DOMAIN-SUFFIX, g.wan.douyu.com
 DOMAIN-SUFFIX, dotcounter.douyutv.com
-
-# > Dr.Peng
-#IP-CIDR, 10.72.25.0/24, no-resolve
 IP-CIDR, 211.161.101.110/32, no-resolve
-
-# > 叮嗒出行
 DOMAIN-KEYWORD,image.bianxianmao.com
-
-# > 滴滴青桔
-# 支付界面图片有误杀
-#DOMAIN-KEYWORD, pt-starimg.didistatic.com
 IP-CIDR, 203.107.1.1/24, no-resolve
-
-# > 懂车帝
 DOMAIN-KEYWORD,p3-pack.byteimg.com
 DOMAIN-KEYWORD,p6-pack.byteimg.com
-
-# > 懂球帝
 DOMAIN-KEYWORD,apimg.qunliao.info
-
-# > 抖音
 DOMAIN-KEYWORD,bds.snssdk.com
 DOMAIN-KEYWORD,p3.pstatp.com
-
-# > 多多视频
 DOMAIN-SUFFIX,bayescom.com
-
-# > 豆瓣
 DOMAIN-SUFFIX, erebor.douban.com
 DOMAIN-SUFFIX, ad.doubanio.com
-
-# > 朵朵校友圈
-# 微信小程序去广告
 DOMAIN-SUFFIX,ad.duoduo.link
-
-# > 盯盯拍
-# 广告联盟已包含
-
-# > 叮咚买菜
 DOMAIN, trackercollect.ddxq.mobi
 DOMAIN, ddfs-public.ddimg.mobi
 DOMAIN, rttrack.ddxq.mobi
-
-# > 东方网
 DOMAIN-SUFFIX, afpimages.eastday.com
 DOMAIN-SUFFIX, jiaoben.eastday.com
 DOMAIN-SUFFIX, mini.eastday.com
 DOMAIN-SUFFIX, tt123.eastday.com
 DOMAIN-SUFFIX, tt321.eastday.com
 DOMAIN-SUFFIX, afpimages.eastday
-
-# > 东方财富
 DOMAIN-SUFFIX, bduserlog.eastmoney.com
 DOMAIN-SUFFIX, js4.eastmoney.com
 DOMAIN-SUFFIX, same.eastmoney.com
-
-# > 电脑之家
 DOMAIN-SUFFIX, btn.pchome.net
 DOMAIN-SUFFIX, js-1.pchome.net
 DOMAIN-SUFFIX, pf.pchome.net
 DOMAIN-SUFFIX, pf-2.pchome.net
 DOMAIN-SUFFIX, ad.pchome.com.tw
 DOMAIN-SUFFIX, adcl.pchome.com.tw
-
-
-
-# >>>>>>>>>>>>>>> ✅ E ✅ <<<<<<<<<<<<<<
-# > 饿了么
 DOMAIN-SUFFIX, app-monitor.ele.me
 DOMAIN-SUFFIX, client-api.ele.me
 DOMAIN-SUFFIX, grand.ele.me
 DOMAIN-SUFFIX, mobile-pubt.ele.me
 DOMAIN-SUFFIX, newton-api.ele.me
-
-
-
-# >>>>>>>>>>>>>>> ✅ F ✅ <<<<<<<<<<<<<<
-# > Facebook
 DOMAIN-SUFFIX, facebookma.cn
 DOMAIN-SUFFIX, atdmt.com
 DOMAIN-SUFFIX, staticxx.facebook.com
-
-# > 番茄小说
 DOMAIN, i-lq.snssdk.com
 DOMAIN, is-lq.snssdk.com
 DOMAIN, ug-sinfonlinea.bytedance.com
@@ -846,8 +556,6 @@ DOMAIN, mcs.snssdk.com
 DOMAIN, tnc3-alisc1.snssdk.com
 DOMAIN, security-lq.snssdk.com
 DOMAIN, tnc3-aliec2.snssdk.com
-#DOMAIN, is.snssdk.com
-#DOMAIN, i.snssdk.com
 DOMAIN, v6-novelapp.ixigua.com
 DOMAIN, msync-im1-vip6-std.easemob.com
 DOMAIN, apd-pcdnwxlogin.teg.tencent-cloud.net
@@ -855,17 +563,12 @@ DOMAIN, api.iegadp.qq.com
 DOMAIN-SUFFIX, novelapp.ixigua.com
 DOMAIN-SUFFIX, default.ixigua.com
 DOMAIN-SUFFIX, byteorge.com
-# 下面两条误杀严重导致懂车帝无法正常使用
-#DOMAIN-SUFFIX, bytegoofy.com
-#DOMAIN-SUFFIX, bytedance.com
 IP-CIDR, 49.71.37.101/32, no-resolve
 IP-CIDR, 117.71.105.23/32, no-resolve
 IP-CIDR, 218.94.207.205/32, no-resolve
 IP-CIDR, 117.92.229.188/32, no-resolve
 IP-CIDR, 101.36.166.16/32, no-resolve
 IP-CIDR, 180.96.2.114/32, no-resolve
-
-# > 风行网
 DOMAIN-SUFFIX, pb.funshion.net.cn
 DOMAIN-SUFFIX, ad.funshion.org.cn
 DOMAIN-SUFFIX, adk.funshion.com
@@ -877,8 +580,6 @@ DOMAIN-SUFFIX, vs.funshion.com
 DOMAIN-SUFFIX, aa0.pub.funshion.com
 DOMAIN-SUFFIX, aa1.pub.funshion.com
 DOMAIN-SUFFIX, rt.funshion.net
-
-# > 凤凰新媒体
 DOMAIN-SUFFIX, deliver.ifeng.com
 DOMAIN-SUFFIX, stadig.ifeng.com
 DOMAIN-SUFFIX, stadig0.ifeng.com
@@ -897,25 +598,14 @@ DOMAIN-SUFFIX, api.newad.ifeng.com
 DOMAIN-SUFFIX, cz.ifeng0.com
 DOMAIN-SUFFIX, c0.ifengimg.com
 DOMAIN-SUFFIX, c1.ifengimg.com
-
-# > 房天下 (Soufun)
 DOMAIN-SUFFIX, click1n.soufun.com
 DOMAIN-SUFFIX, countubn.light.soufun.com
-
-# > 飞常准
 DOMAIN, adv-adlog.variflight.com
 DOMAIN, adv-ads.variflight.com
 DOMAIN, app-ad.variflight.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ G ✅ <<<<<<<<<<<<<<
-# > 勾正数据（GozenData）
 DOMAIN-SUFFIX, gozendata.com
 DOMAIN-SUFFIX, gzads.com
 DOMAIN-SUFFIX, gz-data.com
-
-# > Go.com
 DOMAIN-SUFFIX, ad.go.com
 DOMAIN-SUFFIX, adimages.go.com
 DOMAIN-SUFFIX, ngads.go.com
@@ -925,12 +615,8 @@ DOMAIN-SUFFIX, oascentral.abclocal.go.com
 DOMAIN-SUFFIX, dcapps.disney.go.com
 DOMAIN-SUFFIX, adsatt.espn.go.com
 DOMAIN-SUFFIX, seavideo-ak.espn.go.com
-
-# > 购物党
 DOMAIN-SUFFIX, browser.gwdang.com
 DOMAIN-SUFFIX, router.gwdang.com
-
-# > Google
 DOMAIN-SUFFIX,google-analytics.com
 DOMAIN, safebrowsing.googleapis.com
 DOMAIN-SUFFIX,doubleclick.net
@@ -983,20 +669,13 @@ DOMAIN-SUFFIX, s0.2mdn.net
 DOMAIN-SUFFIX, s1.2mdn.net
 DOMAIN-SUFFIX, pgdt.ugdtimg.com
 DOMAIN-SUFFIX, adclick.g.doublecklick.net
-
-
-# > 赶集网
 DOMAIN-SUFFIX, jiaoben.ganji.cn
 DOMAIN-SUFFIX, wuliao.ganji.cn
 DOMAIN-SUFFIX, ad.ganji.com
 DOMAIN-SUFFIX, ganjituiguang.ganji.com
 DOMAIN-SUFFIX, sta.ganji.com
 DOMAIN-SUFFIX, tralog.ganji.com
-
-# > 光大银行 阳光惠生活
 DOMAIN-KEYWORD,talk.bz.getui.com
-
-# > 高德地图
 DOMAIN-SUFFIX,adiu.amap.com
 DOMAIN, aboard.apilocate.amap.com
 DOMAIN, apiinit.amap.com
@@ -1011,15 +690,8 @@ DOMAIN, optimus-ads.amap.com.w.alikunlun.com
 DOMAIN-SUFFIX,shouji.sougou.com
 DOMAIN, u51.me
 DOMAIN-SUFFIX,u51.me
-
-# > 广州地铁乘车码
-# 多个广告 感谢CtrlMusic🐓分享
 DOMAIN, apis.alenable.com
-
-# > 国美电器
 DOMAIN-SUFFIX, prom.gome.com.cn
-
-# > 国双 (Gridsum)
 DOMAIN-SUFFIX, gridsumdissector.cn
 DOMAIN-SUFFIX, recv-vd.gridsumdissector.cn
 DOMAIN-SUFFIX, gridsumdissector.com
@@ -1032,39 +704,19 @@ DOMAIN-SUFFIX, impression.gridsumdissector.com
 DOMAIN-SUFFIX, recv-wd.gridsumdissector.com
 DOMAIN-SUFFIX, sso-cas.gridsumdissector.com
 DOMAIN-SUFFIX, g.gridsum.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ H ✅ <<<<<<<<<<<<<<
-# > Hao123
-# hao123上网导航
 DOMAIN-SUFFIX, hao123rt.com
 DOMAIN-SUFFIX, 1.hao123.com
 DOMAIN-SUFFIX, mini.hao123.com
-
-# > 和讯网
 DOMAIN-SUFFIX, hxsame.hexun.com
 DOMAIN-SUFFIX, itv.hexun.com
 DOMAIN-SUFFIX, utrack.hexun.com
 DOMAIN-SUFFIX, hxjs.tool.hexun.com
-
-# > 环球网
 DOMAIN-SUFFIX, boardx.huanqiu.com
 DOMAIN-SUFFIX, interactive.huanqiu.com
 DOMAIN-SUFFIX, ipengtai.huanqiu.com
-
-# > HDO
-#DOMAIN-suffix, applovin.com
-#DOMAIN-suffix, applvn.com
-
-# > Huawei AspiegelBot
 IP-CIDR, 114.119.160.0/21, no-resolve
-
-# > 华为商城
 DOMAIN-SUFFIX, hiad.vmall.com
 DOMAIN-SUFFIX, ad.hicloud.com
-
-# > 华数TV
 DOMAIN-SUFFIX, acsystem.wasu.cn
 DOMAIN-SUFFIX, afp.wasu.cn
 DOMAIN-SUFFIX, afpcreative.wasu.cn
@@ -1073,8 +725,6 @@ DOMAIN-SUFFIX, delivery.wasu.cn
 DOMAIN-SUFFIX, delivery-pc.wasu.cn
 DOMAIN-SUFFIX, adsystem.wasu.tv
 DOMAIN-SUFFIX, adwasu.tv
-
-# > 湖南卫视
 DOMAIN-SUFFIX,da.hunantv.com
 DOMAIN-SUFFIX,log.hunantv.com
 DOMAIN-SUFFIX,v2.hunantv.com
@@ -1086,22 +736,13 @@ DOMAIN-SUFFIX,x1.da.hunantv.com
 DOMAIN-SUFFIX,y.da.hunantv.com
 DOMAIN-SUFFIX,log.v2.hunantv.com
 DOMAIN-SUFFIX,v2.log.hunantv.com
-
-# > 沪江网校
 DOMAIN-SUFFIX, mc.hujiang.com
-
-# > 互传
 DOMAIN-SUFFIX, ad.apk.vivo.com.cn
-
-# > 虎扑
 DOMAIN-SUFFIX, adx.hupu.com
 DOMAIN-SUFFIX, adx-api.hupu.com
 DOMAIN-SUFFIX, goblin.hupu.com
 DOMAIN-SUFFIX, orz.hupu.com
 DOMAIN-SUFFIX, cc.dace.hupu.com
-
-# > 虎牙直播
-# 开屏广告
 DOMAIN, pp-cdnfile2pcdn.msstatic.com
 DOMAIN, livewebbs2pcdn.msstatic.com
 DOMAIN, huyafile.msstatic.com
@@ -1109,45 +750,21 @@ DOMAIN, livewebbs2.msstatic.com
 DOMAIN, business.msstatic.com
 DOMAIN-SUFFIX,v1d.szbdyd.com
 DOMAIN-SUFFIX, 3dm.huya.com
-
-# > 哈啰
-# 大部分图片无法正常加载
-# DOMAIN-KEYWORD, assets.51downapp.cn
-
-# > 黄油相机
-# 开屏广告 感谢#Dragon分享
 DOMAIN-SUFFIX,anythinktech.com
 DOMAIN-SUFFIX,adkwai.com
 DOMAIN-SUFFIX,mob.com
-
-# > 好游快爆
 DOMAIN-SUFFIX, ad.3839.com
-
-# > 会声会影
 DOMAIN-SUFFIX, huishenghuiying.com.cn
 DOMAIN-SUFFIX, huishenghuiying.com
 DOMAIN-SUFFIX, xia.huishenghuiying.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ I ✅ <<<<<<<<<<<<<<
-
-
-
-# >>>>>>>>>>>>>>> ✅ J ✅ <<<<<<<<<<<<<<
-# > 金融界
 DOMAIN-SUFFIX, same.jrj.com.cn
 DOMAIN-SUFFIX, same01.jrj.com.cn
 DOMAIN-SUFFIX, same02.jrj.com.cn
 DOMAIN-SUFFIX, same03.jrj.com.cn
 DOMAIN-SUFFIX, 8.jrj.com
-
-# > 驾校一点通
 DOMAIN, richmanapi.jxedt.com
 DOMAIN, richmanmain.jxedt.com
 DOMAIN, richmanrules.jxedt.com
-
-# > 金山词霸
 DOMAIN, ad-stat.ksosoft.com
 DOMAIN, img.auction-ads.wpscdn.cn
 DOMAIN, counter.kingsoft.com
@@ -1156,8 +773,6 @@ DOMAIN, minfo.wps.cn
 DOMAIN, mobad.ijinshan.com
 DOMAIN, ups.ksmobile.net
 DOMAIN, ws.ksmobile.net
-
-# > 金山系 (Kingsoft)
 DOMAIN-SUFFIX, an.m.liebao.cn
 DOMAIN-SUFFIX, cr.m.liebao.cn
 DOMAIN-SUFFIX, cms.an.m.liebao.cn
@@ -1191,11 +806,7 @@ DOMAIN-SUFFIX, bu1.duba.com
 DOMAIN-SUFFIX, bu2.duba.com
 DOMAIN-SUFFIX, docer.com
 DOMAIN-SUFFIX, iciba.com
-
-# > 金立 (Gionee)
 DOMAIN-SUFFIX, pdl.gionee.com
-
-# > 今日头条
 DOMAIN-KEYWORD,clk.gentags.net
 DOMAIN-KEYWORD,dm.pstatp.com
 DOMAIN-KEYWORD,dm.bytedance.com
@@ -1217,8 +828,6 @@ DOMAIN-SUFFIX, track.toutiao.com
 DOMAIN-SUFFIX, dm.pstatp.com
 DOMAIN-SUFFIX, pb3.pstatp.com
 DOMAIN-SUFFIX, s3a.pstatp.com
-
-# > 京东
 DOMAIN-SUFFIX,jzt.jd.com
 DOMAIN-SUFFIX,img-x.jd.com
 DOMAIN-SUFFIX,du.jd.com
@@ -1232,25 +841,12 @@ DOMAIN-SUFFIX,keplerapi.jd.com
 DOMAIN-SUFFIX,mapi.m.jd.com
 DOMAIN-SUFFIX, ad.3.cn
 DOMAIN-SUFFIX, jd.c-ptsp.com.cn
-# 屏蔽DNS
 DOMAIN, dns.jd.com
 IP-CIDR, 101.124.19.122/32, no-resolve
 IP-CIDR6,2402:db40:5100:1011::5/128, no-resolve
-
-# > 建行生活
-# 内置饿了么外卖弹窗
 DOMAIN, o2o-ad-log-gateway.alibaba.com
-
-# > 巨潮资讯
 DOMAIN-SUFFIX, ad.cninfo.com.cn
-
-# > 九游
 DOMAIN-SUFFIX, ad.9game.cn
-
-
-
-# >>>>>>>>>>>>>>> ✅ K ✅ <<<<<<<<<<<<<<
-# > 酷6网
 DOMAIN-SUFFIX, st.vq.ku6.cn
 DOMAIN-SUFFIX, addata.ku6.com
 DOMAIN-SUFFIX, pvdata.ku6.com
@@ -1258,19 +854,13 @@ DOMAIN-SUFFIX, static.ku6.com
 DOMAIN-SUFFIX, gug.ku6cdn.com
 DOMAIN-SUFFIX, vi1.ku6img.net
 DOMAIN-SUFFIX, vi2.ku6img.net
-
-# > 快速问医生
 DOMAIN-SUFFIX, ax.120ask.com
 DOMAIN-SUFFIX, eclick.120ask.com
 DOMAIN-SUFFIX, x.120ask.com
 DOMAIN-SUFFIX, bdjs.120askimages.com
 DOMAIN-SUFFIX, bdlm.120askimages.com
-
-# > 快懂百科
 DOMAIN-SUFFIX, ehd.baike.com
 DOMAIN-SUFFIX, hdad.baike.com
-
-# > 快乐广播
 DOMAIN, ad.hpplay.cn
 DOMAIN, adc.hpplay.cn
 DOMAIN, adcdn.hpplay.cn
@@ -1282,18 +872,11 @@ DOMAIN-SUFFIX,e.kuaishou.com
 DOMAIN-SUFFIX,cm.downloader.commercial.kuaishou.com
 DOMAIN-SUFFIX,cm.ad.gifshow.com
 DOMAIN-SUFFIX,cm.kwad.com
-
-# > 快手
-# DOMAIN, js-ad.a.yximgs.com
 DOMAIN-SUFFIX, e.kuaishou.com
 DOMAIN-SUFFIX, cm.downloader.commercial.kuaishou.com
 DOMAIN-SUFFIX, cm.ad.gifshow.com
 DOMAIN-SUFFIX, cm.kwad.com
-
-# > 快压zip
 DOMAIN-SUFFIX,kuaizip.com
-
-# > 酷狗音乐
 DOMAIN, adserviceretry.kugou.com
 DOMAIN, ads.service.kugou.com
 DOMAIN, adsfile.bssdlbig.kugou.com
@@ -1350,8 +933,6 @@ DOMAIN-SUFFIX,kgmobilestat.kugou.com
 DOMAIN-SUFFIX,kgmobilestatbak.kugou.com
 DOMAIN-SUFFIX,mobilelog.kugou.com
 DOMAIN-SUFFIX, ad.kugou.com
-
-# > 酷我音乐
 DOMAIN, mobilead.kuwo.cn
 DOMAIN, rich.kuwo.cn
 DOMAIN-KEYWORD,rich.kuwo.cn
@@ -1369,19 +950,9 @@ DOMAIN-SUFFIX,webstat.kuwo.cn
 DOMAIN-SUFFIX,mobilead.kuwo.cn
 DOMAIN-SUFFIX,rich.kuwo.cn
 DOMAIN-SUFFIX, ad.kuwo.cn
-
-# > 酷安
-# 广告联盟已包含
-
-
-
-# >>>>>>>>>>>>>>> ✅ L ✅ <<<<<<<<<<<<<<
-# > 乐居
 DOMAIN-SUFFIX, adm.leju.com
 DOMAIN-SUFFIX, src.leju.com
 DOMAIN-SUFFIX, staticadm.leju.com
-
-# > 联想
 DOMAIN-SUFFIX, adapi.lenovogame.com
 DOMAIN-SUFFIX, adcore.lenovomm.com
 DOMAIN-SUFFIX, ams.lenovomm.com
@@ -1399,11 +970,7 @@ DOMAIN-SUFFIX, susapi.lenovomm.com
 DOMAIN-SUFFIX, uss-pid.lenovomm.com
 DOMAIN-SUFFIX, wth.lenovomm.com
 DOMAIN-SUFFIX, yx.lenovomm.com
-
-# > LinkedIn
 DOMAIN-SUFFIX, ads.linkedin.com
-
-# > Lycos
 DOMAIN-SUFFIX, adbuyer3.lycos.com
 DOMAIN-SUFFIX, cm8.lycos.com
 DOMAIN-SUFFIX, oascentral.lycos.com
@@ -1414,20 +981,11 @@ DOMAIN-SUFFIX, guestworld.tripod.lycos.com
 DOMAIN-SUFFIX, titan.guestworld.tripod.lycos.com
 DOMAIN-SUFFIX, fe.lea.lycos.co.uk
 DOMAIN-SUFFIX, hit.webcentre.lycos.co.uk
-
-# > LinkWiFi
 DOMAIN, a.wkanx.com
 DOMAIN, cwx.lianwangtech.com
 DOMAIN, c1wx.lianwangtech.com
-
-# > 蓝基因
-# 弹窗还在，需要手动关闭
 DOMAIN-KEYWORD,medicine.lanjiyin.com.cn
-
-# > 两步路
 DOMAIN-SUFFIX,admobile.top
-
-# > 乐视
 DOMAIN, emma-414870e223.huodonghezi.com
 DOMAIN-SUFFIX,webp2p.letv.com
 DOMAIN-SUFFIX, ark.letv.com
@@ -1447,34 +1005,19 @@ DOMAIN-SUFFIX, api.game.letvstore.com
 DOMAIN-SUFFIX, api.push.le.com
 DOMAIN-SUFFIX, cn.api.push.le.com
 DOMAIN-SUFFIX, guang.lesports.com
-
-# > 乐播投屏
 DOMAIN-SUFFIX, ad.hpplay.cn
 DOMAIN-SUFFIX, adeng.hpplay.cn
 DOMAIN-SUFFIX, rp.hpplay.cn
-
-
-
-# >>>>>>>>>>>>>>> ✅ M ✅ <<<<<<<<<<<<<<
-# > MacKeeper
 DOMAIN-SUFFIX, mackeeper.com
 DOMAIN-SUFFIX, download.mackeeper.com
 DOMAIN-SUFFIX, event.mackeeper.com
 DOMAIN-SUFFIX, mackeeperapp.mackeeper.com
 DOMAIN-SUFFIX, zryydi.com
-
-# > Makeding (苏州思杰马克丁)
 DOMAIN-SUFFIX, cjmakeding.com
 DOMAIN-SUFFIX, makeding.com
-
-# > 蘑菇街
 DOMAIN-SUFFIX, traffic.mogujie.com
-
-# > 猫扑 (Mop)
 DOMAIN-SUFFIX, pub.mop.com
 DOMAIN-SUFFIX, union.mop.com
-
-# > Microsoft
 DOMAIN-SUFFIX, c.msn.com.cn
 DOMAIN-SUFFIX, crl.microsoft.com
 DOMAIN-SUFFIX, ieonline.microsoft.com
@@ -1513,11 +1056,7 @@ DOMAIN-SUFFIX, ads1.msn.com
 DOMAIN-SUFFIX, ads2.msn.com
 DOMAIN-SUFFIX, bingads.microsoft.com
 DOMAIN-SUFFIX, rads.msn.com
-
-# > 妈妈网
 DOMAIN-SUFFIX, ad.mama.cn
-
-# > 美团
 DOMAIN-SUFFIX,meituan.xn
 DOMAIN-SUFFIX,meituan.yoga
 DOMAIN-SUFFIX,meituangov.cn
@@ -1528,13 +1067,8 @@ DOMAIN-SUFFIX,ad.e.waimai.sankuai.com
 DOMAIN-SUFFIX,mads.meituan.com
 DOMAIN-SUFFIX,dreport.meituan.net
 DOMAIN-SUFFIX,d.meituan.net
-
-# > 美颜相机
-# 去首页和轮播广告
 DOMAIN, adui.tg.meitu.com
 DOMAIN, aaid.uyunad.com
-
-# > 美图秀秀
 DOMAIN-SUFFIX, corp.meitu.com
 DOMAIN-SUFFIX, gg.meitu.com
 DOMAIN-SUFFIX, message.meitu.com
@@ -1547,11 +1081,7 @@ DOMAIN-SUFFIX, xiuxiu.mobile.meitudata.com
 DOMAIN-SUFFIX, dc.meitustat.com
 DOMAIN-SUFFIX, mdc.meitustat.com
 DOMAIN-SUFFIX, rabbit.meitustat.com
-
-# > 美柚
 DOMAIN, ad.seeyouyima.com
-
-# > 魅族 (Meizu)
 DOMAIN-SUFFIX, api-flow.flyme.cn
 DOMAIN-SUFFIX, bro.flyme.cn
 DOMAIN-SUFFIX, t-e.flyme.cn
@@ -1573,18 +1103,12 @@ DOMAIN-SUFFIX, push.res.meizu.com
 DOMAIN-SUFFIX, reader.res.meizu.com
 DOMAIN-SUFFIX, upush.res.meizu.com
 DOMAIN-SUFFIX, aries.mzres.com
-
-# > 买单吧
 DOMAIN-KEYWORD,c-hzgt2.getui.com
-
-# > 民生银行
 DOMAIN-KEYWORD,cm-10-134.getui.com
 DOMAIN-KEYWORD,sdk.open.talk.getui.com
 DOMAIN-KEYWORD,cm-10-35.getui.com
 DOMAIN-KEYWORD,c-hzgt2.getui.com
 DOMAIN-SUFFIX,sdk.open.talk.igexin.com
-
-# > 墨迹天气
 DOMAIN-KEYWORD,me.api.moji.com
 DOMAIN-KEYWORD,android.bugly.qq.com
 DOMAIN-KEYWORD,av1.xdrig.com
@@ -1599,8 +1123,6 @@ DOMAIN-SUFFIX, app.moji001.com
 DOMAIN-SUFFIX, ugc.moji001.com
 DOMAIN-SUFFIX, cdn.moji002.com
 DOMAIN-SUFFIX, cdn2.moji002.com
-
-# > 咪咕视频
 DOMAIN-SUFFIX,ad.cmvideo.cn
 DOMAIN, ggc.cmvideo.cn
 DOMAIN, ggv.cmvideo.cn
@@ -1609,11 +1131,7 @@ DOMAIN, ggx03.miguvideo.com
 DOMAIN, ggic03.miguvideo.com
 DOMAIN, ggmk.miguvideo.com
 DOMAIN, ggadoffline.miguvideo.com
-
-# > 米家
 DOMAIN, sdkconfig.ad.xiaomi.com
-
-# > 芒果TV
 DOMAIN, dflow.bz.mgtv.com
 DOMAIN, encounter.bz.mgtv.com
 DOMAIN, floor.bz.mgtv.com
@@ -1643,61 +1161,35 @@ DOMAIN-SUFFIX,web.da.mgtv.com
 DOMAIN-SUFFIX,x.da.mgtv.com
 DOMAIN-SUFFIX,y.da.mgtv.com
 DOMAIN-SUFFIX,da.mgtv.com
-
-
-# >>>>>>>>>>>>>>> ✅ N ✅ <<<<<<<<<<<<<<
-# > Naver
 DOMAIN-SUFFIX, ad.naver.com
 DOMAIN-SUFFIX, adcr.naver.com
 DOMAIN-SUFFIX, adcreative.naver.com
 DOMAIN-SUFFIX, adimg3.search.naver.net
-
-# > New Relic
 DOMAIN-SUFFIX, newrelic.com
 DOMAIN-SUFFIX, js-agent.newrelic.com
 DOMAIN-SUFFIX, bam.nr-data.net
-
-
-
-# >>>>>>>>>>>>>>> ✅ O ✅ <<<<<<<<<<<<<<
-# > Openmultimedia
 DOMAIN-SUFFIX, ad.openmultimedia.biz
-
-# > Optimix（奥迪美）
 DOMAIN-SUFFIX, bx.optimix.asia
 DOMAIN-SUFFIX, bx01.optimix.asia
 DOMAIN-SUFFIX, c03.optimix.asia
 DOMAIN-SUFFIX, s03.optimix.asia
 DOMAIN-SUFFIX, optimix.cn
-
-# > Oupeng (欧朋)
 DOMAIN-SUFFIX, ezine.oupeng.com
 DOMAIN-SUFFIX, img-ad.oupeng.com
 DOMAIN-SUFFIX, notify.oupeng.com
 DOMAIN-SUFFIX, startup.oupeng.com
 DOMAIN-SUFFIX, c.bxb.oupeng.com
 DOMAIN-SUFFIX, r.bxb.oupeng.com
-
-# > Outfit7（会说话的汤姆猫）
 DOMAIN-SUFFIX, apps.outfit7.com
 DOMAIN-SUFFIX, apps2.outfit7.com
 DOMAIN-SUFFIX, cdn.outfit7.com
 DOMAIN-SUFFIX, cdn-gcs.outfit7.com
 DOMAIN-SUFFIX, events-api.outfit7.net
-
-# > OPPO
 DOMAIN, adsfs.oppomobile.com
 DOMAIN-SUFFIX,ads.oppomobile.com
-
-# > Outlook
 DOMAIN, acdn.adnxs.com
 DOMAIN, mediation.adnxs.com
 DOMAIN, sin3-ib.adnxs.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ P ✅ <<<<<<<<<<<<<<
-# > PPTV
 DOMAIN, ads.aplus.pptv.com
 DOMAIN, ads.aplusapi.pptv.com
 DOMAIN, asimgs.pplive.cn
@@ -1712,32 +1204,18 @@ DOMAIN-SUFFIX, app.aplus.pptv.com
 DOMAIN-SUFFIX, as.aplus.pptv.com
 DOMAIN-SUFFIX, jp.as.pptv.com
 DOMAIN-SUFFIX, static.g.pptv.com
-
-# > Photoable
 DOMAIN, regist.fotoable.com
 DOMAIN, cdn.adapi.fotoable.com
-
-# > PeanutWiFi
 DOMAIN, adnew.wifi8.com
 DOMAIN, adfile.wifi8.com
-
-# > 皮皮虾
-# 推荐视频不能预览
 DOMAIN-KEYWORD,log-api.pangolin-sdk-toutiao-b.com
 DOMAIN-KEYWORD,log-api.pangolin-sdk-toutiao.com
 DOMAIN-KEYWORD,api-access.pangolin-sdk-toutiao.com
-
-# > 澎湃新闻
 DOMAIN, admonitor.thepaper.cn
 DOMAIN, adpai.thepaper.cn
 DOMAIN, imgadpai.thepaper.cn
 DOMAIN-SUFFIX, ad.thepaper.cn
 DOMAIN-SUFFIX, imgad.thepaper.cn
-
-
-
-# >>>>>>>>>>>>>>> ✅ Q ✅ <<<<<<<<<<<<<<
-# > QQ音乐
 DOMAIN, adstats.tencentmusic.com
 DOMAIN, ad.tencentmusic.com
 DOMAIN, adcdn.tencentmusic.com
@@ -1770,13 +1248,9 @@ DOMAIN, amsweb-cdn-gz-1258344696.file.myqcloud.com
 DOMAIN, wallpaper-1258344696.file.myqcloud.com
 DOMAIN, xs.gdt.qq.com
 IP-CIDR, 120.222.240.171/32, no-resolve
-
-# > 蜻蜓FM
 DOMAIN, ad.qingting.fm
 DOMAIN, adlaunch.qingting.fm
 DOMAIN, ad-cdn.qingting.fm
-
-# > 七猫小说
 DOMAIN, cdn-new-ad.wtzw.com
 DOMAIN, a-remad.qm989.com
 DOMAIN, mobads.baidu.com
@@ -1784,8 +1258,6 @@ DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN, qzs.gdtimg.com
 DOMAIN, mobads-pre-config.cdn.bcebos.com
 DOMAIN, pgdt.ugdtimg.com
-
-# > 汽车之家
 DOMAIN-KEYWORD,adm3.autoimg.cn
 DOMAIN-KEYWORD,collectionpv.che168.com
 DOMAIN-KEYWORD,adproxy.autohome.com
@@ -1819,15 +1291,8 @@ DOMAIN-SUFFIX, activity.app.autohome.com.cn
 DOMAIN-SUFFIX, public.app.autohome.com.cn
 DOMAIN-SUFFIX, push.app.autohome.com.cn
 DOMAIN-SUFFIX, h.pcd.autohome.com.cn
-
-# > 齐鲁网
 DOMAIN-SUFFIX, g3.iqilu.com
 DOMAIN-SUFFIX, g4.iqilu.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ R ✅ <<<<<<<<<<<<<<
-# > 人人视频
 DOMAIN-SUFFIX, ad.rr.tv
 DOMAIN-SUFFIX, ebp.renren.com
 DOMAIN-SUFFIX, jebe.renren.com
@@ -1835,21 +1300,12 @@ DOMAIN-SUFFIX, bolt.jebe.renren.com
 DOMAIN-SUFFIX, cupid.jebe.renren.com
 DOMAIN-SUFFIX, shaft.jebe.renren.com
 DOMAIN-SUFFIX, xray.jebe.renren.com
-
-# > 人民网
 DOMAIN-SUFFIX, pmm.people.com.cn
 DOMAIN-SUFFIX, a1.peoplecdn.cn
-
-
-
-# >>>>>>>>>>>>>>> ✅ S ✅ <<<<<<<<<<<<<<
-# > Sape
 DOMAIN-SUFFIX, sape.ru
 DOMAIN-SUFFIX, cdn-rtb.sape.ru
 DOMAIN-SUFFIX, dispenser-rtb.sape.ru
 DOMAIN-SUFFIX, ssp-rtb.sape.ru
-
-# > Soul
 DOMAIN, soul-ad.soulapp.cn
 DOMAIN, ad-r.soulapp.cn
 DOMAIN, ad-reward.soulapp.cn
@@ -1859,22 +1315,14 @@ IP-CIDR, 47.97.215.55/32, no-resolve
 IP-CIDR, 47.99.42.29/32, no-resolve
 IP-CIDR, 120.27.235.201/32, no-resolve
 IP-CIDR, 121.196.197.147/32, no-resolve
-
-# > Snapchat
 DOMAIN, ads.snapchat.com
 DOMAIN, adsapi.snapchat.com
-
-# > 盛趣游戏
 DOMAIN-SUFFIX, adrs.sdo.com
-
-# > 苏宁易购
 DOMAIN-SUFFIX, show.suning.beer
 DOMAIN-SUFFIX, apm.suning.cn
 DOMAIN-SUFFIX, mads.suning.com
 DOMAIN-SUFFIX, ssac.suning.com
 DOMAIN-SUFFIX, tad.suning.com
-
-# > 搜狐
 DOMAIN-SUFFIX,ad.sohu.com
 DOMAIN-SUFFIX,ads.sohu.com
 DOMAIN-SUFFIX,aty.sohu.com
@@ -1898,8 +1346,6 @@ DOMAIN-SUFFIX, xls.go.sohu.com
 DOMAIN-SUFFIX, ad.mail.sohu.com
 DOMAIN-SUFFIX, 3rd.t.sohu.com
 DOMAIN-SUFFIX, 888.tv.sohu.com
-
-# > 搜狗
 DOMAIN-SUFFIX,epro.sogou.com
 DOMAIN-SUFFIX,golden1.sogou.com
 DOMAIN-SUFFIX,inte.sogou.com
@@ -1918,7 +1364,6 @@ DOMAIN-SUFFIX,bazinga.mse.sogou.com
 DOMAIN-SUFFIX,bite.theta.sogoucdn.com
 DOMAIN-SUFFIX,brand.sogou.com
 DOMAIN-SUFFIX,bsiet.husky.sogou.com
-# 屏蔽京东和搜狗收集信息 @jFrecht
 DOMAIN-SUFFIX,jdqd.jd.com
 DOMAIN-SUFFIX,shouji.sougou.com
 DOMAIN-SUFFIX, cpc.sogou.com
@@ -1978,20 +1423,9 @@ DOMAIN-SUFFIX, gif.lu.sogoucdn.com
 DOMAIN-SUFFIX, png.lu.sogoucdn.com
 DOMAIN-SUFFIX, inte.theta.sogoucdn.com
 DOMAIN-SUFFIX, dl.wan.sogoucdn.com
-
-# > 搜狗输入法
-# DOMAIN-SUFFIX, business-cdn.shouji.sogou.com
 DOMAIN-SUFFIX, push-service-ios.sginput.qq.com
-
-# > 深圳通
-# 微信小程序
 DOMAIN-SUFFIX,wxsnsdythumb.wxs.qq.com
-
-# > 收钱吧
-# 买单小程序去广告
 DOMAIN, ads-shopping.shouqianba.com
-
-# > 什么值得买
 DOMAIN, aaid.uyunad.com
 DOMAIN, acs4baichuan.m.taobao.com
 DOMAIN, adashxgc.ut.taobao.com
@@ -2003,32 +1437,17 @@ DOMAIN, sec.umeng.com
 DOMAIN, ulogs.umeng.com
 DOMAIN, ynuf.aliapp.org
 DOMAIN-SUFFIX, res-ga.smzdm.com
-
-# > 手机中国
 DOMAIN-SUFFIX, pic.cnmo-img.com.cn
 DOMAIN-SUFFIX, icon.cnmo.com
 DOMAIN-SUFFIX, js.cnmo.com
-
-# > 数盟 (Shuzilm)
 DOMAIN-SUFFIX, shuzilm.cn
 DOMAIN-SUFFIX, api.shuzilm.cn
 DOMAIN-SUFFIX, daa.shuzilm.cn
 DOMAIN-SUFFIX, dai.shuzilm.cn
 DOMAIN-SUFFIX, stream.shuzilm.cn
-
-# > 闪萌
 DOMAIN-SUFFIX, ad.weshineapp.com
-
-# > 世纪佳缘
 DOMAIN-SUFFIX, ad.jiayuan.com
-
-# > 书旗小说
 DOMAIN-SUFFIX, ut2.shuqistat.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ T ✅ <<<<<<<<<<<<<<
-# > Tanwan (贪玩)
 DOMAIN-SUFFIX, mytanwan.com
 DOMAIN-SUFFIX, tanwanyx.com
 DOMAIN-SUFFIX, app.tanwan.com
@@ -2041,35 +1460,23 @@ DOMAIN-SUFFIX, sy.flash.mytanwan.com
 DOMAIN-SUFFIX, b.code.tanwanyx.com
 DOMAIN-SUFFIX, hv.code.tanwanyx.com
 DOMAIN-SUFFIX, xd.code.tanwanyx.com
-
-# > 淘淘搜
 DOMAIN-SUFFIX, img.taotaosou.cn
 DOMAIN-SUFFIX, img01.taotaosou.cn
 DOMAIN-SUFFIX, re.taotaosou.com
 DOMAIN-SUFFIX, show.kc.taotaosou.com
-
-# > Tumblr
 DOMAIN-SUFFIX, 92x.tumblr.com
 DOMAIN-SUFFIX, its-dori.tumblr.com
 DOMAIN-SUFFIX, 31.media.tumblr.com
-
-# > Twitch
 DOMAIN-SUFFIX, fan.twitch.tv
 DOMAIN-SUFFIX, spade.twitch.tv
-
-# > Turn
 DOMAIN-SUFFIX, ad.turn.com
 DOMAIN-SUFFIX, d.turn.com
-
-# > Twitter
 DOMAIN-SUFFIX, ads-twitter.com
 DOMAIN-SUFFIX, p.twitter.com
 DOMAIN-SUFFIX, scribe.twitter.com
 DOMAIN-SUFFIX, syndication.twitter.com
 DOMAIN-SUFFIX, syndication-o.twitter.com
 DOMAIN-SUFFIX, urls.api.twitter.com
-
-# > TubeMax
 DOMAIN-SUFFIX,adjust.com
 DOMAIN-SUFFIX,applvn.com
 DOMAIN-SUFFIX,app-measurement.com
@@ -2078,8 +1485,6 @@ DOMAIN-SUFFIX,applovin.com
 DOMAIN-SUFFIX,appier.net
 DOMAIN-SUFFIX,adsmoloco.com
 DOMAIN-SUFFIX,adcanvas.com
-
-# > Talkatone
 DOMAIN-SUFFIX,tappx.com
 DOMAIN-SUFFIX,impression.link
 DOMAIN-SUFFIX,jampp.com
@@ -2106,7 +1511,6 @@ DOMAIN-SUFFIX,gum.criteo.com
 DOMAIN-SUFFIX,smaato.net
 DOMAIN-SUFFIX,spadsync.com
 DOMAIN-SUFFIX,ads.inmobi.com
-#DOMAIN-SUFFIX,akamaized.net
 DOMAIN-SUFFIX,spadsync.com
 DOMAIN-SUFFIX,tpc.googlesyndication.com
 DOMAIN-SUFFIX,googleadsserving.cn
@@ -2114,15 +1518,11 @@ DOMAIN-SUFFIX,googleads.g.doubleclick.net
 DOMAIN-SUFFIX,inner-active.mobi
 DOMAIN-SUFFIX,4dvertible.com
 DOMAIN-SUFFIX,smadex.com
-
-# > 天神
 DOMAIN, track.tenjin.com
 DOMAIN, track.tenjin.io
 DOMAIN, errlog.umeng.com
 DOMAIN, lf9-cdn-tos.bytegecko.com
 DOMAIN, novel.pangolin-sdk-toutiao.com
-
-# > 淘宝
 DOMAIN-SUFFIX,apoll.m.taobao.com
 DOMAIN-SUFFIX,h-adashx.ut.taobao.com
 DOMAIN-SUFFIX,w.m.taobao.com
@@ -2155,8 +1555,6 @@ DOMAIN-SUFFIX,click.tz.simba.taobao.com
 DOMAIN-SUFFIX,stat.simba.taobao.com
 DOMAIN-SUFFIX,m-adash.m.taobao.com
 DOMAIN-SUFFIX,adashbc.m.taobao.com
-
-# >  腾讯系
 DOMAIN-SUFFIX,activeqq.3g.qq.com
 DOMAIN-SUFFIX,ad.qq.com
 DOMAIN-SUFFIX,adping.qq.com
@@ -2196,17 +1594,11 @@ DOMAIN-SUFFIX, swa.gtimg.com
 DOMAIN-SUFFIX, tui.gtimg.com
 DOMAIN-SUFFIX, wa.gtimg.com
 DOMAIN-SUFFIX, wb.gtimg.com
-
-# > 腾讯智慧
 DOMAIN-SUFFIX, tencentmind.com
 DOMAIN-SUFFIX, p.tencentmind.com
-
-# > 同花顺
 DOMAIN, adm.10jqka.com.cn
 DOMAIN, stat.10jqka.com.cn
 DOMAIN-SUFFIX, ad.thsi.cn
-
-# > 迅雷
 DOMAIN-SUFFIX, adsp.xunlei.com
 DOMAIN-SUFFIX, static-xl9-ssl.xunlei.com
 DOMAIN-SUFFIX, biz.live.xunlei.com
@@ -2223,17 +1615,11 @@ DOMAIN-SUFFIX, hub5pn.wap.sandai.net
 DOMAIN-SUFFIX, etl.xlmc.sandai.net
 DOMAIN-SUFFIX, test.api.xlmc.sandai.net
 DOMAIN-SUFFIX, pre.api.tw06.xlmc.sandai.net
-
-# > 团油
 DOMAIN-KEYWORD,img1.czb365.com
-
-# > 同盾
 DOMAIN-SUFFIX, fraudmetrix.cn
 DOMAIN-SUFFIX, fp.fraudmetrix.cn
 DOMAIN-SUFFIX, fptest.fraudmetrix.cn
 DOMAIN-SUFFIX, statictest.fraudmetrix.cn
-
-# > 太平洋电脑
 DOMAIN-SUFFIX, iad0ssl.pcauto.com.cn
 DOMAIN-SUFFIX, imgad0.pcauto.com.cn
 DOMAIN-SUFFIX, ivy.pcauto.com.cn
@@ -2246,8 +1632,6 @@ DOMAIN-SUFFIX, count6.pconline.com.cn
 DOMAIN-SUFFIX, iad0ssl.pconline.com.cn
 DOMAIN-SUFFIX, imgad0.pconline.com.cn
 DOMAIN-SUFFIX, ivy.pconline.com.cn
-
-# > 天天看看
 DOMAIN-SUFFIX, biz5.kankan.com
 DOMAIN-SUFFIX, distf.kankan.com
 DOMAIN-SUFFIX, float.kankan.com
@@ -2255,19 +1639,10 @@ DOMAIN-SUFFIX, kkpgv.kankan.com
 DOMAIN-SUFFIX, kkpgv2.kankan.com
 DOMAIN-SUFFIX, cpm.cm.kankan.com
 DOMAIN-SUFFIX, count.cpm.cm.kankan.com
-
-# > 途虎养车
 DOMAIN, analytics.tuhu.com
 DOMAIN, ta.tuhu.cn
-
-
-
-# >>>>>>>>>>>>>>> ✅ U ✅ <<<<<<<<<<<<<<
-# > Urban Airship
 DOMAIN-SUFFIX, urbanairship.com
 DOMAIN-SUFFIX, combine.urbanairship.com
-
-# > UC浏览器
 DOMAIN, safe.ucweb.com
 DOMAIN, px.ucweb.com
 DOMAIN, navigis.uc.cn
@@ -2356,14 +1731,7 @@ DOMAIN-SUFFIX, vs2.gzcu.u3.ucweb.com
 DOMAIN-SUFFIX, vs7.gzcu.u3.ucweb.com
 DOMAIN-SUFFIX, vs8.gzcu.u3.ucweb.com
 DOMAIN-SUFFIX, slot.union.ucweb.com
-
-# > Unity Ads
 DOMAIN-SUFFIX, config.unityads.unity3d.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ V ✅ <<<<<<<<<<<<<<
-# > Vivo
 DOMAIN, adlog.vivo.com.cn
 DOMAIN, adreq.vivo.com.cn
 DOMAIN, ads-marketing-vivofs.vivo.com.cn
@@ -2373,18 +1741,9 @@ DOMAIN, adxlog.vivo.com.cn
 DOMAIN, vcardsdkservice.vivo.com.cn
 DOMAIN-KEYWORD,stsdk.vivo.com.cn
 DOMAIN-KEYWORD,stsdk.vivoglobal.com
-
-# > VIVO商城
 DOMAIN-KEYWORD,paradisestatic.vivo.com.cn
-
-
-
-# >>>>>>>>>>>>>>> ✅ W ✅ <<<<<<<<<<<<<<
-# > Whale Cloud (鲸云)
 DOMAIN-SUFFIX, whalecloud.com
 DOMAIN-SUFFIX, feedback.whalecloud.com
-
-# > Waps（无线广告交易中心）
 DOMAIN-SUFFIX, waps.cn
 DOMAIN-SUFFIX, app.waps.cn
 DOMAIN-SUFFIX, wapx.cn
@@ -2394,15 +1753,11 @@ DOMAIN-SUFFIX, imgcdn.wapx.cn
 DOMAIN-SUFFIX, push.wapx.cn
 DOMAIN-SUFFIX, wapscdn.wapx.cn
 DOMAIN-SUFFIX, wapx.com
-
-# > Wostore (联通沃商店)
 DOMAIN-SUFFIX, appspromote.wostore.cn
 DOMAIN-SUFFIX, secpay.wostore.cn
 DOMAIN-SUFFIX, unilog.wostore.cn
 DOMAIN-SUFFIX, unipaydl.wostore.cn
 DOMAIN-SUFFIX, unipayupg.wostore.cn
-
-# > WiFi万能钥匙
 DOMAIN-KEYWORD,app.51y5.net
 DOMAIN-KEYWORD,apiinit.amap.com
 DOMAIN-KEYWORD,c.51y5.net
@@ -2421,13 +1776,8 @@ DOMAIN-KEYWORD,insurance.lianwifi.com
 DOMAIN-KEYWORD,config.51y5.net
 DOMAIN-KEYWORD,static.wkanx.com
 DOMAIN-KEYWORD,config.y5en.com
-# 万能钥匙专业版
-# 感谢#All in 梭哈分享
 DOMAIN-SUFFIX,mi.gdt.qq.com
-# 去除导航栏免费短剧
 DOMAIN, taichi.51y5.net
-
-# > 网易
 DOMAIN-SUFFIX,dsp.youdao.com
 DOMAIN-SUFFIX,union.youdao.com
 DOMAIN, ad.bn.netease.com
@@ -2521,36 +1871,16 @@ DOMAIN-SUFFIX, impservicetest.dictapp.youdao.com
 DOMAIN-SUFFIX, clkservice.mail.youdao.com
 DOMAIN-SUFFIX, clkservice.union.youdao.com
 DOMAIN-SUFFIX, log.yex.youdao.com
-
-# > 威锋
-# 广告联盟已包含
-#DOMAIN-SUFFIX, aoodoo.feng.com
-#DOMAIN-SUFFIX, push.feng.com
-#DOMAIN-SUFFIX, aoodoo.weiphone.com
-
-# > 豌豆荚
 DOMAIN-SUFFIX, push.wandoujia.com
-
-# > 唯品会
 DOMAIN-SUFFIX, n-st.vip.com
 DOMAIN-SUFFIX, api.union.vip.com
 DOMAIN-SUFFIX, ms.vipstatic.com
-
-# > 歪麦霸王餐
-# 去开屏 
 DOMAIN-SUFFIX, ad.gameley.com
 DOMAIN-SUFFIX, zlsdk.1rtb.net
-
-
-
-# >>>>>>>>>>>>>>> ✅ X ✅ <<<<<<<<<<<<<<
-# > 讯飞输入法
 DOMAIN-KEYWORD,ossp.voicecloud.cn
 DOMAIN-KEYWORD,bj.imp.voiceads.cn
 DOMAIN-KEYWORD,m.panda.voiceads.cn
 DOMAIN-KEYWORD,iflyad.bj.openstorage.cn
-
-# > 喜马拉雅
 DOMAIN, adsehera.ximalaya.com
 DOMAIN, adse.wsa.ximalaya.com
 DOMAIN, adbehavior.ximalaya.com
@@ -2560,8 +1890,6 @@ DOMAIN-SUFFIX, adse.ximalaya.com
 DOMAIN-SUFFIX, adse-v2.ximalaya.com
 DOMAIN-SUFFIX, open.ximalaya.com
 DOMAIN-SUFFIX, upos-app.ximalaya.com
-
-# > 小米
 DOMAIN-KEYWORD, XiaoQiang
 DOMAIN-SUFFIX, ad.mi.com
 DOMAIN-SUFFIX, ad1.xiaomi.com
@@ -2619,17 +1947,9 @@ DOMAIN-SUFFIX, mivideo.g.mi.com
 DOMAIN-SUFFIX, a.hl.mi.com
 DOMAIN-SUFFIX, api.jr.mi.com
 DOMAIN-SUFFIX, a.union.mi.com
-
-# > 小小影视
 DOMAIN, 39d83s.com
-
-# > 小利生活
 DOMAIN-KEYWORD,mpos-pic.helipay.com
-
-# > 小爱音箱
 DOMAIN, mistat.xiaomi.com
-
-# > 晓晓优选
 DOMAIN-SUFFIX, adintl.cn
 DOMAIN-SUFFIX, zhangyuyidong.cn
 DOMAIN-SUFFIX, 1sapp.com
@@ -2651,8 +1971,6 @@ DOMAIN-SUFFIX, ad.bwton.com
 DOMAIN-SUFFIX, api.wxcjgg.cn
 DOMAIN-SUFFIX, shunchangzhixing.com
 IP-CIDR, 114.132.165.205/32, no-resolve
-
-# > 新浪
 DOMAIN-SUFFIX, ad.sina.com.cn
 DOMAIN-SUFFIX, ad4.sina.com.cn
 DOMAIN-SUFFIX, adbox.sina.com.cn
@@ -2769,17 +2087,11 @@ DOMAIN-SUFFIX, s3.pfp.sina.net
 DOMAIN-SUFFIX, adimages.sina.com.hk
 DOMAIN-SUFFIX, oascentral.sina.com.hk
 DOMAIN-SUFFIX, dd.iask.cn
-
-# > 新华网
 DOMAIN-SUFFIX, tmisc.home.news.cn
 DOMAIN-SUFFIX, webd.home.news.cn
-
-# > 新民网
 DOMAIN-SUFFIX, iads.xinmin.cn
 DOMAIN-SUFFIX, total.xinmin.cn
 DOMAIN-SUFFIX, www2.xinmin.cn
-
-# > 寻医问药
 DOMAIN-SUFFIX, a.xywy.com
 DOMAIN-SUFFIX, bdmjs.xywy.com
 DOMAIN-SUFFIX, bdmm.xywy.com
@@ -2788,16 +2100,7 @@ DOMAIN-SUFFIX, hao123.xywy.com
 DOMAIN-SUFFIX, page.xywy.com
 DOMAIN-SUFFIX, stat-y.xywy.com
 DOMAIN-SUFFIX, stat-z.xywy.com
-
-# > 雪球
 DOMAIN-SUFFIX, ad.xueqiu.com
-# 可以去掉倒计时，但是误杀很多图片，默认关闭
-# DOMAIN-KEYWORD, xqimg.imedao.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ Y ✅ <<<<<<<<<<<<<<
-# > Yahoo
 DOMAIN-SUFFIX, adss.yahoo.com
 DOMAIN-SUFFIX, beap-bc.yahoo.com
 DOMAIN-SUFFIX, comet.yahoo.com
@@ -2839,33 +2142,21 @@ DOMAIN, ads.auctions.yahoo.com
 DOMAIN, ads.finance.yahoo.com
 DOMAIN, ads.yahoo.com
 DOMAIN, ads.yahoo.de
-
-# > 一点资讯
 DOMAIN-SUFFIX, imagelx.yidianzixun.com
 DOMAIN-SUFFIX, l.yidianzixun.com
 DOMAIN-SUFFIX, lx-upload-log.yidianzixun.com
 DOMAIN-SUFFIX, oppo.yidianzixun.com
 DOMAIN-SUFFIX, s.yidianzixun.com
-
-# > 音悦Tai
 DOMAIN-SUFFIX, shop.yinyuetai.com
 DOMAIN-SUFFIX, statisticsv2.yinyuetai.com
 DOMAIN-SUFFIX, shop.admin.yinyuetai.com
 DOMAIN-SUFFIX, t.collect.yinyuetai.com
 DOMAIN-SUFFIX, client.stats.yinyuetai.com
-
-# > 游迅网
 DOMAIN-SUFFIX, ccr.yxdown.com
 DOMAIN-SUFFIX, gg.yxdown.com
 DOMAIN-SUFFIX, ggr.yxdown.com
-
-# > YY直播平台
 DOMAIN-SUFFIX, gt.yy.com
-
-# > 亚信科技
 DOMAIN-SUFFIX, ad.asiainfo.com
-
-# > 悠易互通
 DOMAIN-SUFFIX, yoyi.com.cn
 DOMAIN-SUFFIX, aim.yoyi.com.cn
 DOMAIN-SUFFIX, air.yoyi.com.cn
@@ -2885,8 +2176,6 @@ DOMAIN-SUFFIX, d.yoyi.tv
 DOMAIN-SUFFIX, js.yoyi.tv
 DOMAIN-SUFFIX, g.d.yoyi.tv
 DOMAIN-SUFFIX, t.d.yoyi.tv
-
-# > 云闪付
 DOMAIN, ads.95516.com
 DOMAIN, cm-10-138.getui.com
 DOMAIN, sdk.open.talk.getui.net
@@ -2894,33 +2183,20 @@ DOMAIN, sdk-conf.getui.com
 DOMAIN, switch.cup.com.cn
 DOMAIN, tysdk.95516.com
 DOMAIN, ads.cup.com.cn
-
-# > 云之家
 DOMAIN-SUFFIX, ad.yunzhijia.com
-
-# > 优酷
 DOMAIN-SUFFIX, partner.uc.cn
 DOMAIN-SUFFIX, ubixioe.com
 DOMAIN-SUFFIX, uczzd.cn
 DOMAIN-SUFFIX, ranfenghd.com
 DOMAIN-SUFFIX, zconfig.alibabausercontent.com
 DOMAIN-SUFFIX, bgg.baidu.com
-# DOMAIN-SUFFIX, gdt.qq.com
-# DOMAIN-SUFFIX, sdk.e.qq.com
-# DOMAIN-SUFFIX, mazu.m.qq.com
-# DOMAIN-SUFFIX, snowflake.qq.com
-# DOMAIN-SUFFIX, acz.youku.com
 DOMAIN-SUFFIX, adx-core.youku.com
 DOMAIN-SUFFIX, adx-open-service.youku.com
 DOMAIN-SUFFIX, rhdc-acs.youku.com
-# DOMAIN-SUFFIX, cad.youku.com
-# DOMAIN-SUFFIX, sjarvis.taobao.com
 DOMAIN, httpdns.alicdn.com
 DOMAIN, adsmind.ugdtimg.com
 DOMAIN, amdc.m.youku.com
 DOMAIN, apiv4-iyes.youku.com
-# DOMAIN, iyes.youku.com
-# DOMAIN, mc.atm.youku.com
 DOMAIN, yk-ssp.ad.youku.com
 DOMAIN, ykad-data.youku.com
 DOMAIN, ad.mobile.youku.com
@@ -2928,28 +2204,6 @@ DOMAIN-SUFFIX, ad.api.3g.tudou.com
 DOMAIN-SUFFIX, ad.api.3g.youku.com
 DOMAIN-SUFFIX, ad.api.mobile.youku.com
 DOMAIN-SUFFIX, gamex.mobile.youku.com
-# DOMAIN-SUFFIX, actives.youku.com
-# DOMAIN-SUFFIX, store.tv.api.3g.youku.com
-# DOMAIN-SUFFIX, store.xl.api.3g.youku.com
-# DOMAIN-SUFFIX, a-dxk.play.api.3g.youku.com
-# DOMAIN-SUFFIX, b.smartvideo.youku.com
-# DOMAIN-SUFFIX, c.yes.youku.com
-# DOMAIN-SUFFIX, das.api.youku.com
-# DOMAIN-SUFFIX, das.mobile.youku.com
-# DOMAIN-SUFFIX, dev-push.m.youku.com
-# DOMAIN-SUFFIX, push.m.youku.com
-# DOMAIN-SUFFIX, sdk.m.youku.com
-# DOMAIN-SUFFIX, dl.g.youku.com
-# DOMAIN-SUFFIX, dmapp.youku.com
-# DOMAIN-SUFFIX, hudong.pl.youku.com
-# DOMAIN-SUFFIX, huodong.pl.youku.com
-# DOMAIN-SUFFIX, huodong.vip.youku.com
-# DOMAIN-SUFFIX, hz.youku.com
-# DOMAIN-SUFFIX, lstat.youku.com
-# DOMAIN-SUFFIX, m.yes.youku.com
-# DOMAIN-SUFFIX ,mobilemsg.youku.com
-# DOMAIN-SUFFIX, msg.youku.com
-# DOMAIN-SUFFIX, myes.youku.com
 DOMAIN-SUFFIX, p.l.youku.com
 DOMAIN-SUFFIX, r.l.youku.com
 DOMAIN-SUFFIX, v.l.youku.com
@@ -2958,31 +2212,17 @@ DOMAIN-SUFFIX, p-log.ykimg.com
 DOMAIN-SUFFIX, s.p.youku.com
 DOMAIN-SUFFIX, tdrec.youku.com
 DOMAIN-SUFFIX, test.ott.youku.com
-# DOMAIN-SUFFIX, stat.youku.com
-# DOMAIN-SUFFIX, urchin.lstat.youku.com
-# DOMAIN-SUFFIX, val.api.youku.com
-# DOMAIN-SUFFIX, wan.youku.com
-# DOMAIN-SUFFIX, ykatr.youku.com
-# DOMAIN-SUFFIX, ykrec.youku.com
-
-# > 游民星空
 DOMAIN-SUFFIX, ja.gamersky.com
 DOMAIN-SUFFIX, ja1.gamersky.com
-
-# > 易车
 DOMAIN, adx.yiche.com
 DOMAIN, log.ycapp.yiche.com
 DOMAIN-SUFFIX, bglog.bitauto.com
 DOMAIN-SUFFIX, g.bitauto.com
 DOMAIN-SUFFIX, gimg.bitauto.com
 DOMAIN-SUFFIX, gstat.bitauto.com
-
-# > 易查
 DOMAIN-SUFFIX, yicha.cn
 DOMAIN-SUFFIX, adsmart.yicha.cn
 DOMAIN-SUFFIX, tuiguang.yicha.cn
-
-# > 有米
 DOMAIN-SUFFIX, wumii.cn
 DOMAIN-SUFFIX, wumii.com
 DOMAIN-SUFFIX, app.wumii.com
@@ -2993,8 +2233,6 @@ DOMAIN-SUFFIX, r.youmi.net
 DOMAIN-SUFFIX, s.youmi.net
 DOMAIN-SUFFIX, t.youmi.net
 DOMAIN-SUFFIX, aos.wall.youmi.net
-
-# > 央视网
 DOMAIN, galaxy.bjcathay.com
 DOMAIN, mdrecv.app.cntvwb.cn
 DOMAIN, sdapprecv.app.cntvwb.cn
@@ -3016,16 +2254,9 @@ DOMAIN-SUFFIX, cws-cctv.conviva.com
 DOMAIN-SUFFIX, mdrecv.app.cntvwb.cn
 DOMAIN-SUFFIX, sdapprecv.app.cntvwb.cn
 DOMAIN-SUFFIX, vdapprecv.app.cntvwb.cn
-
-# > 央视影音 (CBox)
 DOMAIN-SUFFIX, adxserver.ad.cmvideo.cn
 DOMAIN-SUFFIX, dspserver.ad.cmvideo.cn
 DOMAIN-SUFFIX, openstorage.ad.cmvideo.cn
-
-# > 一刻相册
-# 广告联盟已包含
-
-# > 元聚网络（漫画岛，追书神器，甜瓜小说）
 DOMAIN-SUFFIX, d.1391.com
 DOMAIN-SUFFIX, lyapi.1391.com
 DOMAIN-SUFFIX, lyjk.1391.com
@@ -3035,28 +2266,15 @@ DOMAIN-SUFFIX, mhdtestks3.1391.com
 DOMAIN-SUFFIX, mhdufile.1391.com
 DOMAIN-SUFFIX, mhjk.1391.com
 DOMAIN-SUFFIX, sqtpks3.1391.com
-
-# > 艺龙
 DOMAIN-SUFFIX, d.elong.cn
 DOMAIN-SUFFIX, mhuodong.elong.com
-
-# > 悠视网
 DOMAIN-SUFFIX, g.uusee.com
 DOMAIN-SUFFIX, pop.uusee.com
 DOMAIN-SUFFIX, traffic.uusee.com
-
-# > 游久网
 DOMAIN-SUFFIX, gg.uuu9.com
-
-
-
-# >>>>>>>>>>>>>>> ✅ Z ✅ <<<<<<<<<<<<<<
-# > ZAKER新闻
 DOMAIN-SUFFIX, adm.myzaker.com
 DOMAIN-SUFFIX, ggs.myzaker.com
 DOMAIN-SUFFIX, push-android.myzaker.com
-
-# > 知乎
 USER-AGENT,AVOS*
 DOMAIN, appcloud.zhihu.com
 DOMAIN, appcloud2.in.zhihu.com
@@ -3065,8 +2283,6 @@ DOMAIN, sugar.zhihu.com
 DOMAIN, crash2.zhihu.com
 IP-CIDR, 118.89.204.198/32, no-resolve
 IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128, no-resolve
-
-# > 中关村
 DOMAIN-SUFFIX, apppv.zol.com.cn
 DOMAIN-SUFFIX, cpro.zol.com.cn
 DOMAIN-SUFFIX, dynamic.zol.com.cn
@@ -3085,33 +2301,15 @@ DOMAIN-SUFFIX, ydjs.zol.com.cn
 DOMAIN-SUFFIX, afp.zol-img.com.cn
 DOMAIN-SUFFIX, pic.zol-img.com.cn
 DOMAIN-SUFFIX, api.zol.com
-
-# > 中国移动
 IP-CIDR, 120.240.95.37/32, no-resolve
-
-# > 中国移动云盘
 DOMAIN, ad.mcloud.139.com
-
-# > 中国联通
 DOMAIN-SUFFIX,m1.ad.10010.com
-
-# > 中国电信
 DOMAIN, ad.21cn.com
 DOMAIN, ad.k.21cn.com
 DOMAIN, admarket.21cn.com
 DOMAIN, adshows.21cn.com
 IP-CIDR, 122.229.8.47/32, no-resolve
 IP-CIDR, 122.229.29.89/32, no-resolve
-
-# > 中信银行
-# DOMAIN-SUFFIX, sis.jpush.io
-# DOMAIN-SUFFIX, s.jpush.cn
-# DOMAIN-SUFFIX, jpush.cn
-# DOMAIN-SUFFIX, im64.jpush.cn
-# DOMAIN-SUFFIX, im.jpush.cn
-# DOMAIN-SUFFIX, jpush.html5.qq.com
-
-# > 中华万年历
 DOMAIN-KEYWORD,lkme.cc
 DOMAIN-KEYWORD,api.freed.so
 DOMAIN-KEYWORD,log-dmp.suishenyun.cn
@@ -3122,8 +2320,6 @@ DOMAIN-SUFFIX, ad.51wnl.com
 DOMAIN-SUFFIX, ad-android.51wnl.com
 DOMAIN-SUFFIX, ad.51wnl-cq.com
 DOMAIN-SUFFIX, adextra.51wnl-cq.com
-
-# > 中华网
 DOMAIN-SUFFIX, union.china.com.cn
 DOMAIN-SUFFIX, dvs.china.com
 DOMAIN-SUFFIX, dvsend.china.com
@@ -3131,39 +2327,11 @@ DOMAIN-SUFFIX, dvser.china.com
 DOMAIN-SUFFIX, dvser02.china.com
 DOMAIN-SUFFIX, sssvd.china.com
 DOMAIN-SUFFIX, rank.hit.china.com
-
-# > 中国日报
 DOMAIN-SUFFIX, same.chinadaily.com.cn
 DOMAIN-SUFFIX, usercollection.chinadaily.com.cn
-
-# > 中国国际广播电视网络台（CIBN）
-# DOMAIN-SUFFIX, api.adv.ott.cibntv.net
-# DOMAIN-SUFFIX, adinf.cp11.ott.cibntv.net
-# DOMAIN-SUFFIX, adstat.cp11.ott.cibntv.net
-# DOMAIN-SUFFIX, apklog.cp11.ott.cibntv.net
-# DOMAIN-SUFFIX, cachenotice.cp11.ott.cibntv.net
-# DOMAIN-SUFFIX, ark.cp21.ott.cibntv.net
-# DOMAIN-SUFFIX, dc.cp21.ott.cibntv.net
-# DOMAIN-SUFFIX, atm.cp31.ott.cibntv.net
-# DOMAIN-SUFFIX, ipm.atm.cp31.ott.cibntv.net
-# DOMAIN-SUFFIX, val.atm.cp31.ott.cibntv.net
-# DOMAIN-SUFFIX, valf.atm.cp31.ott.cibntv.net
-# DOMAIN-SUFFIX, aty.cp45.ott.cibntv.net
-# DOMAIN-SUFFIX, agn.aty.cp45.ott.cibntv.net
-# DOMAIN-SUFFIX, m.aty.cp45.ott.cibntv.net
-# DOMAIN-SUFFIX, mmg.aty.cp45.ott.cibntv.net
-# DOMAIN-SUFFIX, de.as.cp61.ott.cibntv.net
-# DOMAIN-SUFFIX, lives.l.cp81.ott.cibntv.net
-# DOMAIN-SUFFIX, news-l.play.cp81.ott.cibntv.net
-
-# > 中国平安
 DOMAIN-SUFFIX, events.pingan.com
-
-# > 真不卡
 DOMAIN-SUFFIX,ttayy.cn
 DOMAIN-SUFFIX,zhengxiaoliu.top
-
-# > 字节跳动
 DOMAIN, ad.zijieapi.com
 DOMAIN, applog.zijieapi.com
 DOMAIN-SUFFIX,-normal-lq.zijieapi.com
@@ -3184,19 +2352,8 @@ DOMAIN-SUFFIX, track.toutiao.com
 DOMAIN-SUFFIX, dm.pstatp.com
 DOMAIN-SUFFIX, pb3.pstatp.com
 DOMAIN-SUFFIX, s3a.pstatp.com
-
-# > 作业帮
 DOMAIN-SUFFIX, bu01.zybang.com
 DOMAIN-SUFFIX, bu02.zybang.com
-
-# > 招钱进宝
-# 广告联盟已包含
-
-
-
-# >>>>>>>>>>>>>>> ✅ # ✅ <<<<<<<<<<<<<<
-# > 广告联盟
-# 若有问题自行设置白名单
 DOMAIN-SUFFIX, miaozhen.com
 DOMAIN-KEYWORD, -ad-sign.byteimg.com
 DOMAIN-KEYWORD, -tos.pstatp.com
@@ -3213,113 +2370,51 @@ DOMAIN-SUFFIX, log.aliyuncs.com
 DOMAIN-SUFFIX, zlsdk.1rtb.net
 DOMAIN-SUFFIX, cdntips.net
 DOMAIN-SUFFIX, tfogc.com
-#DOMAIN-KEYWORD, volc
 AND,((NOT,((DOMAIN,volcengine-kdocs-cache.wpscdn.cn))), (NOT,((DOMAIN,vod-settings.volcvod.com))), (NOT,((DOMAIN,volcengine-kdocs-cache.wpscdn.cn))), (OR,((DOMAIN-KEYWORD,volc))))
 DOMAIN-KEYWORD, umeng
 DOMAIN-SUFFIX, 1a-1791.com
 DOMAIN-SUFFIX, rumble.com
-
-
-# Ad-Stir
 DOMAIN-SUFFIX, ad-stir.com 
-
-# Adadapted
 DOMAIN-SUFFIX, adadapted.com 
 DOMAIN-SUFFIX, ads.adadapted.com 
-
-# AdChina
 DOMAIN-SUFFIX, adchina.com 
 DOMAIN-SUFFIX, adchina.io 
-
-# AddThis
 DOMAIN-SUFFIX, addthis.com 
 DOMAIN-SUFFIX, addthisedge.com 
-
-# Adform
 DOMAIN-KEYWORD, adform 
-
-# Adhouyi (广告后台)
 DOMAIN-SUFFIX, ad.adhouyi.cn 
 DOMAIN-SUFFIX, adhouyi.com 
-
-# Adinall
 DOMAIN-SUFFIX, adinall.com 
-
-# Adition
 DOMAIN-SUFFIX, ad8.adfarm1.adition.com 
 DOMAIN-SUFFIX, dsp.adfarm1.adition.com 
-
-# Adjust
 DOMAIN-SUFFIX, adjust.io 
-
-# Admarvel
 DOMAIN-SUFFIX, admarvel.com
-
-# AdRoll
 DOMAIN-SUFFIX, adroll.com 
-
-# Adtaily
 DOMAIN-SUFFIX, adtaily.com 
-
-# Adups
 DOMAIN-SUFFIX, fota4.adups.cn 
 DOMAIN-SUFFIX, adups.com 
-
-# Adview
 DOMAIN-SUFFIX, adview.cn 
-
-# Adwo
 DOMAIN-SUFFIX, adwo.com 
-
-# Adzerk
 DOMAIN-SUFFIX, adzerk.net 
-
-# Ad-m.asia
 DOMAIN-SUFFIX, sync-dsp.ad-m.asia
-
-# AdColony
 DOMAIN-SUFFIX, adcolony.com
-
-# AerServ
 DOMAIN-SUFFIX, aerserv.com 
-
-# Airpush
 DOMAIN-SUFFIX, airpush.com
-
-# App-Adforce
 DOMAIN-SUFFIX, app-adforce.jp
-
-# Appadhoc
 DOMAIN-SUFFIX, appadhoc.com
 DOMAIN-SUFFIX, sdk.appadhoc.com
-
-# AppsFlyer
 DOMAIN-SUFFIX, appsflyer.com
-
-# Appdriver
 DOMAIN-SUFFIX, appdriver.cn
 DOMAIN-SUFFIX, appdriver.com.cn
-
-# Cacafly
 DOMAIN-SUFFIX, ad.cacafly.com
 DOMAIN-SUFFIX, cacafly.net
-
-# Casale Media
 DOMAIN-SUFFIX, casalemedia.com
 DOMAIN-SUFFIX, as.casalemedia.com
 DOMAIN-SUFFIX, ssum.casalemedia.com
-
-# Chartboost
 DOMAIN-SUFFIX, chartboost.com
-
-# Clicki
 DOMAIN-SUFFIX, clicki.cn
-
-# CNZZ
 DOMAIN-SUFFIX, cnzz.com
 DOMAIN-SUFFIX, s96.cnzz.com
-
-# Criteo
 DOMAIN-SUFFIX, criteo.com
 DOMAIN-SUFFIX, criteo.net
 DOMAIN-SUFFIX, dis.crieto.com
@@ -3329,46 +2424,28 @@ DOMAIN-SUFFIX, gum.criteo.com
 DOMAIN-SUFFIX, rtax.criteo.com
 DOMAIN-SUFFIX, widget.criteo.com
 DOMAIN-SUFFIX, dis.us.criteo.com
-
-# comScore
 DOMAIN-SUFFIX, scorecardresearch.com
 DOMAIN-SUFFIX, b.scorecardresearch.com
 DOMAIN-SUFFIX, sb.scorecardresearch.com
 DOMAIN-SUFFIX, udm.scorecardresearch.com
-
-# Dianjoy
 DOMAIN-SUFFIX, dianjoy.com
 DOMAIN-SUFFIX, a.dianjoy.com
 DOMAIN-SUFFIX, fast-cdn.dianjoy.com
-
-# Dianru
 DOMAIN-SUFFIX, dianru.com
 DOMAIN-SUFFIX, api.dianru.com
 DOMAIN-SUFFIX, api.android.dianru.com
-
-# dtscout
 DOMAIN-KEYWORD, dtscout
 DOMAIN-SUFFIX, dtscout.com
-
-# Exoclick
 DOMAIN-SUFFIX, main.exoclick.com
 DOMAIN-SUFFIX, syndication.exoclick.com
-
-# Exosrv
 DOMAIN-SUFFIX, exosrv.com
 DOMAIN-SUFFIX, ads.exosrv.com
-
-# Flurry
 DOMAIN-SUFFIX, flurry.com
 DOMAIN-SUFFIX, ad.flurry.com
 DOMAIN-SUFFIX, adlog.flurry.com
 DOMAIN-SUFFIX, proton.flurry.com
 DOMAIN-SUFFIX, flurry.cachefly.net
-
-# Guomob (果盟)
 DOMAIN-SUFFIX, guomob.com
-
-# GrowingIO
 DOMAIN-SUFFIX, giocdn.com
 DOMAIN-SUFFIX, growingio.com
 DOMAIN-SUFFIX, api.growingio.com
@@ -3376,11 +2453,7 @@ DOMAIN-SUFFIX, apihk.growingio.com
 DOMAIN-SUFFIX, crashapi.growingio.com
 DOMAIN-SUFFIX, t.growingio.com
 DOMAIN-SUFFIX, tags.growingio.com
-
-# iClick
 DOMAIN-SUFFIX, mfan.iclick.com.cn
-
-# Innity
 DOMAIN-SUFFIX, innity.com
 DOMAIN-SUFFIX, avn.innity.com
 DOMAIN-SUFFIX, cast.innity.com
@@ -3388,39 +2461,25 @@ DOMAIN-SUFFIX, innity.net
 DOMAIN-SUFFIX, cdn.innity.net
 DOMAIN-SUFFIX, cdn.media.innity.net
 DOMAIN-SUFFIX, ssl-cdn.media.innity.net
-
-# Inveno
 DOMAIN-SUFFIX, business.inveno.com
 DOMAIN-SUFFIX, malacca.inveno.com
 DOMAIN-SUFFIX, zuimeitianqi.inveno.com
-
-# InMobi
 DOMAIN-SUFFIX, inmobi.cn
 DOMAIN-SUFFIX, inmobicdn.cn
 DOMAIN-SUFFIX, inmobi.com
 DOMAIN-SUFFIX, inmobi.net
 DOMAIN-SUFFIX, inmobicdn.net
-
-# IronSource
 DOMAIN-SUFFIX, ironsrc.com
 DOMAIN-SUFFIX, supersonic.com
 DOMAIN-SUFFIX, supersonicads.com
-
-# iPinYou (品友互动)
 DOMAIN-SUFFIX, ipinyou.com
-
-# Jesgoo
 DOMAIN-SUFFIX, jesgoo.com
 DOMAIN-SUFFIX, cdn.jesgoo.com
 DOMAIN-SUFFIX, rcv.jesgoo.com
-
-# JuicyAds
 DOMAIN-SUFFIX, juicyads.com
 DOMAIN-SUFFIX, juicyads.in
 DOMAIN-SUFFIX, adserver.juicyads.com
 DOMAIN-SUFFIX, img.jizzads.com
-
-# Kejet
 DOMAIN-SUFFIX, kejet.com
 DOMAIN-SUFFIX, as.kejet.com
 DOMAIN-SUFFIX, code.kejet.com
@@ -3436,26 +2495,14 @@ DOMAIN-SUFFIX, ec.kejet.net
 DOMAIN-SUFFIX, hzdmacore.kejet.net
 DOMAIN-SUFFIX, m.kejet.net
 DOMAIN-SUFFIX, rtb-p.kejet.net
-
-# Keyrun
 DOMAIN-SUFFIX, keyrun.cn
 DOMAIN-SUFFIX, c1.keyrun.cn
 DOMAIN-SUFFIX, keyrun.com
-
-# Kissmetrics
 DOMAIN-SUFFIX, kissmetrics.com
-
-# Krux
 DOMAIN-SUFFIX, krux.net
-
-# 酷云互动
 DOMAIN-SUFFIX, config.kuyun.com
 DOMAIN-SUFFIX, logonext.tv.kuyun.com
-
-# Kochava
 DOMAIN-SUFFIX, kochava.com
-
-# Leadbolt
 DOMAIN-SUFFIX, leadbolt.net
 DOMAIN-SUFFIX, ad.leadbolt.net
 DOMAIN-SUFFIX, api.leadbolt.net
@@ -3465,11 +2512,7 @@ DOMAIN-SUFFIX, leadboltapps.net
 DOMAIN-SUFFIX, ad.leadboltapps.net
 DOMAIN-SUFFIX, leadboltmobile.net
 DOMAIN-SUFFIX, ad.leadboltmobile.net
-
-# Localytics
 DOMAIN-SUFFIX, localytics.com
-
-# 亿动广告传媒
 DOMAIN-SUFFIX, madserving.com
 DOMAIN-SUFFIX, ad.madserving.com
 DOMAIN-SUFFIX, adv.madserving.com
@@ -3480,8 +2523,6 @@ DOMAIN-SUFFIX, imp.madserving.com
 DOMAIN-SUFFIX, clk.pdb.madserving.com
 DOMAIN-SUFFIX, imp.pdb.madserving.com
 DOMAIN-SUFFIX, madhouse.cn
-
-# Marketgid
 DOMAIN-SUFFIX, marketgid.com
 DOMAIN-SUFFIX, ag-gb.marketgid.com
 DOMAIN-SUFFIX, cdn.marketgid.com
@@ -3489,11 +2530,7 @@ DOMAIN-SUFFIX, counter.marketgid.com
 DOMAIN-SUFFIX, imgg.marketgid.com
 DOMAIN-SUFFIX, jsc.marketgid.com
 DOMAIN-SUFFIX, wsp.marketgid.com
-
-# 聚胜万合
 DOMAIN-SUFFIX, mediav.com
-
-# MGID
 DOMAIN-SUFFIX, mgid.com
 DOMAIN-SUFFIX, aa-gb.mgid.com
 DOMAIN-SUFFIX, ab-gb.mgid.com
@@ -3506,23 +2543,15 @@ DOMAIN-SUFFIX, jsc.mgid.com
 DOMAIN-SUFFIX, usr.mgid.com
 DOMAIN-SUFFIX, aa.goodsblock.mgid.com
 DOMAIN-SUFFIX, ab.goodsblock.mgid.com
-
-# Millennial Media
 DOMAIN-SUFFIX, millennialmedia.com
 DOMAIN-SUFFIX, cdn.millennialmedia.com
 DOMAIN-SUFFIX, images.millennialmedia.com
-
-# Mixpanel
 DOMAIN-SUFFIX, mxpnl.com
-
-# Moat
 DOMAIN-SUFFIX, moatads.com
 DOMAIN-SUFFIX, geo.moatads.com
 DOMAIN-SUFFIX, js.moatads.com
 DOMAIN-SUFFIX, px.moatads.com
 DOMAIN-SUFFIX, z.moatads.com
-
-# 创智汇聚
 DOMAIN-SUFFIX, cca.mob.com
 DOMAIN-SUFFIX, api.cmt.mob.com
 DOMAIN-SUFFIX, c.data.mob.com
@@ -3530,34 +2559,18 @@ DOMAIN-SUFFIX, devs.data.mob.com
 DOMAIN-SUFFIX, m.data.mob.com
 DOMAIN-SUFFIX, api.exc.mob.com
 DOMAIN-SUFFIX, api.share.mob.com
-
-# Mobfox
 DOMAIN-SUFFIX, mobfox.com
 DOMAIN-SUFFIX, my.mobfox.com
-
-# 魔窗
 DOMAIN-SUFFIX, magicwindow.cn
-
-# Mathtag
 DOMAIN-KEYWORD, mathtag
 DOMAIN-SUFFIX, mathtag.com
 DOMAIN-SUFFIX, pixel.mathtag.com
 DOMAIN-SUFFIX, sync.mathtag.com
-
-# 艾德思奇（adSage）
 DOMAIN-SUFFIX, mobisage.cn
 DOMAIN-SUFFIX, config.mobisage.cn
-
-# MoPub（Twitter 公司旗下的移动广告服务平台）
 DOMAIN-SUFFIX, mopub.com
-
-# NetworkBench (听云)
 DOMAIN-SUFFIX, networkbench.com
-
-# NicoNico
 DOMAIN, ads.nicovideo.jp
-
-# Onetad
 DOMAIN-SUFFIX, onetad.com
 DOMAIN-SUFFIX, code11.onetad.com
 DOMAIN-SUFFIX, code12.onetad.com
@@ -3580,17 +2593,9 @@ DOMAIN-SUFFIX, ww78.onetad.com
 DOMAIN-SUFFIX, ww8.onetad.com
 DOMAIN-SUFFIX, ww9.onetad.com
 DOMAIN-SUFFIX, wwv.onetad.com
-
-# OpenX
 DOMAIN-SUFFIX, openx.net
-
-# Optimizely
 DOMAIN-SUFFIX, optimizelyapis.com
-
-# Oracle
 DOMAIN-SUFFIX, bluekai.com
-
-# Pagechoice
 DOMAIN-SUFFIX, pagechoice.com
 DOMAIN-SUFFIX, pagechoice.net
 DOMAIN-SUFFIX, col.pagechoice.net
@@ -3598,51 +2603,33 @@ DOMAIN-SUFFIX, dap.pagechoice.net
 DOMAIN-SUFFIX, images.pagechoice.net
 DOMAIN-SUFFIX, motu.pagechoice.net
 DOMAIN-SUFFIX, sit.pagechoice.net
-
-# Plista
 DOMAIN-SUFFIX, plista.com
 DOMAIN-SUFFIX, click-cn.plista.com
 DOMAIN-SUFFIX, farm-cn.plista.com
-
-# Pubnative
 DOMAIN-SUFFIX, pubnative.net
-
-# PopAds
 DOMAIN-SUFFIX, popads.net
 DOMAIN-SUFFIX, c1.popads.net
 DOMAIN-SUFFIX, c2.popads.net
 DOMAIN-SUFFIX, serve.popads.net
-
-# PubMatic
 DOMAIN-SUFFIX, pubmatic.com
-
-# Qtmojo
 DOMAIN-SUFFIX, qtmojo.cn
 DOMAIN-SUFFIX, 1.qtmojo.cn
 DOMAIN-SUFFIX, creatim.qtmojo.cn
 DOMAIN-SUFFIX, wmcdn.qtmojo.cn
 DOMAIN-SUFFIX, qtmojo.com
-
-# Qumi (趣米)
 DOMAIN-SUFFIX, qumi.com
 DOMAIN-SUFFIX, apt.qumi.com
 DOMAIN-SUFFIX, cut.qumi.com
 DOMAIN-SUFFIX, exp.qumi.com
-
-# Quantcast
 DOMAIN-SUFFIX, quantcount.com
 DOMAIN-SUFFIX, quantserve.com
 DOMAIN-SUFFIX, cms.quantserve.com
 DOMAIN-SUFFIX, edge.quantserve.com
 DOMAIN-SUFFIX, pixel.quantserve.com
 DOMAIN-SUFFIX, secure.quantserve.com
-
-# Rayjump
 DOMAIN-SUFFIX, rayjump.com
 DOMAIN-SUFFIX, net.rayjump.com
 DOMAIN-SUFFIX, setting.rayjump.com
-
-# Rubicon Project
 DOMAIN-SUFFIX, rubiconproject.com
 DOMAIN-SUFFIX, beacon-us-sjc1.rubiconproject.com
 DOMAIN-SUFFIX, eus.rubiconproject.com
@@ -3654,36 +2641,24 @@ DOMAIN-SUFFIX, tap-cdn.rubiconproject.com
 DOMAIN-SUFFIX, tap-t.rubiconproject.com
 DOMAIN-SUFFIX, token.rubiconproject.com
 DOMAIN-SUFFIX, usync.aws.rubiconproject.com
-
-# Smart AdServer
 DOMAIN-SUFFIX, smartadserver.com
 DOMAIN-SUFFIX, cdn1.smartadserver.com
 DOMAIN-SUFFIX, ww251.smartadserver.com
 DOMAIN-SUFFIX, ww881.smartadserver.com
 DOMAIN-SUFFIX, www6.smartadserver.com
-
-# Snapmobile
 DOMAIN-SUFFIX, snap.snapmobile.asia
 DOMAIN-SUFFIX, snapmobileasia.net
 DOMAIN-SUFFIX, selfie.snapmobileasia.net
-
-# StatCounter
 DOMAIN-SUFFIX, statcounter.com
 DOMAIN-SUFFIX, c.statcounter.com
 DOMAIN-SUFFIX, c1.statcounter.com
 DOMAIN-SUFFIX, c2.statcounter.com
 DOMAIN-SUFFIX, secure.statcounter.com
-
-# Segment
 DOMAIN-SUFFIX, segment.com
 DOMAIN-SUFFIX, segment.io
 DOMAIN-SUFFIX, cdn-settings.segment.com
 DOMAIN-SUFFIX, mobile-service.segment.com
-
-# Sigmob
 DOMAIN-SUFFIX, adservice.sigmob.cn
-
-# Sizmek
 DOMAIN-SUFFIX, serving-sys.com
 DOMAIN-SUFFIX, activity.serving-sys.com
 DOMAIN-SUFFIX, bs.serving-sys.com
@@ -3693,11 +2668,7 @@ DOMAIN-SUFFIX, ds.serving-sys.com
 DOMAIN-SUFFIX, ds-ll.serving-sys.com
 DOMAIN-SUFFIX, secure-ds.serving-sys.com
 DOMAIN-SUFFIX, us.bs.serving-sys.com
-
-# Smaato
 DOMAIN-SUFFIX, smaato.net
-
-# StartApp
 DOMAIN-SUFFIX, startapp.com
 DOMAIN-SUFFIX, startappexchange.com
 DOMAIN-SUFFIX, startappservice.com
@@ -3706,31 +2677,19 @@ DOMAIN-SUFFIX, init.startappexchange.com
 DOMAIN-SUFFIX, dts.akamai.startappexchange.com
 DOMAIN-SUFFIX, images.startappservice.com
 DOMAIN-SUFFIX, req.startappservice.com
-
-# Taptica
 DOMAIN-SUFFIX, clk.taptica.com
-
-# TGBus
 DOMAIN-SUFFIX, vista.tgbusdata.cn
 DOMAIN-SUFFIX, vista.tgbus.com
-
-# Touclick
 DOMAIN-SUFFIX, touclick.com
 DOMAIN-SUFFIX, cap.touclick.com
 DOMAIN-SUFFIX, ver.touclick.com
-
-# Trafficfactory
 DOMAIN-SUFFIX, trafficfactory.biz
 DOMAIN-SUFFIX, media.trafficfactory.biz
 DOMAIN-SUFFIX, rpc-php.trafficfactory.biz
-
-# Trafficjunky
 DOMAIN-SUFFIX, trafficjunky.com
 DOMAIN-SUFFIX, trafficjunky.net
 DOMAIN-SUFFIX, media.trafficjunky.net
 DOMAIN-SUFFIX, vz-cdn.trafficjunky.net
-
-# TalkingData
 DOMAIN-SUFFIX, talkingdata.com
 DOMAIN-SUFFIX, talkingdata.net
 DOMAIN-SUFFIX, tenddata.com
@@ -3738,23 +2697,15 @@ DOMAIN-SUFFIX, gaandroid.talkingdata.net
 DOMAIN-SUFFIX, tdcv3.talkingdata.net
 DOMAIN-SUFFIX, u.talkingdata.net
 DOMAIN-SUFFIX, cpatrk.net
-
-# Tapad
 DOMAIN-SUFFIX, tapad.com
 DOMAIN-SUFFIX, pixel.tapad.com
-
-# Tapjoy
 DOMAIN-SUFFIX, tapjoy.cn
 DOMAIN-SUFFIX, tapjoy.com
 DOMAIN-SUFFIX, tapjoyads.com
 DOMAIN-SUFFIX, ws.tapjoyads.com
-
-# 推啊 (Tuia)
 DOMAIN-SUFFIX, tuia.cn
 DOMAIN-SUFFIX, engine.tuia.cn
 DOMAIN-SUFFIX, yun.tuia.cn
-
-# VigLink
 DOMAIN-SUFFIX, viglink.com
 DOMAIN-SUFFIX, api.viglink.com
 DOMAIN-SUFFIX, cdn.viglink.com
@@ -3764,16 +2715,10 @@ DOMAIN, ns2.viglink.com
 DOMAIN, ns3.viglink.com
 DOMAIN, ns4.viglink.com
 DOMAIN, qa.viglink.com
-
-# Voiceads
 DOMAIN-SUFFIX, agr.voiceads.cn
 DOMAIN-SUFFIX, ws.voiceads.cn
 DOMAIN-SUFFIX, voiceads.com
-
-# Vungle
 DOMAIN-SUFFIX, vungle.cn
-
-# Vpon
 DOMAIN-SUFFIX, vpon.com
 DOMAIN-SUFFIX, beta.vpon.com
 DOMAIN-SUFFIX, biz.vpon.com
@@ -3784,36 +2729,19 @@ DOMAIN-SUFFIX, tw.adon.vpon.com
 DOMAIN-SUFFIX, tw.api.vpon.com
 DOMAIN-SUFFIX, cn.pub.vpon.com
 DOMAIN-SUFFIX, tw.pub.vpon.com
-
-# Yandex
 DOMAIN-SUFFIX, st.yandexadexchange.net
 DOMAIN-SUFFIX, ads.yandex.com
-
-# Yengo
 DOMAIN-SUFFIX, st.yengo.com
-
-# 亿起发
 DOMAIN-SUFFIX, yiqifa.com
-
-# 优效平台
 DOMAIN-SUFFIX, youxiaoad.com
 DOMAIN-SUFFIX, api.youxiaoad.com
 DOMAIN-SUFFIX, source.youxiaoad.com
 DOMAIN-SUFFIX, ssp.youxiaoad.com
 DOMAIN-SUFFIX, sspapi.youxiaoad.com
-
-# 指点传媒
 DOMAIN-SUFFIX, zhidian3g.cn
 DOMAIN-SUFFIX, ad.zhidian3g.cn
 DOMAIN-SUFFIX, soft.zhidian3g.cn
-
-# 诸葛智能
 DOMAIN, zgsdk.zhugeio.com
-
-# Zedo
 DOMAIN-SUFFIX, zedo.com
 DOMAIN-SUFFIX, d8.zedo.com
 DOMAIN-SUFFIX, z1.zedo.com
-
-
-# >>>>>>>>>>>>>>> ✅ 其他 ✅ <<<<<<<<<<<<<<

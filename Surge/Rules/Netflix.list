@@ -1,8 +1,5 @@
-# Netflix.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/Netflix.list
-# Source: Rabbit-Spec/Surge/Rules/Netflix.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Netflix 流媒体分流
+# 相关域名：netflix.com、nflxvideo.net、nflximg.com 等，含 Netflix IP 段
 DOMAIN-SUFFIX,netflix.com
 DOMAIN-SUFFIX,netflix.net
 DOMAIN-SUFFIX,nflxext.com

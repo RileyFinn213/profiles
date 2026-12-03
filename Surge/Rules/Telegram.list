@@ -1,9 +1,5 @@
-# Telegram.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/Telegram.list
-# Source: Rabbit-Spec/Surge/Rules/Telegram.list
-# Source: Rabbit-Spec/Surge/Rules/TelegramASN.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Telegram 分流
+# 相关域名：telegram.org、t.me、telegra.ph 等，含 Telegram IP 段与 ASN
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,tdesktop.com

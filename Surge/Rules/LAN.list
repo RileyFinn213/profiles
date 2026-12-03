@@ -1,8 +1,5 @@
-# LAN.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/LAN.list
-# Source: Rabbit-Spec/Surge/Rules/LAN.list
-# Preserve upstream attribution and usage requirements.
+# 用途：局域网与保留地址直连
+# 覆盖范围：私有 IP 段、.local 及反向解析域名（in-addr.arpa / ip6.arpa）
 DOMAIN-SUFFIX,local
 IP-CIDR,0.0.0.0/8
 IP-CIDR,10.0.0.0/8

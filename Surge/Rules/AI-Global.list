@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/AI-Global.list
-# Cleaned 2026-11-22: removed 10 cross-group entries (see audit report)
+# 用途：海外 AI 服务分流
+# 相关域名：openai.com、chatgpt.com、claude.ai、gemini.google、deepmind.google 等
 DOMAIN,bard.google.com
 DOMAIN,ai.google.dev
 DOMAIN-SUFFIX,generativeai.google
@@ -354,8 +354,6 @@ DOMAIN-SUFFIX,youmind.site
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
-
-# Added 2026-11-30 from VPSDance/ai-proxy-rules
 DOMAIN,llama.developer.meta.com
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ampcode.com

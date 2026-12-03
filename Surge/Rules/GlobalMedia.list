@@ -1,5 +1,5 @@
-# Source: Rabbit-Spec/Surge/Rules/GlobalMedia.list
-# Incremental domains only; existing main rules keep ownership. See Rules-Conversion/Optional-integration.json.
+# 用途：海外流媒体综合分流
+# 相关域名：abema.tv、aiv-cdn.net 及海外视频站域名
 DOMAIN,bcbolt446c5271-a.akamaihd.net
 DOMAIN,d17lx9ucc6k9fc.cloudfront.net
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
@@ -721,8 +721,6 @@ DOMAIN-SUFFIX,zeetv.co.uk
 DOMAIN-SUFFIX,zeetv.com
 DOMAIN-SUFFIX,zeeuk.com
 DOMAIN-SUFFIX,zeriamerikes.com
-
-# MagicRule 域名补充
 DOMAIN,0b1ea79d9170498c91073ff8c460de18.mediatailor.us-west-2.amazonaws.com
 DOMAIN,0bdf3efc906045538c63468aa2f86a96.mediatailor.us-west-2.amazonaws.com
 DOMAIN,0cf4f660964046daa9e0b7b6467a4e84.mediatailor.us-west-2.amazonaws.com

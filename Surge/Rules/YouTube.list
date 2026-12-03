@@ -1,8 +1,5 @@
-# YouTube.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/YouTube.list
-# Source: Rabbit-Spec/Surge/Rules/YouTube.list
-# Preserve upstream attribution and usage requirements.
+# 用途：YouTube 分流
+# 相关域名：youtube.com、googlevideo.com、ytimg.com、youtu.be
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,yt.be

@@ -1,7 +1,5 @@
-# Epic.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/Epic.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Epic Games 分流
+# 相关域名：epicgames.com、fortnite.com、unrealengine.com 等
 DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,unrealengine.com
 DOMAIN-SUFFIX,epicgames.dev
@@ -14,8 +12,6 @@ DOMAIN-SUFFIX,shadowcomplex.com
 DOMAIN-SUFFIX,spyjinx.com
 DOMAIN-SUFFIX,unrealtournament.com
 DOMAIN-SUFFIX,entitlements.com
-
-# MagicRule 域名补充
 DOMAIN,cloudflare.epicgamescdn.com
 DOMAIN-SUFFIX,3lateral.com
 DOMAIN-SUFFIX,artstation.com

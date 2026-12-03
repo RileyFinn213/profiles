@@ -1,6 +1,5 @@
-# Additional foreign social services not fitting existing specific files.
-
-# MagicRule V2 independently classified domain additions
+# 用途：社交平台补充集
+# 相关域名：bsky.app、licdn.com、cdn-vk.ru 等（Bluesky、VK、LinkedIn 等）
 DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,licdn.cn.cdn20.com
 DOMAIN,linkedin.sc.omtrdc.net

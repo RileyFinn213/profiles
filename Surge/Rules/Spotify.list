@@ -1,8 +1,5 @@
-# Spotify.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/Spotify.list
-# Source: Rabbit-Spec/Surge/Rules/Spotify.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Spotify 分流
+# 相关域名：spotify.com、scdn.co、spotifycdn.com
 DOMAIN-SUFFIX,spotify.com
 DOMAIN-SUFFIX,scdn.co
 DOMAIN-SUFFIX,spoti.fi

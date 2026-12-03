@@ -1,7 +1,5 @@
-# Douban.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/Douban.list
-# Preserve upstream attribution and usage requirements.
+# 用途：豆瓣分流
+# 相关域名：douban.com、doubanio.com、douban.fm
 DOMAIN-SUFFIX,douban.com
 DOMAIN-SUFFIX,doubanio.com
 DOMAIN-SUFFIX,douban.fm

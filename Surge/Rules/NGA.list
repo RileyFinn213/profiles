@@ -1,7 +1,5 @@
-# NGA.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/NGA.list
-# Preserve upstream attribution and usage requirements.
+# 用途：NGA 玩家社区分流
+# 相关域名：nga.cn、ngabbs.com、178.com、ngacn.cc
 DOMAIN-SUFFIX,nga.cn
 DOMAIN-SUFFIX,ngabbs.com
 DOMAIN-SUFFIX,178.com

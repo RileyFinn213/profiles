@@ -1,7 +1,5 @@
-# Discord.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/Discord.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Discord 分流
+# 相关域名：discord.com、discordapp.com、discord.gg、discordcdn.com 等
 DOMAIN-SUFFIX,discord.com
 DOMAIN-SUFFIX,discordapp.com
 DOMAIN-SUFFIX,discordapp.net

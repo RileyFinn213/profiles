@@ -1,8 +1,4 @@
-# Rex 实际访问域名（Surge RULE-SET）
-# 按 Rex.app 进程连接记录整理；不代表完整或官方域名库。
-# 已排除 Emby.list 后缀覆盖项，以及实测有 DIRECT 路由记录的域名。
-# 后缀匹配，不含策略；第三方内容源可能变化。
-
-# Rex 服务
+# 用途：Rex 播放器分流
+# 相关域名：rexnow.tv、rexnow.app
 DOMAIN-SUFFIX,rexnow.tv
 DOMAIN-SUFFIX,updates.rexnow.app

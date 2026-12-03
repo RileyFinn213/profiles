@@ -1,4 +1,5 @@
-# Emby
+# 用途：Emby 媒体服务器分流
+# 相关域名：各 Emby 服务器域名（okemby.org、origamiart.uk 等）
 DOMAIN-SUFFIX,origamiart.uk
 DOMAIN-SUFFIX,okemby.org
 DOMAIN-SUFFIX,sadchicktv.com
@@ -9,20 +10,11 @@ DOMAIN-SUFFIX,28.ai
 DOMAIN-SUFFIX,28.al
 DOMAIN-SUFFIX,zzm.li
 DOMAIN-SUFFIX,xying1314.xyz
-
-# 模块
-# 动漫巴士
 DOMAIN,dmbus.cc
-# 动漫聚合
 DOMAIN,www.7sefun.top
-# 资源聚合
 DOMAIN,api.changzhang.tv
-# 片库
 DOMAIN,4k03.pianku.online
-# 咸鱼
 DOMAIN,qqq.qhome2027.pro
-
-# 动漫/影视相关站点
 DOMAIN-SUFFIX,ani.girigirilove.com
 DOMAIN-SUFFIX,anime1.me
 DOMAIN-SUFFIX,api.xifanacg.com
@@ -34,15 +26,8 @@ DOMAIN-SUFFIX,lmentor.dpdns.org
 DOMAIN-SUFFIX,xsz102.com
 DOMAIN-SUFFIX,jugaoqing.com
 DOMAIN-SUFFIX,tuxianimg.com
-
-# Direct IP observations
-# 追剧达人
 IP-CIDR,23.224.44.130/32,no-resolve
-# 小黄人
 IP-CIDR,110.42.3.227/32,no-resolve
-# 粉猪
 IP-CIDR,198.16.60.3/32,no-resolve
-# 蒙太奇
 IP-CIDR,23.225.14.70/32,no-resolve
-# 皮库（来自截图）
 IP-CIDR,43.248.128.122/32,no-resolve

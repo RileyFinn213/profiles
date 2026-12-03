@@ -1,7 +1,5 @@
-# WeChat.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/WeChat.list
-# Preserve upstream attribution and usage requirements.
+# 用途：微信分流
+# 相关域名：weixin.com、wechat.com、servicewechat.com、tenpay.com 等
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,tencent.com

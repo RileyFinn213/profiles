@@ -1,7 +1,5 @@
-# Reddit.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/Reddit.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Reddit 分流
+# 相关域名：reddit.com、redditmedia.com、redd.it
 DOMAIN-SUFFIX,reddit.com
 DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditstatic.com

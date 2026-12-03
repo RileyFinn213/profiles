@@ -1,7 +1,5 @@
-# Merged domestic routing snapshot
-# Sources: Rabbit-Spec/Surge (Master), lanjue4/P-Configuration (main)
-# Generated 2026-11-02. Preserve upstream attribution; not an automatic updater.
-# FORMAT: RULE-SET
+# 用途：中国大陆 ASN 直连
+# 覆盖范围：中国大陆运营商与服务商 ASN 及对应 IP 段
 IP-ASN,10111
 IP-ASN,10206
 IP-ASN,10212

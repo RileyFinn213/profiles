@@ -1,8 +1,5 @@
-# Instagram.list — merged snapshot, 2026-11-02
-# FORMAT: RULE-SET (no policy column)
-# Source: Surge/Rules/Instagram.list
-# Source: Rabbit-Spec/Surge/Rules/Instagram.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Instagram 分流
+# 相关域名：instagram.com、cdninstagram.com、instagr.am
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,instagr.am
