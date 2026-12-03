@@ -1,6 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/AI-China.list
-# Cleaned 2026-11-22: removed 4 ByteDance shared-infra entries (kept only in TikTok set, per user decision)
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：国内 AI 服务分流
+# 相关域名：deepseek.com、doubao.com、moonshot.cn、siliconflow.cn、volcengine.com 等
 host-keyword, deepseek, proxy
 host-suffix, deepseek.com, proxy
 host-suffix, deepseek.ai, proxy
@@ -138,8 +137,6 @@ host-suffix, z.ai, proxy
 host-suffix, zhiexa.com, proxy
 host-suffix, zhipuai.cn, proxy
 host-suffix, zhipucn.com, proxy
-
-# Added 2026-11-30 from VPSDance/ai-proxy-rules
 host, api.hunyuan.cloud.tencent.com, proxy
 host, ernie.baidu.com, proxy
 host, hunyuan.tencentcloudapi.com, proxy

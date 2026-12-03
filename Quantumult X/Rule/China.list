@@ -1,8 +1,5 @@
-# Source: Surge/Rules/China.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Sources: Rabbit-Spec/Surge (Master), lanjue4/P-Configuration (main)
-# Generated 2026-11-02. Preserve upstream attribution; not an automatic updater.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：中国大陆域名直连大集
+# 覆盖范围：中国大陆可直连域名（裸域名 DOMAIN-SET 格式）
 host-suffix, 00881.net, proxy
 host-suffix, 00cdn.com, proxy
 host-suffix, 0123456789.com, proxy
@@ -6400,8 +6397,6 @@ host, time.xtracloud.net, proxy
 host, umami.mao.fan, proxy
 host, www.layuicdn.com, proxy
 host, xtratime.qcomgeo2.com, proxy
-
-# MagicRule 域名补充
 host, 1.cache.applinzi.com, proxy
 host, 12371alic.v.myalicdn.com, proxy
 host, 2mdn-cn.net, proxy

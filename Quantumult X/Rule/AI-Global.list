@@ -1,6 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/AI-Global.list
-# Cleaned 2026-11-22: removed 10 cross-group entries (see audit report)
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：海外 AI 服务分流
+# 相关域名：openai.com、chatgpt.com、claude.ai、gemini.google、deepmind.google 等
 host, bard.google.com, proxy
 host, ai.google.dev, proxy
 host-suffix, generativeai.google, proxy
@@ -68,8 +67,6 @@ host-suffix, openart.ai, proxy
 host-suffix, perplexity.ai, proxy
 host-suffix, poe.com, proxy
 host-suffix, x.ai, proxy
-# OMITTED (logical condition unsupported): AND,((DOMAIN-KEYWORD,chatgpt-async-webps-prod-),(DOMAIN-SUFFIX,webpubsub.azure.com))
-# OMITTED (logical condition unsupported): AND,((DOMAIN-KEYWORD,openaicom-api-),(DOMAIN-SUFFIX,azurefd.net))
 host, host.livekit.cloud, proxy
 host, openai.com.cdn.cloudflare.net, proxy
 host, turn.livekit.cloud, proxy
@@ -84,7 +81,6 @@ host, webchannel-alkalimakersuite-pa.clients6.google.com, proxy
 host, jules.google, proxy
 host-suffix, antigravity.google, proxy
 host-suffix, antigravity-unleash.goog, proxy
-# OMITTED (logical condition unsupported): AND,((DOMAIN-KEYWORD,antigravity-auto-updater-),(DOMAIN-SUFFIX,run.app))
 ip-cidr, 160.79.104.0/23, proxy
 ip6-cidr, 2607:6bc0::/48, proxy
 host-suffix, grazie.ai, proxy
@@ -355,8 +351,6 @@ host-suffix, youmind.site, proxy
 host, anthropic-com.ghost.io, proxy
 host, anthropic.com.cdn.cloudflare.net, proxy
 host-suffix, openaiapi-site.azureedge.net, proxy
-
-# Added 2026-11-30 from VPSDance/ai-proxy-rules
 host, llama.developer.meta.com, proxy
 host-suffix, ai.google.dev, proxy
 host-suffix, ampcode.com, proxy

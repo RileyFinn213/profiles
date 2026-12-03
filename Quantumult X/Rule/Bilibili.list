@@ -1,9 +1,5 @@
-# Source: Surge/Rules/Bilibili.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Bilibili.list
-# Source: Rabbit-Spec/Surge/Rules/BiliBili.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Bilibili 哔哩哔哩分流
+# 相关域名：bilibili.com、bilivideo.com、hdslb.com、biliapi.com 等
 host-suffix, bilibili.com, proxy
 host-suffix, bilibili.tv, proxy
 host-suffix, biliapi.com, proxy
@@ -132,5 +128,3 @@ ip-cidr, 120.92.108.182/32, proxy
 ip-cidr, 120.92.113.99/32, proxy
 ip-cidr, 120.92.153.217/32, proxy
 ip-cidr, 134.175.207.130/32, proxy
-# OMITTED (unsupported condition): PROCESS-NAME,com.bilibili.app.in
-# OMITTED (unsupported condition): PROCESS-NAME,tv.danmaku.bili

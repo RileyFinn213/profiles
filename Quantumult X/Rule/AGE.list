@@ -1,8 +1,5 @@
-# Source: Surge/Rules/AGE.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/AGE.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：AGE 动漫分流
+# 相关域名：agedm.io、age.tv、agefans.com、agedm.com 等
 host-suffix, agedm.io, proxy
 host-suffix, age.tv, proxy
 host-suffix, agefans.com, proxy
