@@ -439,13 +439,11 @@ DOMAIN-SUFFIX,wwwmfacebook.com
 DOMAIN-SUFFIX,yogalayout.com
 DOMAIN-SUFFIX,zuckerberg.com
 DOMAIN-SUFFIX,zuckerberg.net
-DOMAIN,graph.facebook.com
 DOMAIN-SUFFIX,facebook.br
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,facebookland.com
 DOMAIN-SUFFIX,facewbook.co
 DOMAIN-SUFFIX,fbcdn.net
-DOMAIN-SUFFIX,fna.fbcdn.net
 DOMAIN-KEYWORD,facebook
 DOMAIN-KEYWORD,fbcdn
 IP-CIDR,103.4.96.0/22,no-resolve

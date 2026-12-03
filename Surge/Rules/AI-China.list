@@ -25,12 +25,8 @@ IP-ASN,134709,no-resolve
 IP-ASN,139070,no-resolve
 DOMAIN-SUFFIX,deepseek.cn
 IP-ASN,134763,no-resolve
-DOMAIN,api.moonshot.cn
-DOMAIN,api.siliconflow.cn
 DOMAIN,api.minimax.cn
 DOMAIN,dashscope.aliyuncs.com
-DOMAIN,token-plan-cn.xiaomimimo.com
-DOMAIN,api.minimaxi.com
 DOMAIN,yiyan.baidu.com
 DOMAIN-SUFFIX,ai-indeed.com
 DOMAIN-SUFFIX,aispeech.com
@@ -120,7 +116,6 @@ DOMAIN-SUFFIX,tapnow.top
 DOMAIN-SUFFIX,tcwqqdy.guru
 DOMAIN-SUFFIX,tongyi.aliyun.com
 DOMAIN-SUFFIX,tongyi.com
-DOMAIN-SUFFIX,trae-api-sg.mchost.guru
 DOMAIN-SUFFIX,trae.cn
 DOMAIN-SUFFIX,trae.com.cn
 DOMAIN-SUFFIX,trae.guru
