@@ -1,6 +1,5 @@
-# Source: Rabbit-Spec/Surge/Rules/Proxy.list
-# Incremental domains only; existing main rules keep ownership. See Rules-Conversion/Optional-integration.json.
-# Native Quantumult X; bind actual policy with force-policy.
+# 用途：需走代理的海外域名综合集
+# 覆盖范围：海外网站域名全集
 host-suffix, snbforums.com, proxy
 host-suffix, asuswrt-merlin.net, proxy
 host-suffix, caldigit.com, proxy
@@ -19704,8 +19703,6 @@ host-suffix, zzdh99.com, proxy
 host-suffix, zzgays.com, proxy
 host-suffix, zzux.com, proxy
 host-suffix, zzycdz.com, proxy
-
-# MagicRule 域名补充
 host, 0813a4e76b5d404a97a4070b8e087bc4.mediatailor.us-east-1.amazonaws.com, proxy
 host, 106a0d4b0.vws.vegacdn.vn, proxy
 host, 20995731713c495289784ab260b3c830.mediatailor.us-east-1.amazonaws.com, proxy

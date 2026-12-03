@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Hupu.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Hupu.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：虎扑分流
+# 相关域名：hupu.com、hoopchina.com、shihuo.cn 等
 host-keyword, hupu, proxy
 host-suffix, hoopchina.com, proxy
 host-suffix, kanqiu.com, proxy
@@ -10,8 +7,6 @@ host-suffix, hpstatic.cn, proxy
 host-suffix, hupustatic.com, proxy
 host-suffix, shihuo.cn, proxy
 host-suffix, shihuoapi.com, proxy
-
-# MagicRule 域名补充
 host-suffix, hoopchina.com.cn, proxy
 host-suffix, hupu.com, proxy
 host-suffix, hupucdn.com, proxy

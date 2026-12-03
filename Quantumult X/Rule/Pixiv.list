@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Pixiv.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Pixiv.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Pixiv 分流
+# 相关域名：pixiv.net、pximg.net、fanbox.cc、booth.pm
 host-suffix, pixiv.net, proxy
 host-suffix, pixiv.me, proxy
 host-suffix, pximg.net, proxy

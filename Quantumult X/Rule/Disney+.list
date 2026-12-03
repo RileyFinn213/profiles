@@ -1,6 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Disney+.list
-# Cleaned 2026-11-22: removed 2 cross-group entries (see audit report)
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Disney+ 流媒体分流
+# 相关域名：disneyplus.com、dssott.com、bamgrid.com、disney-plus.net 等
 host-suffix, disneyplus.com, proxy
 host-suffix, disney-plus.net, proxy
 host-suffix, disneymedia.com, proxy
@@ -238,5 +237,3 @@ host-suffix, waltdisneystudios.com, proxy
 host-suffix, watchdisneyfe.com, proxy
 host-suffix, watchespn.com, proxy
 host-suffix, wwwhuluplus.com, proxy
-# OMITTED (process condition unsupported): PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
-# OMITTED (process condition unsupported): PROCESS-NAME,com.disney.disneyplus

@@ -1,10 +1,5 @@
-# Source: Surge/Rules/Telegram.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Telegram.list
-# Source: Rabbit-Spec/Surge/Rules/Telegram.list
-# Source: Rabbit-Spec/Surge/Rules/TelegramASN.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Telegram 分流
+# 相关域名：telegram.org、t.me、telegra.ph 等，含 Telegram IP 段与 ASN
 host-suffix, t.me, proxy
 host-suffix, tx.me, proxy
 host-suffix, tdesktop.com, proxy
@@ -31,7 +26,6 @@ ip-asn, 59930, proxy
 ip-asn, 62041, proxy
 ip-cidr, 95.161.64.0/20, proxy
 ip-cidr, 194.221.250.50/32, proxy
-# OMITTED (unsupported condition): PROCESS-NAME,org.telegram.messenger
 host-suffix, telegram-cdn.org, proxy
 host-suffix, legra.ph, proxy
 ip-cidr, 109.239.140.0/24, proxy

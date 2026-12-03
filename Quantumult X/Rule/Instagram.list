@@ -1,9 +1,5 @@
-# Source: Surge/Rules/Instagram.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Instagram.list
-# Source: Rabbit-Spec/Surge/Rules/Instagram.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Instagram 分流
+# 相关域名：instagram.com、cdninstagram.com、instagr.am
 host-suffix, instagram.com, proxy
 host-suffix, cdninstagram.com, proxy
 host-suffix, instagr.am, proxy

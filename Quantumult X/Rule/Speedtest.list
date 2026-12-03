@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Speedtest.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Speedtest.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：测速服务分流
+# 相关域名：speedtest.net、ooklaserver.net、nperf.com 等
 host-suffix, speedtest.net, proxy
 host-suffix, ooklaserver.net, proxy
 host-suffix, ookla.com, proxy
@@ -12,8 +9,6 @@ host-suffix, downdetector.com.br, proxy
 host-suffix, downdetector.co.uk, proxy
 host-keyword, speedtest, proxy
 host-keyword, ookla, proxy
-
-# MagicRule 域名补充
 host, 77.testdebit.info, proxy
 host, cdn.nperf.com, proxy
 host, ivry.testdebit.info, proxy

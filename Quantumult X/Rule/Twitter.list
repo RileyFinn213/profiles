@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Twitter.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Twitter.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：X（Twitter）分流
+# 相关域名：x.com、twitter.com、twimg.com、t.co
 host-suffix, x.com, proxy
 host-suffix, twitter.com, proxy
 host-suffix, twimg.com, proxy
@@ -14,8 +11,6 @@ ip-cidr, 199.16.156.0/22, proxy
 ip-cidr, 199.59.148.0/22, proxy
 ip-asn, 13414, proxy
 ip-asn, 35995, proxy
-
-# MagicRule 域名补充
 host-suffix, cms-twdigitalassets.com, proxy
 host-suffix, periscope.tv, proxy
 host-suffix, pscp.tv, proxy

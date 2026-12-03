@@ -1,6 +1,5 @@
-# Source: Surge/Rules/Emby.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Emby 媒体服务器分流
+# 相关域名：各 Emby 服务器域名（okemby.org、origamiart.uk 等）
 host-suffix, origamiart.uk, proxy
 host-suffix, okemby.org, proxy
 host-suffix, sadchicktv.com, proxy

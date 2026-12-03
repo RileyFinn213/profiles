@@ -1,6 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Microsoft.list
-# Cleaned 2026-11-22: removed 83 cross-group entries (see audit report)
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Microsoft 服务分流
+# 相关域名：microsoft.com、live.com、windows.net、onedrive.com 等
 host-suffix, microsoft.com, proxy
 host-suffix, live.com, proxy
 host-suffix, windows.net, proxy
@@ -685,6 +684,4 @@ host-keyword, 1drv, proxy
 host-keyword, microsoft, proxy
 host-keyword, onedrive, proxy
 host-keyword, skydrive, proxy
-# OMITTED (process condition unsupported): PROCESS-NAME,OneDrive
-# OMITTED (process condition unsupported): PROCESS-NAME,OneDriveUpdater
 host-suffix, akadns.net, proxy

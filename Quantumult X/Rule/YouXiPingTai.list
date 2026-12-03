@@ -1,8 +1,5 @@
-# Source: Surge/Rules/YouXiPingTai.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/YouXiPingTai.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：游戏平台分流（以 Steam 平台域名为主）
+# 相关域名：steampowered.com、steamcommunity.com、steamstatic.com 等
 host-suffix, steampowered.com, proxy
 host-suffix, steamcommunity.com, proxy
 host-suffix, steamstatic.com, proxy

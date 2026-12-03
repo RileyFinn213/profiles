@@ -1,8 +1,5 @@
-# Source: Surge/Rules/ChinaASN.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Sources: Rabbit-Spec/Surge (Master), lanjue4/P-Configuration (main)
-# Generated 2026-11-02. Preserve upstream attribution; not an automatic updater.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：中国大陆 ASN 直连
+# 覆盖范围：中国大陆运营商与服务商 ASN 及对应 IP 段
 ip-asn, 10111, proxy
 ip-asn, 10206, proxy
 ip-asn, 10212, proxy

@@ -1,9 +1,5 @@
-# Source: Surge/Rules/Netflix.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Netflix.list
-# Source: Rabbit-Spec/Surge/Rules/Netflix.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Netflix 流媒体分流
+# 相关域名：netflix.com、nflxvideo.net、nflximg.com 等，含 Netflix IP 段
 host-suffix, netflix.com, proxy
 host-suffix, netflix.net, proxy
 host-suffix, nflxext.com, proxy
@@ -1622,4 +1618,3 @@ ip6-cidr, 2a00:86c0:99::/48, proxy
 ip6-cidr, 2a00:86c0::/32, proxy
 ip6-cidr, 2a00:86c0:ff0a::/48, proxy
 ip6-cidr, 2a03:5640::/32, proxy
-# OMITTED (unsupported condition): PROCESS-NAME,com.netflix.mediaclient

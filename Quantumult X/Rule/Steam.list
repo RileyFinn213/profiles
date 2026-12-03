@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Steam.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Steam.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Steam 国际版分流（商店、社区、下载）
+# 相关域名：steampowered.com、steamcommunity.com、steamstatic.com、steamcontent.com 等
 host-suffix, steampowered.com, proxy
 host-suffix, steamcommunity.com, proxy
 host-suffix, steamstatic.com, proxy
@@ -19,8 +16,6 @@ host-suffix, artifacts.com, proxy
 host-keyword, steam, proxy
 host-keyword, valve, proxy
 host, valve.com, proxy
-
-# MagicRule 域名补充
 host, a4e8s8k3.map2.ssl.hwcdn.net, proxy
 host, cdn-ali.content.steamchina.com, proxy
 host, cdn-qc.content.steamchina.com, proxy

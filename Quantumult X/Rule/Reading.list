@@ -1,7 +1,5 @@
-# Reading 小说站直连白名单
-# 仅保留 freeok/so-novel BOOK_SOURCES.md 明示支持大陆IP的站点及用户实测 qiushu.info。
-# 原混合书源提取项已移出，不按书源出现记录推定直连；未逐站验证搜索/章节。
-# 主配置 force-policy=direct
+# 用途：小说阅读站分流
+# 相关域名：biquge365.net、52bqg.com、hetushu.com 等笔趣阁类站点
 host-suffix, 0xs.net, proxy
 host-suffix, 52bqg.com, proxy
 host-suffix, 96dushu.com, proxy

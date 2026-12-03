@@ -1,8 +1,5 @@
-# Source: Surge/Rules/HBO.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/HBO.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：HBO / Max 流媒体分流
+# 相关域名：max.com、hbomax.com、hbo.com、hbogoasia.com 等
 host-suffix, max.com, proxy
 host-suffix, hbomax.com, proxy
 host-suffix, hbogo.com, proxy
@@ -15,8 +12,6 @@ host-suffix, discomax.com, proxy
 host-suffix, wbd.com, proxy
 host-suffix, execute-api.us-east-1.amazonaws.com, proxy
 host, beam-images.warnermediacdn.com, proxy
-
-# MagicRule 域名补充
 host-suffix, beforeigners.com, proxy
 host-suffix, brightline.tv, proxy
 host-suffix, cinemax.com, proxy

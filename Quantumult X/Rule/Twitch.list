@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Twitch.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Twitch.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Twitch 分流
+# 相关域名：twitch.tv、ttvnw.net、jtvnw.net
 host-suffix, twitch.tv, proxy
 host-suffix, ttvnw.net, proxy
 host-suffix, jtvnw.net, proxy
@@ -14,8 +11,6 @@ host-suffix, chatterino.com, proxy
 host-keyword, twitch, proxy
 host-keyword, ttvnw, proxy
 host-keyword, jtvnw, proxy
-
-# MagicRule 域名补充
 host, d1g1f25tn8m2e6.cloudfront.net, proxy
 host, d1m7jfoe9zdc1j.cloudfront.net, proxy
 host, d1mhjrowxxagfy.cloudfront.net, proxy

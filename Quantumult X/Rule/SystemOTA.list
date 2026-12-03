@@ -1,11 +1,5 @@
-# NAME: SystemOTA
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:11
-# DOMAIN: 65
-# DOMAIN-SUFFIX: 13
-# TOTAL: 78
-# Native filter; reject system update destinations.
+# 用途：Apple 系统更新（OTA）分流
+# 相关域名：mesu.apple.com、gdmf.apple.com、appldnld.apple.com 等
 host, appldnld-cdn.apple.com.akadns.net, reject
 host, appldnld-cdn.origin-apple.com.akadns.net, reject
 host, appldnld.apple.com.mwcname.com, reject

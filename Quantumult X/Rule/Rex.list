@@ -1,5 +1,4 @@
-# Source: Surge/Rules/Rex.list
-# Synced from this repository; suffix matching, no extra domains.
-# Bind the desired policy using force-policy.
+# 用途：Rex 播放器分流
+# 相关域名：rexnow.tv、rexnow.app
 host-suffix, rexnow.tv, proxy
 host-suffix, updates.rexnow.app, proxy

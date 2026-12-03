@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Epic.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Epic.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Epic Games 分流
+# 相关域名：epicgames.com、fortnite.com、unrealengine.com 等
 host-suffix, epicgames.com, proxy
 host-suffix, unrealengine.com, proxy
 host-suffix, epicgames.dev, proxy
@@ -15,8 +12,6 @@ host-suffix, shadowcomplex.com, proxy
 host-suffix, spyjinx.com, proxy
 host-suffix, unrealtournament.com, proxy
 host-suffix, entitlements.com, proxy
-
-# MagicRule 域名补充
 host, cloudflare.epicgamescdn.com, proxy
 host-suffix, 3lateral.com, proxy
 host-suffix, artstation.com, proxy

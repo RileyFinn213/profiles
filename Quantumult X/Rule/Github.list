@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Github.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Github.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：GitHub 分流
+# 相关域名：github.com、githubusercontent.com、githubassets.com、ghcr.io 等
 host-suffix, github.com, proxy
 host-suffix, github.io, proxy
 host-suffix, githubassets.com, proxy
@@ -13,8 +10,6 @@ host-suffix, githubcopilotusercontent.com, proxy
 host-suffix, actionsusercontent.com, proxy
 host-suffix, ghcr.io, proxy
 host-suffix, git.io, proxy
-
-# MagicRule 域名补充
 host, github-api.arkoselabs.com, proxy
 host, github-cloud.s3.amazonaws.com, proxy
 host, github-production-release-asset-2e65be.s3.amazonaws.com, proxy

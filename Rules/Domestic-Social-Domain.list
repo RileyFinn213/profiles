@@ -1,21 +1,12 @@
-# ======== 小红书：仅保留属地判定接口 ========
+# 用途：国内社交属地判定接口
+# 相关域名：edith.xiaohongshu.com、api.weibo.cn 等
 DOMAIN,edith.xiaohongshu.com
 DOMAIN,xhs-link.xiaohongshu.com
-
-# ======== 微博：仅保留属地判定接口 ========
 DOMAIN,api.weibo.cn
-
-# ======== 知乎 ========
 DOMAIN,www.zhihu.com
 DOMAIN,api.zhihu.com
-
-# ======== 百度贴吧 ：仅属地相关 ========
 DOMAIN,tieba.baidu.com
 DOMAIN,tiebac.baidu.com
 DOMAIN,c.tieba.baidu.com
 DOMAIN,tbmsg.baidu.com
-
-# ======== Bilibili：删除（转由 Bilibili.list 统一管理）========
-
-# ======== 抖音：仅属地接口 ========
 DOMAIN,aweme.snssdk.com

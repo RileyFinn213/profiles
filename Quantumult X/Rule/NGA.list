@@ -1,8 +1,5 @@
-# Source: Surge/Rules/NGA.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/NGA.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：NGA 玩家社区分流
+# 相关域名：nga.cn、ngabbs.com、178.com、ngacn.cc
 host-suffix, nga.cn, proxy
 host-suffix, ngabbs.com, proxy
 host-suffix, 178.com, proxy

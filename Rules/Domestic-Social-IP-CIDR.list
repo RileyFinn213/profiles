@@ -1,4 +1,5 @@
-# ======== 小红书 API IP 探测 ========
+# 用途：国内社交属地判定接口 IP 段
+# 覆盖范围：小红书、微博等属地接口服务器 IP
 IP-CIDR,114.55.236.88/32,no-resolve
 IP-CIDR,47.97.64.97/32,no-resolve
 IP-CIDR,47.97.66.48/32,no-resolve
@@ -15,8 +16,6 @@ IP-CIDR,47.246.29.226/32,no-resolve
 IP-CIDR,47.246.29.227/32,no-resolve
 IP-CIDR,47.246.29.225/32,no-resolve
 IP-CIDR,47.246.29.224/32,no-resolve
-
-# 你之前抓到的动态网段补充
 IP-CIDR,163.181.0.0/16,no-resolve
 IP-CIDR,47.246.0.0/16,no-resolve
 IP-CIDR,43.132.0.0/16,no-resolve
@@ -34,9 +33,5 @@ IP-CIDR,23.236.104.0/24,no-resolve
 IP-CIDR,49.51.224.0/24,no-resolve
 IP-CIDR,211.152.149.0/24,no-resolve
 IP-CIDR,101.67.20.0/24,no-resolve
-
-# ======== 知乎 IP ========
 IP-CIDR,103.41.167.0/24,no-resolve
-
-# ======== Bilibili 探测 IP ========
 IP-CIDR,203.107.1.0/24,no-resolve

@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Discord.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Discord.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Discord 分流
+# 相关域名：discord.com、discordapp.com、discord.gg、discordcdn.com 等
 host-suffix, discord.com, proxy
 host-suffix, discordapp.com, proxy
 host-suffix, discordapp.net, proxy

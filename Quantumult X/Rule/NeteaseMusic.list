@@ -1,6 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/NeteaseMusic.list
-# Cleaned 2026-11-22: removed 2 cross-group entries (see audit report)
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：网易云音乐分流
+# 相关域名：music.163.com、163yun.com、yunxinfw.com 等
 host, netease.ugcvideoss.ourdvs.com, proxy
 host-suffix, music.163.com, proxy
 host-suffix, 163yun.com, proxy

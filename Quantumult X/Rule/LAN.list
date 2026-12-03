@@ -1,9 +1,5 @@
-# Source: Surge/Rules/LAN.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/LAN.list
-# Source: Rabbit-Spec/Surge/Rules/LAN.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：局域网与保留地址直连
+# 覆盖范围：私有 IP 段、.local 及反向解析域名（in-addr.arpa / ip6.arpa）
 host-suffix, local, proxy
 ip-cidr, 0.0.0.0/8, proxy
 ip-cidr, 10.0.0.0/8, proxy

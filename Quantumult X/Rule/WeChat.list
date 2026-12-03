@@ -1,8 +1,5 @@
-# Source: Surge/Rules/WeChat.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/WeChat.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：微信分流
+# 相关域名：weixin.com、wechat.com、servicewechat.com、tenpay.com 等
 host-suffix, weixin.com, proxy
 host-suffix, wechat.com, proxy
 host-suffix, tencent.com, proxy

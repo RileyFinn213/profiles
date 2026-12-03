@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Weibo.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Weibo.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：微博分流
+# 相关域名：weibo.com、weibo.cn、sinaimg.cn、sinajs.cn
 host-suffix, weibo.cn, proxy
 host-suffix, weibo.com, proxy
 host-suffix, weibocdn.com, proxy

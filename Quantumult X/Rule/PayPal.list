@@ -1,6 +1,5 @@
-# Source: Rabbit-Spec/Surge/Rules/PayPal.list
-# Incremental domains only; existing main rules keep ownership. See Rules-Conversion/Optional-integration.json.
-# Native Quantumult X; bind actual policy with force-policy.
+# 用途：PayPal 分流
+# 相关域名：paypal.com 及 PayPal 关联服务域名
 host-suffix, account-paypal.info, proxy
 host-suffix, account-paypal.net, proxy
 host-suffix, account-paypal.org, proxy
@@ -231,8 +230,6 @@ host-suffix, xoom.com, proxy
 host-suffix, xoom.io, proxy
 host-suffix, xoom.us, proxy
 host-suffix, xoomcom.com, proxy
-
-# MagicRule 域名补充
 host-suffix, anfutong.cn, proxy
 host-suffix, anfutong.com.cn, proxy
 host-suffix, beibao.cn, proxy

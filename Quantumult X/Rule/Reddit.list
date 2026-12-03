@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Reddit.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Reddit.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：Reddit 分流
+# 相关域名：reddit.com、redditmedia.com、redd.it
 host-suffix, reddit.com, proxy
 host-suffix, redditmedia.com, proxy
 host-suffix, redditstatic.com, proxy

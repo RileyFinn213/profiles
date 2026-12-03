@@ -1,9 +1,5 @@
-# Source: Surge/Rules/TikTok.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/TikTok.list
-# Source: Rabbit-Spec/Surge/Rules/TikTok.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：TikTok 分流
+# 相关域名：tiktok.com、tiktokv.com、musical.ly、byteoversea.com 等
 host-suffix, tiktok.com, proxy
 host-suffix, tiktokv.com, proxy
 host-suffix, musical.ly, proxy
@@ -68,7 +64,6 @@ host-keyword, -tiktokcdn-com, proxy
 host-keyword, musical.ly, proxy
 host-keyword, tiktokcdn, proxy
 user-agent, TikTok*, proxy
-# OMITTED (unsupported condition): PROCESS-NAME,com.zhiliaoapp.musically
 host-suffix, byted-static.com, proxy
 host-suffix, bytedance.com, proxy
 host-suffix, bytedance.net, proxy

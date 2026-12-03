@@ -1,6 +1,5 @@
-# Source: Rabbit-Spec/Surge/Rules/Whatsapp.list
-# Incremental domains only; existing main rules keep ownership. See Rules-Conversion/Optional-integration.json.
-# Native Quantumult X; bind actual policy with force-policy.
+# 用途：WhatsApp 分流
+# 相关域名：whatsapp.com、whatsapp.net、wa.me 等，含 WhatsApp IP 段
 host-suffix, wa.me, proxy
 host-suffix, whatsapp-plus.info, proxy
 host-suffix, whatsapp-plus.me, proxy

@@ -1,8 +1,5 @@
-# Source: Surge/Rules/PlayStation.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/PlayStation.list
-# Preserve upstream attribution and usage requirements.
-# Native filter; bind actual policy with force-policy. no-resolve not retained.
+# 用途：PlayStation / PSN 分流
+# 相关域名：playstation.com、playstationnetwork.com、sonyentertainmentnetwork.com
 host-suffix, playstation.com, proxy
 host-suffix, playstation.net, proxy
 host-suffix, playstation.org, proxy
@@ -21,6 +18,4 @@ host-suffix, playstationmusic.com, proxy
 host-suffix, playstationvideo.com, proxy
 host-keyword, playstation, proxy
 host-keyword, sonyentertainmentnetwork, proxy
-
-# MagicRule 域名补充
 host-suffix, playstation, proxy

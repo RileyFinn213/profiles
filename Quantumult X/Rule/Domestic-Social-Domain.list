@@ -1,4 +1,5 @@
-# Intentional IP-region routing; override with Landing policy at import.
+# 用途：国内社交属地判定接口
+# 相关域名：edith.xiaohongshu.com、api.weibo.cn 等
 host,edith.xiaohongshu.com,proxy
 host,xhs-link.xiaohongshu.com,proxy
 host,api.weibo.cn,proxy
