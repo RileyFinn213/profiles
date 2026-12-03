@@ -1,7 +1,5 @@
-# Merged domestic routing snapshot
-# Sources: Rabbit-Spec/Surge (Master), lanjue4/P-Configuration (main)
-# Generated 2026-11-02. Preserve upstream attribution; not an automatic updater.
-# FORMAT: DOMAIN-SET, not RULE-SET
+# 用途：中国大陆域名直连大集
+# 覆盖范围：中国大陆可直连域名（裸域名 DOMAIN-SET 格式）
 .00881.net
 .00cdn.com
 .0123456789.com
@@ -6399,8 +6397,6 @@ time.xtracloud.net
 umami.mao.fan
 www.layuicdn.com
 xtratime.qcomgeo2.com
-
-# MagicRule 域名补充
 1.cache.applinzi.com
 12371alic.v.myalicdn.com
 2mdn-cn.net
