@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/AGE.list
+# 用途：AGE 动漫分流
+# 相关域名：agedm.io、age.tv、agefans.com、agedm.com 等
 payload:
 - DOMAIN-SUFFIX,agedm.io
 - DOMAIN-SUFFIX,age.tv

@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/China.list
+# 用途：中国大陆域名直连大集
+# 覆盖范围：中国大陆可直连域名（裸域名 DOMAIN-SET 格式）
 payload:
 - DOMAIN-SUFFIX,00881.net
 - DOMAIN-SUFFIX,00cdn.com

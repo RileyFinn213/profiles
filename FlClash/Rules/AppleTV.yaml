@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/AppleTV.list
+# 用途：Apple TV+ 流媒体分流
+# 相关域名：tv.apple.com、hls.itunes.apple.com、play-edge.apple.com
 payload:
 - DOMAIN-SUFFIX,tv.apple.com
 - DOMAIN-SUFFIX,tv.applemusic.com

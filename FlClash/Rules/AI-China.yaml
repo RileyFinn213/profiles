@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/AI-China.list
-# Cleaned 2026-11-22: removed 4 ByteDance shared-infra entries (kept only in TikTok set, per user decision)
+# 用途：国内 AI 服务分流
+# 相关域名：deepseek.com、doubao.com、moonshot.cn、siliconflow.cn、volcengine.com 等
 payload:
 - DOMAIN-KEYWORD,deepseek
 - DOMAIN-SUFFIX,deepseek.com
@@ -138,8 +138,6 @@ payload:
 - DOMAIN-SUFFIX,zhiexa.com
 - DOMAIN-SUFFIX,zhipuai.cn
 - DOMAIN-SUFFIX,zhipucn.com
-
-# Added 2026-11-30 from VPSDance/ai-proxy-rules
 - DOMAIN,api.hunyuan.cloud.tencent.com
 - DOMAIN,ernie.baidu.com
 - DOMAIN,hunyuan.tencentcloudapi.com
