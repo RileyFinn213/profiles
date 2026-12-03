@@ -1,9 +1,8 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Bahamut.list
-# Cleaned 2026-11-22: removed 3 cross-group entries (see audit report)
+# 用途：巴哈姆特动画疯分流
+# 相关域名：gamer.com.tw、bahamut.com.tw、bahamut.akamaized.net
 DOMAIN-SUFFIX,gamer.com.tw
 DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,hinet.net
 DOMAIN-SUFFIX,viblast.com
 DOMAIN,bahamut.akamaized.net
 DOMAIN-SUFFIX,bahamut.akamaized.net
-DOMAIN,bahamut.akamaized.net

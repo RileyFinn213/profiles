@@ -1,8 +1,5 @@
-# Source: Surge/Rules/China.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Sources: Rabbit-Spec/Surge (Master), lanjue4/P-Configuration (main)
-# Generated 2026-11-02. Preserve upstream attribution; not an automatic updater.
-# Classical text rule provider.
+# 用途：中国大陆域名直连大集
+# 覆盖范围：中国大陆可直连域名（裸域名 DOMAIN-SET 格式）
 DOMAIN-SUFFIX,00881.net
 DOMAIN-SUFFIX,00cdn.com
 DOMAIN-SUFFIX,0123456789.com
@@ -6400,8 +6397,6 @@ DOMAIN,time.xtracloud.net
 DOMAIN,umami.mao.fan
 DOMAIN,www.layuicdn.com
 DOMAIN,xtratime.qcomgeo2.com
-
-# MagicRule 域名补充
 DOMAIN,1.cache.applinzi.com
 DOMAIN,12371alic.v.myalicdn.com
 DOMAIN,2mdn-cn.net

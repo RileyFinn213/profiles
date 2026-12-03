@@ -1,9 +1,5 @@
-# Source: Surge/Rules/Bilibili.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Bilibili.list
-# Source: Rabbit-Spec/Surge/Rules/BiliBili.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：Bilibili 哔哩哔哩分流
+# 相关域名：bilibili.com、bilivideo.com、hdslb.com、biliapi.com 等
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,bilibili.tv
 DOMAIN-SUFFIX,biliapi.com

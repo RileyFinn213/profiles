@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Bilibili.list
+# 用途：Bilibili 哔哩哔哩分流
+# 相关域名：bilibili.com、bilivideo.com、hdslb.com、biliapi.com 等
 payload:
 - DOMAIN-SUFFIX,bilibili.com
 - DOMAIN-SUFFIX,bilibili.tv

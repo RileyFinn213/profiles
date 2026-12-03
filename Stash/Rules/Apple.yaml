@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Apple.list
-# Cleaned 2026-11-22: removed 1 cross-group entries (see audit report)
+# 用途：Apple 服务分流
+# 相关域名：apple.com、icloud.com、cdn-apple.com、aaplimg.com 等
 payload:
 - DOMAIN-SUFFIX,apple.com
 - DOMAIN-SUFFIX,apple.cn
