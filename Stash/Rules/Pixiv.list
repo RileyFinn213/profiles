@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Pixiv.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Pixiv.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：Pixiv 分流
+# 相关域名：pixiv.net、pximg.net、fanbox.cc、booth.pm
 DOMAIN-SUFFIX,pixiv.net
 DOMAIN-SUFFIX,pixiv.me
 DOMAIN-SUFFIX,pximg.net

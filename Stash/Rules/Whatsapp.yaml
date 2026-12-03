@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Whatsapp.list
+# 用途：WhatsApp 分流
+# 相关域名：whatsapp.com、whatsapp.net、wa.me 等，含 WhatsApp IP 段
 payload:
 - DOMAIN-SUFFIX,wa.me
 - DOMAIN-SUFFIX,whatsapp-plus.info

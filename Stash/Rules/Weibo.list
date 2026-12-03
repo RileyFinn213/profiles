@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Weibo.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Weibo.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：微博分流
+# 相关域名：weibo.com、weibo.cn、sinaimg.cn、sinajs.cn
 DOMAIN-SUFFIX,weibo.cn
 DOMAIN-SUFFIX,weibo.com
 DOMAIN-SUFFIX,weibocdn.com

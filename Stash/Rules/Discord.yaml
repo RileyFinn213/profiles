@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Discord.list
+# 用途：Discord 分流
+# 相关域名：discord.com、discordapp.com、discord.gg、discordcdn.com 等
 payload:
 - DOMAIN-SUFFIX,discord.com
 - DOMAIN-SUFFIX,discordapp.com

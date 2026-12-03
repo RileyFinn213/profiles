@@ -1,5 +1,5 @@
-# Source: Rabbit-Spec/Surge/Rules/Whatsapp.list
-# Incremental domains only; existing main rules keep ownership. See Rules-Conversion/Optional-integration.json.
+# 用途：WhatsApp 分流
+# 相关域名：whatsapp.com、whatsapp.net、wa.me 等，含 WhatsApp IP 段
 DOMAIN-SUFFIX,wa.me
 DOMAIN-SUFFIX,whatsapp-plus.info
 DOMAIN-SUFFIX,whatsapp-plus.me

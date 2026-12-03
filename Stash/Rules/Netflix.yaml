@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Netflix.list
+# 用途：Netflix 流媒体分流
+# 相关域名：netflix.com、nflxvideo.net、nflximg.com 等，含 Netflix IP 段
 payload:
 - DOMAIN-SUFFIX,netflix.com
 - DOMAIN-SUFFIX,netflix.net

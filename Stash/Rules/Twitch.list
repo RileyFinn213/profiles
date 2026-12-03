@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Twitch.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Twitch.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：Twitch 分流
+# 相关域名：twitch.tv、ttvnw.net、jtvnw.net
 DOMAIN-SUFFIX,twitch.tv
 DOMAIN-SUFFIX,ttvnw.net
 DOMAIN-SUFFIX,jtvnw.net
@@ -14,8 +11,6 @@ DOMAIN-SUFFIX,chatterino.com
 DOMAIN-KEYWORD,twitch
 DOMAIN-KEYWORD,ttvnw
 DOMAIN-KEYWORD,jtvnw
-
-# MagicRule 域名补充
 DOMAIN,d1g1f25tn8m2e6.cloudfront.net
 DOMAIN,d1m7jfoe9zdc1j.cloudfront.net
 DOMAIN,d1mhjrowxxagfy.cloudfront.net

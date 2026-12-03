@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Instagram.list
+# 用途：Instagram 分流
+# 相关域名：instagram.com、cdninstagram.com、instagr.am
 payload:
 - DOMAIN-SUFFIX,instagram.com
 - DOMAIN-SUFFIX,cdninstagram.com

@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/jiuyueqingcheng/Emby_list/main/Rule/Emby-JP.list
-# Converted for target client; source attribution and usage terms remain applicable.
+# 用途：Emby 日本服务器分流
+# 相关域名：Emby 服务器域名（hka-emby.aliz.work 等）
 DOMAIN,hka-emby.aliz.work
 DOMAIN,mwyy.stieff.uk
 DOMAIN,mihoyo.biliblili.uk

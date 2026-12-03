@@ -1,8 +1,5 @@
-# Source: Surge/Rules/YouXiPingTai.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/YouXiPingTai.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：游戏平台分流（以 Steam 平台域名为主）
+# 相关域名：steampowered.com、steamcommunity.com、steamstatic.com 等
 DOMAIN-SUFFIX,steampowered.com
 DOMAIN-SUFFIX,steamcommunity.com
 DOMAIN-SUFFIX,steamstatic.com

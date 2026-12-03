@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Disney+.list
-# Cleaned 2026-11-22: removed 2 cross-group entries (see audit report)
+# 用途：Disney+ 流媒体分流
+# 相关域名：disneyplus.com、dssott.com、bamgrid.com、disney-plus.net 等
 DOMAIN-SUFFIX,disneyplus.com
 DOMAIN-SUFFIX,disney-plus.net
 DOMAIN-SUFFIX,disneymedia.com

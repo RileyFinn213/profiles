@@ -1,8 +1,5 @@
-# Source: Surge/Rules/ChinaCIDR.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Sources: Rabbit-Spec/Surge (Master), lanjue4/P-Configuration (main)
-# Generated 2026-11-02. Preserve upstream attribution; not an automatic updater.
-# Classical text rule provider.
+# 用途：中国大陆 IP 段直连
+# 覆盖范围：中国大陆 IPv4 / IPv6 地址段（含 GEOIP,CN）
 IP-CIDR,1.0.1.0/24
 IP-CIDR,1.0.2.0/23
 IP-CIDR,1.0.32.0/19

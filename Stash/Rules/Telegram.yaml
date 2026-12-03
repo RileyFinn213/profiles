@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Telegram.list
+# 用途：Telegram 分流
+# 相关域名：telegram.org、t.me、telegra.ph 等，含 Telegram IP 段与 ASN
 payload:
 - DOMAIN-SUFFIX,t.me
 - DOMAIN-SUFFIX,tx.me

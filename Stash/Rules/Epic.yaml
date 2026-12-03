@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Epic.list
+# 用途：Epic Games 分流
+# 相关域名：epicgames.com、fortnite.com、unrealengine.com 等
 payload:
 - DOMAIN-SUFFIX,epicgames.com
 - DOMAIN-SUFFIX,unrealengine.com

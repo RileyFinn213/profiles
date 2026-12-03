@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Discord.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Discord.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：Discord 分流
+# 相关域名：discord.com、discordapp.com、discord.gg、discordcdn.com 等
 DOMAIN-SUFFIX,discord.com
 DOMAIN-SUFFIX,discordapp.com
 DOMAIN-SUFFIX,discordapp.net

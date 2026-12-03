@@ -1,5 +1,5 @@
-# Source: Rabbit-Spec/Surge/Rules/Proxy.list
-# Incremental domains only; existing main rules keep ownership. See Rules-Conversion/Optional-integration.json.
+# 用途：需走代理的海外域名综合集
+# 覆盖范围：海外网站域名全集
 DOMAIN-SUFFIX,snbforums.com
 DOMAIN-SUFFIX,asuswrt-merlin.net
 DOMAIN-SUFFIX,caldigit.com
@@ -19703,8 +19703,6 @@ DOMAIN-SUFFIX,zzdh99.com
 DOMAIN-SUFFIX,zzgays.com
 DOMAIN-SUFFIX,zzux.com
 DOMAIN-SUFFIX,zzycdz.com
-
-# MagicRule 域名补充
 DOMAIN,0813a4e76b5d404a97a4070b8e087bc4.mediatailor.us-east-1.amazonaws.com
 DOMAIN,106a0d4b0.vws.vegacdn.vn
 DOMAIN,20995731713c495289784ab260b3c830.mediatailor.us-east-1.amazonaws.com

@@ -1,8 +1,5 @@
-# Source: Surge/Rules/NGA.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/NGA.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：NGA 玩家社区分流
+# 相关域名：nga.cn、ngabbs.com、178.com、ngacn.cc
 DOMAIN-SUFFIX,nga.cn
 DOMAIN-SUFFIX,ngabbs.com
 DOMAIN-SUFFIX,178.com

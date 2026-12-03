@@ -1,8 +1,5 @@
-# Source: Surge/Rules/SubStore.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/SubStore.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：Sub-Store 本地服务直连
+# 覆盖范围：localhost、.local 及局域网 IP
 DOMAIN-SUFFIX,local
 DOMAIN,localhost
 DOMAIN-KEYWORD,sub-store

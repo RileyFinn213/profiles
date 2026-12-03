@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/HBO.list
+# 用途：HBO / Max 流媒体分流
+# 相关域名：max.com、hbomax.com、hbo.com、hbogoasia.com 等
 payload:
 - DOMAIN-SUFFIX,max.com
 - DOMAIN-SUFFIX,hbomax.com

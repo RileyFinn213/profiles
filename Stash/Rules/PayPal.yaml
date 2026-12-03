@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/PayPal.list
+# 用途：PayPal 分流
+# 相关域名：paypal.com 及 PayPal 关联服务域名
 payload:
 - DOMAIN-SUFFIX,account-paypal.info
 - DOMAIN-SUFFIX,account-paypal.net

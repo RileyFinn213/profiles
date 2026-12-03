@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Steam.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Steam.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：Steam 国际版分流（商店、社区、下载）
+# 相关域名：steampowered.com、steamcommunity.com、steamstatic.com、steamcontent.com 等
 DOMAIN-SUFFIX,steampowered.com
 DOMAIN-SUFFIX,steamcommunity.com
 DOMAIN-SUFFIX,steamstatic.com
@@ -19,8 +16,6 @@ DOMAIN-SUFFIX,artifacts.com
 DOMAIN-KEYWORD,steam
 DOMAIN-KEYWORD,valve
 DOMAIN,valve.com
-
-# MagicRule 域名补充
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,cdn-ali.content.steamchina.com
 DOMAIN,cdn-qc.content.steamchina.com

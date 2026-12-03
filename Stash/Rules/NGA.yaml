@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/NGA.list
+# 用途：NGA 玩家社区分流
+# 相关域名：nga.cn、ngabbs.com、178.com、ngacn.cc
 payload:
 - DOMAIN-SUFFIX,nga.cn
 - DOMAIN-SUFFIX,ngabbs.com

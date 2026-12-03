@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/ChinaMedia.list
+# 用途：国内流媒体分流
+# 相关域名：iqiyi.com、youku.com、cctv.com 及国内视频 CDN 域名
 payload:
 - DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 - DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -151,6 +152,8 @@ payload:
 - DOMAIN-SUFFIX,domesticmediapay.com
 - DOMAIN-SUFFIX,dreamcast.hk
 - DOMAIN-SUFFIX,dyhgames.com
+- DOMAIN-SUFFIX,feelgood.cn
+- DOMAIN-SUFFIX,feiliao.com
 - DOMAIN-SUFFIX,gamenow.club
 - DOMAIN-SUFFIX,gitv.cn
 - DOMAIN-SUFFIX,gitv.tv
@@ -166,8 +169,11 @@ payload:
 - DOMAIN-SUFFIX,hitv.com
 - DOMAIN-SUFFIX,huasheng.cn
 - DOMAIN-SUFFIX,hunaniptv.com
+- DOMAIN-SUFFIX,huoshan.com
+- DOMAIN-SUFFIX,huoshanzhibo.com
 - DOMAIN-SUFFIX,ibkstore.com
 - DOMAIN-SUFFIX,icntvcdn.com
+- DOMAIN-SUFFIX,iesdouyin.com
 - DOMAIN-SUFFIX,im9.com
 - DOMAIN-SUFFIX,imgo.tv
 - DOMAIN-SUFFIX,ipanda.cn
@@ -223,6 +229,16 @@ payload:
 - DOMAIN-SUFFIX,soku.com
 - DOMAIN-SUFFIX,suike.cn
 - DOMAIN-SUFFIX,tazai.com
+- DOMAIN-SUFFIX,toutiao.com
+- DOMAIN-SUFFIX,toutiao13.com
+- DOMAIN-SUFFIX,toutiaoapi.com
+- DOMAIN-SUFFIX,toutiaocdn.com
+- DOMAIN-SUFFIX,toutiaocdn.net
+- DOMAIN-SUFFIX,toutiaocloud.com
+- DOMAIN-SUFFIX,toutiaohao.com
+- DOMAIN-SUFFIX,toutiaohao.net
+- DOMAIN-SUFFIX,toutiaoimg.com
+- DOMAIN-SUFFIX,toutiaopage.com
 - DOMAIN-SUFFIX,tudou.com
 - DOMAIN-SUFFIX,tvcc.cn
 - DOMAIN-SUFFIX,tvcc.com.cn
@@ -235,6 +251,7 @@ payload:
 - DOMAIN-SUFFIX,v1d.szbdyd.com
 - DOMAIN-SUFFIX,wenyupages.com
 - DOMAIN-SUFFIX,wingsmobiletek.cn
+- DOMAIN-SUFFIX,wukong.com
 - DOMAIN-SUFFIX,xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
 - DOMAIN-SUFFIX,xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
 - DOMAIN-SUFFIX,xn--fiq53l90et9fpncc7joo6apn8a.cn
@@ -511,19 +528,3 @@ payload:
 - DOMAIN-SUFFIX,wechat.com
 - DOMAIN-SUFFIX,weixin.com
 - DOMAIN-SUFFIX,weiyun.com
-- DOMAIN-SUFFIX,iesdouyin.com
-- DOMAIN-SUFFIX,toutiao.com
-- DOMAIN-SUFFIX,toutiao13.com
-- DOMAIN-SUFFIX,toutiaoapi.com
-- DOMAIN-SUFFIX,toutiaocdn.com
-- DOMAIN-SUFFIX,toutiaocdn.net
-- DOMAIN-SUFFIX,toutiaocloud.com
-- DOMAIN-SUFFIX,toutiaohao.com
-- DOMAIN-SUFFIX,toutiaohao.net
-- DOMAIN-SUFFIX,toutiaoimg.com
-- DOMAIN-SUFFIX,toutiaopage.com
-- DOMAIN-SUFFIX,huoshan.com
-- DOMAIN-SUFFIX,huoshanzhibo.com
-- DOMAIN-SUFFIX,feiliao.com
-- DOMAIN-SUFFIX,wukong.com
-- DOMAIN-SUFFIX,feelgood.cn

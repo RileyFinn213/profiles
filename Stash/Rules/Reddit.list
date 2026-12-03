@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Reddit.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Reddit.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：Reddit 分流
+# 相关域名：reddit.com、redditmedia.com、redd.it
 DOMAIN-SUFFIX,reddit.com
 DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditstatic.com

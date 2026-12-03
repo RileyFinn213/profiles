@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Douban.list
+# 用途：豆瓣分流
+# 相关域名：douban.com、doubanio.com、douban.fm
 payload:
 - DOMAIN-SUFFIX,douban.com
 - DOMAIN-SUFFIX,doubanio.com

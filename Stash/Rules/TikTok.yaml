@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/TikTok.list
+# 用途：TikTok 分流
+# 相关域名：tiktok.com、tiktokv.com、musical.ly、byteoversea.com 等
 payload:
 - DOMAIN-SUFFIX,tiktok.com
 - DOMAIN-SUFFIX,tiktokv.com

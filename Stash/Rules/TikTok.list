@@ -1,9 +1,5 @@
-# Source: Surge/Rules/TikTok.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/TikTok.list
-# Source: Rabbit-Spec/Surge/Rules/TikTok.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：TikTok 分流
+# 相关域名：tiktok.com、tiktokv.com、musical.ly、byteoversea.com 等
 DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiktokv.com
 DOMAIN-SUFFIX,musical.ly

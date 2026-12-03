@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Spotify.list
+# 用途：Spotify 分流
+# 相关域名：spotify.com、scdn.co、spotifycdn.com
 payload:
 - DOMAIN-SUFFIX,spotify.com
 - DOMAIN-SUFFIX,scdn.co

@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Rules/Domestic-Social-Domain.list
+# 用途：国内社交属地判定接口
+# 相关域名：edith.xiaohongshu.com、api.weibo.cn 等
 payload:
 - DOMAIN,edith.xiaohongshu.com
 - DOMAIN,xhs-link.xiaohongshu.com

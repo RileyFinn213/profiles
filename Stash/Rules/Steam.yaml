@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Steam.list
+# 用途：Steam 国际版分流（商店、社区、下载）
+# 相关域名：steampowered.com、steamcommunity.com、steamstatic.com、steamcontent.com 等
 payload:
 - DOMAIN-SUFFIX,steampowered.com
 - DOMAIN-SUFFIX,steamcommunity.com

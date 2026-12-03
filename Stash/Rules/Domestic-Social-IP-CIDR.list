@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Rules/Domestic-Social-IP-CIDR.list
-# Converted for target client; source attribution and usage terms remain applicable.
+# 用途：国内社交属地判定接口 IP 段
+# 覆盖范围：小红书、微博等属地接口服务器 IP
 IP-CIDR,114.55.236.88/32,no-resolve
 IP-CIDR,47.97.64.97/32,no-resolve
 IP-CIDR,47.97.66.48/32,no-resolve

@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/jiuyueqingcheng/Emby_list/main/Rule/Emby-DIRECT.list
-# Converted for target client; source attribution and usage terms remain applicable.
+# 用途：Emby 直连服务器分流
+# 相关域名：Emby 服务器域名（woggpan.xxooo.cf 等）
 DOMAIN,woggpan.xxooo.cf
 DOMAIN,woggpan.888484.xyz
 DOMAIN,wogg.xxooo.cf

@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Weibo.list
+# 用途：微博分流
+# 相关域名：weibo.com、weibo.cn、sinaimg.cn、sinajs.cn
 payload:
 - DOMAIN-SUFFIX,weibo.cn
 - DOMAIN-SUFFIX,weibo.com

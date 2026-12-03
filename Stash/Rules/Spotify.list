@@ -1,9 +1,5 @@
-# Source: Surge/Rules/Spotify.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Spotify.list
-# Source: Rabbit-Spec/Surge/Rules/Spotify.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：Spotify 分流
+# 相关域名：spotify.com、scdn.co、spotifycdn.com
 DOMAIN-SUFFIX,spotify.com
 DOMAIN-SUFFIX,scdn.co
 DOMAIN-SUFFIX,spoti.fi

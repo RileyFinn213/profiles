@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Github.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Github.list
-# Preserve upstream attribution and usage requirements.
-# Classical text rule provider.
+# 用途：GitHub 分流
+# 相关域名：github.com、githubusercontent.com、githubassets.com、ghcr.io 等
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,github.io
 DOMAIN-SUFFIX,githubassets.com
@@ -13,8 +10,6 @@ DOMAIN-SUFFIX,githubcopilotusercontent.com
 DOMAIN-SUFFIX,actionsusercontent.com
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,git.io
-
-# MagicRule 域名补充
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,github-cloud.s3.amazonaws.com
 DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
