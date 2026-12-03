@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Speedtest.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Speedtest.list
-# Preserve upstream attribution and usage requirements.
-# Bind policy at import; process rules are ignored on iOS/tvOS.
+# 用途：测速服务分流
+# 相关域名：speedtest.net、ooklaserver.net、nperf.com 等
 DOMAIN-SUFFIX,speedtest.net
 DOMAIN-SUFFIX,ooklaserver.net
 DOMAIN-SUFFIX,ookla.com
@@ -12,8 +9,6 @@ DOMAIN-SUFFIX,downdetector.com.br
 DOMAIN-SUFFIX,downdetector.co.uk
 DOMAIN-KEYWORD,speedtest
 DOMAIN-KEYWORD,ookla
-
-# MagicRule 域名补充
 DOMAIN,77.testdebit.info
 DOMAIN,cdn.nperf.com
 DOMAIN,ivry.testdebit.info

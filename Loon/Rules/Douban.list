@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Douban.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Douban.list
-# Preserve upstream attribution and usage requirements.
-# Bind policy at import; process rules are ignored on iOS/tvOS.
+# 用途：豆瓣分流
+# 相关域名：douban.com、doubanio.com、douban.fm
 DOMAIN-SUFFIX,douban.com
 DOMAIN-SUFFIX,doubanio.com
 DOMAIN-SUFFIX,douban.fm

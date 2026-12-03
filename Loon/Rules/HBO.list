@@ -1,8 +1,5 @@
-# Source: Surge/Rules/HBO.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/HBO.list
-# Preserve upstream attribution and usage requirements.
-# Bind policy at import; process rules are ignored on iOS/tvOS.
+# 用途：HBO / Max 流媒体分流
+# 相关域名：max.com、hbomax.com、hbo.com、hbogoasia.com 等
 DOMAIN-SUFFIX,max.com
 DOMAIN-SUFFIX,hbomax.com
 DOMAIN-SUFFIX,hbogo.com
@@ -15,8 +12,6 @@ DOMAIN-SUFFIX,discomax.com
 DOMAIN-SUFFIX,wbd.com
 DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com
 DOMAIN,beam-images.warnermediacdn.com
-
-# MagicRule 域名补充
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv
 DOMAIN-SUFFIX,cinemax.com

@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Meta.list
-# Cleaned 2026-11-22: removed 1 cross-group entries (see audit report)
+# 用途：Meta / Oculus 分流
+# 相关域名：oculus.com、meta.vc、mapillary.com 等
 DOMAIN-SUFFIX,meta.vc
 DOMAIN-SUFFIX,mapillary.com
 DOMAIN-SUFFIX,getsupernatural.com

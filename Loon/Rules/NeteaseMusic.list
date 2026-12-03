@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/NeteaseMusic.list
-# Cleaned 2026-11-22: removed 2 cross-group entries (see audit report)
+# 用途：网易云音乐分流
+# 相关域名：music.163.com、163yun.com、yunxinfw.com 等
 DOMAIN,netease.ugcvideoss.ourdvs.com
 DOMAIN-SUFFIX,music.163.com
 DOMAIN-SUFFIX,163yun.com

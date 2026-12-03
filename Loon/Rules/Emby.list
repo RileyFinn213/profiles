@@ -1,6 +1,5 @@
-# Source: Surge/Rules/Emby.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Bind policy at import; process rules are ignored on iOS/tvOS.
+# 用途：Emby 媒体服务器分流
+# 相关域名：各 Emby 服务器域名（okemby.org、origamiart.uk 等）
 DOMAIN-SUFFIX,origamiart.uk
 DOMAIN-SUFFIX,okemby.org
 DOMAIN-SUFFIX,sadchicktv.com

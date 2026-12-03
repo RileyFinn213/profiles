@@ -1,8 +1,5 @@
-# Source: Surge/Rules/WeChat.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/WeChat.list
-# Preserve upstream attribution and usage requirements.
-# Bind policy at import; process rules are ignored on iOS/tvOS.
+# 用途：微信分流
+# 相关域名：weixin.com、wechat.com、servicewechat.com、tenpay.com 等
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,tencent.com

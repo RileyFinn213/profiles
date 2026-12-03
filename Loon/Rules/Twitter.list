@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Twitter.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Twitter.list
-# Preserve upstream attribution and usage requirements.
-# Bind policy at import; process rules are ignored on iOS/tvOS.
+# 用途：X（Twitter）分流
+# 相关域名：x.com、twitter.com、twimg.com、t.co
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.com
 DOMAIN-SUFFIX,twimg.com
@@ -14,8 +11,6 @@ IP-CIDR,199.16.156.0/22,no-resolve
 IP-CIDR,199.59.148.0/22,no-resolve
 IP-ASN,13414,no-resolve
 IP-ASN,35995,no-resolve
-
-# MagicRule 域名补充
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,periscope.tv
 DOMAIN-SUFFIX,pscp.tv

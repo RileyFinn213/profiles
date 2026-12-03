@@ -1,8 +1,5 @@
-# Source: Surge/Rules/PlayStation.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/PlayStation.list
-# Preserve upstream attribution and usage requirements.
-# Bind policy at import; process rules are ignored on iOS/tvOS.
+# 用途：PlayStation / PSN 分流
+# 相关域名：playstation.com、playstationnetwork.com、sonyentertainmentnetwork.com
 DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,playstation.net
 DOMAIN-SUFFIX,playstation.org
@@ -21,6 +18,4 @@ DOMAIN-SUFFIX,playstationmusic.com
 DOMAIN-SUFFIX,playstationvideo.com
 DOMAIN-KEYWORD,playstation
 DOMAIN-KEYWORD,sonyentertainmentnetwork
-
-# MagicRule 域名补充
 DOMAIN-SUFFIX,playstation

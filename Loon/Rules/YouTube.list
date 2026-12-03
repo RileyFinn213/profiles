@@ -1,9 +1,5 @@
-# Source: Surge/Rules/YouTube.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/YouTube.list
-# Source: Rabbit-Spec/Surge/Rules/YouTube.list
-# Preserve upstream attribution and usage requirements.
-# Bind policy at import; process rules are ignored on iOS/tvOS.
+# 用途：YouTube 分流
+# 相关域名：youtube.com、googlevideo.com、ytimg.com、youtu.be
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,yt.be

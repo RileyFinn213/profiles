@@ -1,9 +1,5 @@
-# Source: Surge/Rules/Netflix.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Netflix.list
-# Source: Rabbit-Spec/Surge/Rules/Netflix.list
-# Preserve upstream attribution and usage requirements.
-# Bind policy at import; process rules are ignored on iOS/tvOS.
+# 用途：Netflix 流媒体分流
+# 相关域名：netflix.com、nflxvideo.net、nflximg.com 等，含 Netflix IP 段
 DOMAIN-SUFFIX,netflix.com
 DOMAIN-SUFFIX,netflix.net
 DOMAIN-SUFFIX,nflxext.com

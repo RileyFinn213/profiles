@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Privacy/Privacy.list
-# Native Loon; policy supplied at import.
+# 用途：隐私保护（跟踪拦截）
+# 相关域名：跟踪与统计域名
 DOMAIN-KEYWORD,analytics.
 DOMAIN-KEYWORD,app-analytics
 DOMAIN-KEYWORD,app-log.
