@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo_surge.list
-# Native Loon; policy supplied at import.
+# 用途：广告拦截（limbopro 广告集）
+# 相关域名：App 广告域名
 DOMAIN-SUFFIX,a.pemsrv.com,reject
 DOMAIN-SUFFIX,a.magsrv.com,reject
 DOMAIN-SUFFIX,jitrivppyz.in,reject

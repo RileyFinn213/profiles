@@ -1,13 +1,5 @@
-# NAME: China-NetDisk
-# FORMAT: Surge RULE-SET; policy is assigned by the caller
-# UPDATED: 2026-11-21
-# Scope: selected service domains; shared CDN roots and IP literals are not covered.
-# TOTAL: 110
-# Not an exhaustive list of every download CDN.
-# Sources: blackmatrix7/ios_rule_script; v2fly/domain-list-community;
-# LM-Firefly/Rules; OpenListTeam/OpenList.
-
-# 115 网盘
+# 用途：国内网盘分流
+# 相关域名：115.com、quark.cn、uc.cn、189.cn、139.com 等
 DOMAIN,fhnfile.oss-cn-shenzhen.aliyuncs.com
 DOMAIN-SUFFIX,115.com
 DOMAIN-SUFFIX,115cdn.com
@@ -18,8 +10,6 @@ DOMAIN-SUFFIX,116cd.com
 DOMAIN-SUFFIX,116cd.net
 DOMAIN-SUFFIX,anxia.com
 DOMAIN-SUFFIX,sq.cc
-
-# 123 云盘 / 分享与下载域名
 DOMAIN-SUFFIX,123242.com
 DOMAIN-SUFFIX,123245.com
 DOMAIN-SUFFIX,123254.com
@@ -41,50 +31,34 @@ DOMAIN-SUFFIX,123952.com
 DOMAIN-SUFFIX,123957.com
 DOMAIN-SUFFIX,123pan.cn
 DOMAIN-SUFFIX,123pan.com
-
-# 百度网盘
 DOMAIN-SUFFIX,pan.baidu.com
 DOMAIN-SUFFIX,yun.baidu.com
 DOMAIN-SUFFIX,baidupcs.cn
 DOMAIN-SUFFIX,baidupcs.com
 DOMAIN-SUFFIX,baidupcs.com.cn
 DOMAIN-SUFFIX,baidupcs.net
-
-# 阿里云盘
 DOMAIN-SUFFIX,alicloudccp.com
 DOMAIN-SUFFIX,alipan.com
 DOMAIN-SUFFIX,aliyundrive.cloud
 DOMAIN-SUFFIX,aliyundrive.com
 DOMAIN-SUFFIX,aliyundrive.net
 DOMAIN-SUFFIX,yunpan.aliyun.com
-
-# 夸克网盘
 DOMAIN-SUFFIX,pan.quark.cn
 DOMAIN-SUFFIX,drive.quark.cn
 DOMAIN-SUFFIX,open-api-drive.quark.cn
-
-# UC 网盘
 DOMAIN-SUFFIX,drive.uc.cn
 DOMAIN-SUFFIX,pc-api.uc.cn
 DOMAIN-SUFFIX,open-api-drive.uc.cn
-
-# 天翼云盘
 DOMAIN-SUFFIX,cloud.189.cn
 DOMAIN,open.e.189.cn
-
-# 中国移动云盘 / 和彩云
 DOMAIN-SUFFIX,yun.139.com
 DOMAIN-SUFFIX,caiyun.139.com
 DOMAIN-SUFFIX,caiyun.feixin.10086.cn
-
-# 坚果云
 DOMAIN-SUFFIX,gdfgq.club
 DOMAIN-SUFFIX,jianguopuzi.com
 DOMAIN-SUFFIX,jianguoyun.com
 DOMAIN-SUFFIX,nutstore.net
 DOMAIN-SUFFIX,nutstorehq.com
-
-# 蓝奏云
 DOMAIN-SUFFIX,baidupan.com
 DOMAIN-SUFFIX,bakstotre.com
 DOMAIN-SUFFIX,ilanzou.com
@@ -121,20 +95,14 @@ DOMAIN-SUFFIX,ulanzou.com
 DOMAIN-SUFFIX,webgetstore.com
 DOMAIN-SUFFIX,woozooo.com
 DOMAIN-SUFFIX,wwentua.com
-
-# 城通网盘
 DOMAIN-SUFFIX,ctfile.com
 DOMAIN-SUFFIX,ctfile.net
 DOMAIN-SUFFIX,n802.com
 DOMAIN-SUFFIX,tv002.com
-
-# 360 云盘
 DOMAIN-SUFFIX,cmedia360.com
 DOMAIN-SUFFIX,yunpan.cn
 DOMAIN-SUFFIX,yunpan.com
 DOMAIN-SUFFIX,yunpan.com.cn
-
-# 迅雷云盘（存储相关域名）
 DOMAIN-SUFFIX,pan.xunlei.com
 DOMAIN-SUFFIX,api-pan.xunlei.com
 DOMAIN-SUFFIX,xlpan.com

@@ -1,8 +1,5 @@
-# Source: Surge/Rules/AGE.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/AGE.list
-# Preserve upstream attribution and usage requirements.
-# Bind policy at import; process rules are ignored on iOS/tvOS.
+# 用途：AGE 动漫分流
+# 相关域名：agedm.io、age.tv、agefans.com、agedm.com 等
 DOMAIN-SUFFIX,agedm.io
 DOMAIN-SUFFIX,age.tv
 DOMAIN-SUFFIX,agefans.com
