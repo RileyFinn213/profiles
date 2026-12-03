@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/rule/rejectAd.list
+# 用途：App 广告拦截合集（配 REJECT 使用）
+# 相关域名：各 App 广告与统计域名（baidu.com、sina.com.cn、sogou.com、qq.com 等广告子域）
 payload:
 - DOMAIN-SUFFIX, v3.fstats.xyz
 - DOMAIN-SUFFIX, wss.haoyundmn.com
@@ -397,7 +398,6 @@ payload:
 - DOMAIN, afdconf.baidu.com
 - DOMAIN, httpdns.baidubce.com
 - DOMAIN, lc.map.baidu.com
-- DOMAIN, 180.76.76.200
 - IP-CIDR, 180.76.76.200/32, no-resolve
 - DOMAIN, advertise.baicizhan.com
 - DOMAIN, advertise.baicizhan.org
@@ -2281,7 +2281,6 @@ payload:
 - DOMAIN, mqtt.zhihu.com
 - DOMAIN, sugar.zhihu.com
 - DOMAIN, crash2.zhihu.com
-- DOMAIN, 118.89.204.198
 - IP-CIDR, 118.89.204.198/32, no-resolve
 - IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128, no-resolve
 - DOMAIN-SUFFIX, apppv.zol.com.cn

@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Reddit.list
+# 用途：Reddit 分流
+# 相关域名：reddit.com、redditmedia.com、redd.it
 payload:
 - DOMAIN-SUFFIX,reddit.com
 - DOMAIN-SUFFIX,redditmedia.com

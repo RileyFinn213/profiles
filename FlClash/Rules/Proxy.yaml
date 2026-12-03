@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Proxy.list
+# 用途：需走代理的海外域名综合集
+# 覆盖范围：海外网站域名全集
 payload:
 - DOMAIN-SUFFIX,snbforums.com
 - DOMAIN-SUFFIX,asuswrt-merlin.net

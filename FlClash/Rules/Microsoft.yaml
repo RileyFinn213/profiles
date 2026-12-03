@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Microsoft.list
-# Cleaned 2026-11-22: removed 83 cross-group entries (see audit report)
+# 用途：Microsoft 服务分流
+# 相关域名：microsoft.com、live.com、windows.net、onedrive.com 等
 payload:
 - DOMAIN-SUFFIX,microsoft.com
 - DOMAIN-SUFFIX,live.com

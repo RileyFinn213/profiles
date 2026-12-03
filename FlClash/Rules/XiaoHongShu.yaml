@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/XiaoHongShu.list
+# 用途：小红书分流
+# 相关域名：xiaohongshu.com、xhscdn.com、xhslink.com、rednote.com
 payload:
 - DOMAIN-SUFFIX,xiaohongshu.com
 - DOMAIN-SUFFIX,xhscdn.com

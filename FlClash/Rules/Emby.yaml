@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/refs/heads/main/Surge/Rules/Emby.list
+# 用途：Emby 媒体服务器分流
+# 相关域名：各 Emby 服务器域名（okemby.org、origamiart.uk 等）
 payload:
 - DOMAIN-SUFFIX,origamiart.uk
 - DOMAIN-SUFFIX,okemby.org

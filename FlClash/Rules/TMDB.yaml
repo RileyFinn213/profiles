@@ -1,7 +1,10 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/TMDB.list
+# 用途：TMDB 影视刮削分流
+# 相关域名：themoviedb.org、tmdb.org
 payload:
 - DOMAIN,tmdb-image-prod.b-cdn.net
 - DOMAIN,tmdb-web-image-prod.b-cdn.net
 - DOMAIN,tmdb.saltpi.cn
 - DOMAIN-SUFFIX,themoviedb.org
 - DOMAIN-SUFFIX,tmdb.org
+- DOMAIN,p1.music.126.net
+- DOMAIN-KEYWORD,trakt

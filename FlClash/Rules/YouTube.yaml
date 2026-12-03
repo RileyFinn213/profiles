@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/YouTube.list
+# 用途：YouTube 分流
+# 相关域名：youtube.com、googlevideo.com、ytimg.com、youtu.be
 payload:
 - DOMAIN-SUFFIX,youtube.com
 - DOMAIN-SUFFIX,youtu.be

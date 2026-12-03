@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Facebook.list
+# 用途：Facebook 分流
+# 相关域名：facebook.com、fbcdn.net 等
 payload:
 - DOMAIN-SUFFIX,aboutfacebook.com
 - DOMAIN-SUFFIX,accessfacebookfromschool.com

@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Hupu.list
+# 用途：虎扑分流
+# 相关域名：hupu.com、hoopchina.com、shihuo.cn 等
 payload:
 - DOMAIN-KEYWORD,hupu
 - DOMAIN-SUFFIX,hoopchina.com

@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Pinterest.list
+# 用途：Pinterest 分流
+# 相关域名：pinimg.com、pin.it、pinit.com（及 pinterest 关键词）
 payload:
 - DOMAIN-SUFFIX,pinimg.com
 - DOMAIN-SUFFIX,pinit.com

@@ -1,5 +1,5 @@
-# Source: Surge/Rules/Rex.list
-# Synced from this repository; suffix matching, no extra domains.
+# 用途：Rex 播放器分流
+# 相关域名：rexnow.tv、rexnow.app
 payload:
 - DOMAIN-SUFFIX,rexnow.tv
 - DOMAIN-SUFFIX,updates.rexnow.app

@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/ChinaCIDR.list
+# 用途：中国大陆 IP 段直连
+# 覆盖范围：中国大陆 IPv4 / IPv6 地址段（含 GEOIP,CN）
 payload:
 - IP-CIDR,1.0.1.0/24
 - IP-CIDR,1.0.2.0/23

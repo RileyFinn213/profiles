@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Pixiv.list
+# 用途：Pixiv 分流
+# 相关域名：pixiv.net、pximg.net、fanbox.cc、booth.pm
 payload:
 - DOMAIN-SUFFIX,pixiv.net
 - DOMAIN-SUFFIX,pixiv.me

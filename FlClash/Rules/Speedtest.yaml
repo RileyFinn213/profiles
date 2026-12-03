@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Speedtest.list
+# 用途：测速服务分流
+# 相关域名：speedtest.net、ooklaserver.net、nperf.com 等
 payload:
 - DOMAIN-SUFFIX,speedtest.net
 - DOMAIN-SUFFIX,ooklaserver.net

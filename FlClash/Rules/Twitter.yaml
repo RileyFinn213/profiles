@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Twitter.list
+# 用途：X（Twitter）分流
+# 相关域名：x.com、twitter.com、twimg.com、t.co
 payload:
 - DOMAIN-SUFFIX,x.com
 - DOMAIN-SUFFIX,twitter.com

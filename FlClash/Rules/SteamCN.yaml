@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/SteamCN.list
-# Cleaned 2026-11-22: removed 6 cross-group entries (see audit report)
+# 用途：Steam 中国区下载与 CDN 直连
+# 相关域名：steamchina.com、wmsj.cn、clngaa.com 等国内 CDN 域名
 payload:
 - DOMAIN-SUFFIX,steamchina.com
 - DOMAIN-SUFFIX,steamchina.cn

@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/WeChat.list
+# 用途：微信分流
+# 相关域名：weixin.com、wechat.com、servicewechat.com、tenpay.com 等
 payload:
 - DOMAIN-SUFFIX,weixin.com
 - DOMAIN-SUFFIX,wechat.com

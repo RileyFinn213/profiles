@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/PlayStation.list
+# 用途：PlayStation / PSN 分流
+# 相关域名：playstation.com、playstationnetwork.com、sonyentertainmentnetwork.com
 payload:
 - DOMAIN-SUFFIX,playstation.com
 - DOMAIN-SUFFIX,playstation.net

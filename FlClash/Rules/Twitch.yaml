@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Twitch.list
+# 用途：Twitch 分流
+# 相关域名：twitch.tv、ttvnw.net、jtvnw.net
 payload:
 - DOMAIN-SUFFIX,twitch.tv
 - DOMAIN-SUFFIX,ttvnw.net
