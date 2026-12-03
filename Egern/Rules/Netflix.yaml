@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Netflix.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Netflix.list
-# Source: Rabbit-Spec/Surge/Rules/Netflix.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Netflix 流媒体分流
+# 相关域名：netflix.com、nflxvideo.net、nflximg.com 等，含 Netflix IP 段
 domain_suffix_set:
 - netflix.com
 - netflix.net
@@ -39,3 +36,5 @@ domain_keyword_set:
 - netflixdnstest
 user_agent_set:
 - Argo*
+process_name_set:
+- com.netflix.mediaclient

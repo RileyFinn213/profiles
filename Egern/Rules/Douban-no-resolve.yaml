@@ -1,5 +1,3 @@
-# Source: Surge/Rules/Douban.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Douban.list
-# Preserve upstream attribution and usage requirements.
+# 用途：豆瓣分流（no-resolve 版）
+# 相关域名：douban.com、doubanio.com、douban.fm
 no_resolve: true

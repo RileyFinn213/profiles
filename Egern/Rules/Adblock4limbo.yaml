@@ -1,4 +1,5 @@
-# Source: https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo_surge.list
+# 用途：广告拦截（limbopro 广告集）
+# 相关域名：App 广告域名
 domain_suffix_set:
 - a.pemsrv.com
 - a.magsrv.com

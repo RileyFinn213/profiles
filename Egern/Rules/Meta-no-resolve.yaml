@@ -1,0 +1,3 @@
+# 用途：Meta / Oculus 分流（no-resolve 版）
+# 相关域名：oculus.com、meta.vc、mapillary.com 等
+no_resolve: true

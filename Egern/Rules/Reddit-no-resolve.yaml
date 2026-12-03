@@ -1,5 +1,3 @@
-# Source: Surge/Rules/Reddit.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Reddit.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Reddit 分流（no-resolve 版）
+# 相关域名：reddit.com、redditmedia.com、redd.it
 no_resolve: true

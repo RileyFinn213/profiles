@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Spotify.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Spotify.list
-# Source: Rabbit-Spec/Surge/Rules/Spotify.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Spotify 分流
+# 相关域名：spotify.com、scdn.co、spotifycdn.com
 domain_suffix_set:
 - spotify.com
 - scdn.co
@@ -42,3 +39,5 @@ domain_set:
 - spotify.map.fastlylb.net
 user_agent_set:
 - Spotify*
+process_name_set:
+- com.spotify.music

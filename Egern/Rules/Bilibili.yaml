@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Bilibili.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Bilibili.list
-# Source: Rabbit-Spec/Surge/Rules/BiliBili.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Bilibili 哔哩哔哩分流
+# 相关域名：bilibili.com、bilivideo.com、hdslb.com、biliapi.com 等
 domain_suffix_set:
 - bilibili.com
 - bilibili.tv
@@ -126,3 +123,6 @@ domain_set:
 - 3geauymtsgrzdrcbzfahue.ourdvsss.com
 - 3geauymtsgrzdrcbzfahuk.ourdvsss.com
 - 4go41hcjtgazdoctqge4o.ourdvsss.com
+process_name_set:
+- com.bilibili.app.in
+- tv.danmaku.bili

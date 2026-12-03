@@ -1,7 +1,5 @@
-# Source: Surge/Rules/Steam.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Steam.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Steam 国际版分流（商店、社区、下载）
+# 相关域名：steampowered.com、steamcommunity.com、steamstatic.com、steamcontent.com 等
 domain_suffix_set:
 - steampowered.com
 - steamcommunity.com

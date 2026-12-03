@@ -1,7 +1,5 @@
-# Source: Surge/Rules/Hupu.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Hupu.list
-# Preserve upstream attribution and usage requirements.
+# 用途：虎扑分流
+# 相关域名：hupu.com、hoopchina.com、shihuo.cn 等
 domain_keyword_set:
 - hupu
 domain_suffix_set:

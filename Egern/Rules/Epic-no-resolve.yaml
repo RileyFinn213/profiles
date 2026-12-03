@@ -1,5 +1,3 @@
-# Source: Surge/Rules/Epic.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Epic.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Epic Games 分流（no-resolve 版）
+# 相关域名：epicgames.com、fortnite.com、unrealengine.com 等
 no_resolve: true

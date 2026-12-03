@@ -1,7 +1,5 @@
-# Source: Surge/Rules/SubStore.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/SubStore.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Sub-Store 本地服务直连（no-resolve 版）
+# 覆盖范围：localhost、.local 及局域网 IP
 no_resolve: true
 ip_cidr_set:
 - 0.0.0.0/8

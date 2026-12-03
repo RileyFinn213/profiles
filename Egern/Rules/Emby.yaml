@@ -1,5 +1,5 @@
-# Source: Surge/Rules/Emby.list
-# Synced from this repository; preserve upstream attribution and usage terms.
+# 用途：Emby 媒体服务器分流
+# 相关域名：各 Emby 服务器域名（okemby.org、origamiart.uk 等）
 domain_suffix_set:
 - origamiart.uk
 - okemby.org

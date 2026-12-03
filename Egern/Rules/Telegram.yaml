@@ -1,9 +1,5 @@
-# Source: Surge/Rules/Telegram.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Telegram.list
-# Source: Rabbit-Spec/Surge/Rules/Telegram.list
-# Source: Rabbit-Spec/Surge/Rules/TelegramASN.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Telegram 分流
+# 相关域名：telegram.org、t.me、telegra.ph 等，含 Telegram IP 段与 ASN
 domain_suffix_set:
 - t.me
 - tx.me
@@ -20,9 +16,9 @@ domain_suffix_set:
 - comments.app
 - telegram-cdn.org
 - legra.ph
-ip_cidr6_set:
-- 2001:b28:f23c::/47
 process_name_set:
 - org.telegram.messenger
 domain_keyword_set:
 - telegram
+ip_cidr6_set:
+- 2001:b28:f23c::/47

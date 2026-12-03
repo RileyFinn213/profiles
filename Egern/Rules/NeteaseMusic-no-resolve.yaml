@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/NeteaseMusic.list
-# Cleaned 2026-11-22: removed 2 cross-group entries (see audit report)
+# 用途：网易云音乐分流（no-resolve 版）
+# 相关域名：music.163.com、163yun.com、yunxinfw.com 等
 no_resolve: true
 ip_cidr_set:
 - 47.100.127.239/32

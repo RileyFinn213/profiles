@@ -1,7 +1,5 @@
-# Source: Surge/Rules/Weibo.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Weibo.list
-# Preserve upstream attribution and usage requirements.
+# 用途：微博分流
+# 相关域名：weibo.com、weibo.cn、sinaimg.cn、sinajs.cn
 domain_suffix_set:
 - weibo.cn
 - weibo.com

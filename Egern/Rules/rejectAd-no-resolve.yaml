@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/rule/rejectAd.list
-# Converted for target client; source attribution and usage terms remain applicable.
+# 用途：App 广告拦截合集（配 REJECT 使用）（no-resolve 版）
+# 相关域名：各 App 广告与统计域名（baidu.com、sina.com.cn、sogou.com、qq.com 等广告子域）
 no_resolve: true
 ip_cidr_set:
 - 203.107.1.1/24
@@ -10,6 +10,7 @@ ip_cidr_set:
 - 124.192.153.42/32
 - 180.76.76.200/32
 - 211.161.101.110/32
+- 203.107.1.1/24
 - 49.71.37.101/32
 - 117.71.105.23/32
 - 218.94.207.205/32

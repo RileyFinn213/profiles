@@ -1,5 +1,5 @@
-# Source: Rabbit-Spec/Surge/Rules/PayPal.list
-# Incremental domains only; existing main rules keep ownership. See Rules-Conversion/Optional-integration.json.
+# 用途：PayPal 分流
+# 相关域名：paypal.com 及 PayPal 关联服务域名
 domain_suffix_set:
 - account-paypal.info
 - account-paypal.net

@@ -1,7 +1,5 @@
-# Source: Surge/Rules/Douban.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Douban.list
-# Preserve upstream attribution and usage requirements.
+# 用途：豆瓣分流
+# 相关域名：douban.com、doubanio.com、douban.fm
 domain_suffix_set:
 - douban.com
 - doubanio.com

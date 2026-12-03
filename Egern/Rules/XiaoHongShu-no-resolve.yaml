@@ -1,5 +1,3 @@
-# Source: Surge/Rules/XiaoHongShu.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/XiaoHongShu.list
-# Preserve upstream attribution and usage requirements.
+# 用途：小红书分流（no-resolve 版）
+# 相关域名：xiaohongshu.com、xhscdn.com、xhslink.com、rednote.com
 no_resolve: true

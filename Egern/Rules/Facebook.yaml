@@ -1,5 +1,5 @@
-# Source: Rabbit-Spec/Surge/Rules/Facebook.list
-# Incremental domains only; existing main rules keep ownership. See Rules-Conversion/Optional-integration.json.
+# 用途：Facebook 分流
+# 相关域名：facebook.com、fbcdn.net 等
 domain_suffix_set:
 - aboutfacebook.com
 - accessfacebookfromschool.com

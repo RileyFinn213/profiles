@@ -1,5 +1,5 @@
-# Source: Surge/Rules/Social-Supplement.list
-# Synced from this repository; preserve upstream attribution and usage terms.
+# 用途：社交平台补充集
+# 相关域名：bsky.app、licdn.com、cdn-vk.ru 等（Bluesky、VK、LinkedIn 等）
 domain_set:
 - e122475.dscg.akamaiedge.net
 - licdn.cn.cdn20.com

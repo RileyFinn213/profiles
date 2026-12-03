@@ -1,7 +1,5 @@
-# Source: Surge/Rules/Twitch.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Twitch.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Twitch 分流
+# 相关域名：twitch.tv、ttvnw.net、jtvnw.net
 domain_suffix_set:
 - twitch.tv
 - ttvnw.net

@@ -1,7 +1,5 @@
-# NAME: China-NetDisk
-# Source: Surge/Rules/China-NetDisk.list
-# Sources: blackmatrix7/ios_rule_script; v2fly/domain-list-community; LM-Firefly/Rules; OpenListTeam/OpenList.
-# TOTAL: 110
+# 用途：国内网盘分流
+# 相关域名：115.com、quark.cn、uc.cn、189.cn、139.com 等
 domain_set:
 - fhnfile.oss-cn-shenzhen.aliyuncs.com
 - open.e.189.cn

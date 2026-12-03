@@ -1,5 +1,3 @@
-# Source: Surge/Rules/Github.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Github.list
-# Preserve upstream attribution and usage requirements.
+# 用途：GitHub 分流（no-resolve 版）
+# 相关域名：github.com、githubusercontent.com、githubassets.com、ghcr.io 等
 no_resolve: true

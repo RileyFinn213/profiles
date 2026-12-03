@@ -1,8 +1,5 @@
-# Source: Surge/Rules/LAN.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/LAN.list
-# Source: Rabbit-Spec/Surge/Rules/LAN.list
-# Preserve upstream attribution and usage requirements.
+# 用途：局域网与保留地址直连（no-resolve 版）
+# 覆盖范围：私有 IP 段、.local 及反向解析域名（in-addr.arpa / ip6.arpa）
 no_resolve: true
 ip_cidr_set:
 - 0.0.0.0/8

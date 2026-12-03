@@ -1,5 +1,5 @@
-# Source: Rabbit-Spec/Surge/Rules/Proxy.list
-# Incremental domains only; existing main rules keep ownership. See Rules-Conversion/Optional-integration.json.
+# 用途：需走代理的海外域名综合集
+# 覆盖范围：海外网站域名全集
 domain_suffix_set:
 - snbforums.com
 - asuswrt-merlin.net

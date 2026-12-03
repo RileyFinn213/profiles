@@ -1,5 +1,3 @@
-# Source: Surge/Rules/TMDB.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: blackmatrix7/ios_rule_script (GPL-2.0) rule/Surge/Tmdb/Tmdb.list
-# Source: MetaCubeX/meta-rules-dat (GPL-3.0) meta/geo/geosite/tmdb.yaml
+# 用途：TMDB 影视刮削分流（no-resolve 版）
+# 相关域名：themoviedb.org、tmdb.org
 no_resolve: true

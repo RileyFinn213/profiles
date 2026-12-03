@@ -1,5 +1,5 @@
-# Source: Surge/Rules/Emby.list
-# Synced from this repository; preserve upstream attribution and usage terms.
+# 用途：Emby 媒体服务器分流（no-resolve 版）
+# 相关域名：各 Emby 服务器域名（okemby.org、origamiart.uk 等）
 no_resolve: true
 ip_cidr_set:
 - 23.224.44.130/32

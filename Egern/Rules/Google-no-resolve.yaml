@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Google.list
-# Cleaned 2026-11-22: removed 47 cross-group entries (see audit report)
+# 用途：Google 服务分流（no-resolve 版）
+# 相关域名：google.com、googleapis.com、gstatic.com、googleusercontent.com 等
 no_resolve: true
 ip_cidr_set:
 - 173.194.0.0/16

@@ -1,7 +1,5 @@
-# Source: Surge/Rules/ChinaMedia.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Sources: Rabbit-Spec/Surge (Master), lanjue4/P-Configuration (main)
-# Generated 2026-11-02. Preserve upstream attribution; not an automatic updater.
+# 用途：国内流媒体分流（no-resolve 版）
+# 相关域名：iqiyi.com、youku.com、cctv.com 及国内视频 CDN 域名
 no_resolve: true
 ip_cidr_set:
 - 101.71.154.241/32

@@ -1,13 +1,13 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Rules/Domestic-Social-Domain.list
-# Converted for target client; source attribution and usage terms remain applicable.
+# 用途：国内社交属地判定接口
+# 相关域名：edith.xiaohongshu.com、api.weibo.cn 等
 domain_set:
 - edith.xiaohongshu.com
 - xhs-link.xiaohongshu.com
 - api.weibo.cn
+- www.zhihu.com
+- api.zhihu.com
 - tieba.baidu.com
 - tiebac.baidu.com
 - c.tieba.baidu.com
 - tbmsg.baidu.com
 - aweme.snssdk.com
-- www.zhihu.com
-- api.zhihu.com

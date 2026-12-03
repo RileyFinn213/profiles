@@ -1,11 +1,12 @@
-# Source: Surge/Rules/TMDB.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: blackmatrix7/ios_rule_script (GPL-2.0) rule/Surge/Tmdb/Tmdb.list
-# Source: MetaCubeX/meta-rules-dat (GPL-3.0) meta/geo/geosite/tmdb.yaml
+# 用途：TMDB 影视刮削分流
+# 相关域名：themoviedb.org、tmdb.org
 domain_set:
 - tmdb-image-prod.b-cdn.net
 - tmdb-web-image-prod.b-cdn.net
 - tmdb.saltpi.cn
+- p1.music.126.net
 domain_suffix_set:
 - themoviedb.org
 - tmdb.org
+domain_keyword_set:
+- trakt

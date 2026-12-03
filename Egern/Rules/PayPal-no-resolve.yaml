@@ -1,0 +1,3 @@
+# 用途：PayPal 分流（no-resolve 版）
+# 相关域名：paypal.com 及 PayPal 关联服务域名
+no_resolve: true

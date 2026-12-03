@@ -1,5 +1,3 @@
-# Source: Surge/Rules/PlayStation.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/PlayStation.list
-# Preserve upstream attribution and usage requirements.
+# 用途：PlayStation / PSN 分流（no-resolve 版）
+# 相关域名：playstation.com、playstationnetwork.com、sonyentertainmentnetwork.com
 no_resolve: true

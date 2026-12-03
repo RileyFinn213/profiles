@@ -1,7 +1,5 @@
-# Source: Surge/Rules/ChinaMedia.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Sources: Rabbit-Spec/Surge (Master), lanjue4/P-Configuration (main)
-# Generated 2026-11-02. Preserve upstream attribution; not an automatic updater.
+# 用途：国内流媒体分流
+# 相关域名：iqiyi.com、youku.com、cctv.com 及国内视频 CDN 域名
 domain_set:
 - 00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 - 0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -55,21 +53,6 @@ domain_set:
 - 3geauymtsgrzdrcbzfahuk.ourdvsss.com
 - 4go41hcjtgazdoctqge4o.ourdvsss.com
 - apiintl.biliapi.net
-- feelgood.cn
-- feiliao.com
-- huoshan.com
-- huoshanzhibo.com
-- iesdouyin.com
-- toutiao.com
-- toutiao13.com
-- toutiaoapi.com
-- toutiaocdn.com
-- toutiaocdn.net
-- toutiaocloud.com
-- toutiaohao.com
-- toutiaohao.net
-- toutiaoimg.com
-- toutiaopage.com
 - upos-hz-mirrorakam.akamaized.net
 domain_keyword_set:
 - qiyi
@@ -174,6 +157,8 @@ domain_suffix_set:
 - domesticmediapay.com
 - dreamcast.hk
 - dyhgames.com
+- feelgood.cn
+- feiliao.com
 - gamenow.club
 - gitv.cn
 - gitv.tv
@@ -189,8 +174,11 @@ domain_suffix_set:
 - hitv.com
 - huasheng.cn
 - hunaniptv.com
+- huoshan.com
+- huoshanzhibo.com
 - ibkstore.com
 - icntvcdn.com
+- iesdouyin.com
 - im9.com
 - imgo.tv
 - ipanda.cn
@@ -246,6 +234,16 @@ domain_suffix_set:
 - soku.com
 - suike.cn
 - tazai.com
+- toutiao.com
+- toutiao13.com
+- toutiaoapi.com
+- toutiaocdn.com
+- toutiaocdn.net
+- toutiaocloud.com
+- toutiaohao.com
+- toutiaohao.net
+- toutiaoimg.com
+- toutiaopage.com
 - tudou.com
 - tvcc.cn
 - tvcc.com.cn

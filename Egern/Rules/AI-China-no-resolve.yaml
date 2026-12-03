@@ -1,5 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/AI-China.list
-# Cleaned 2026-11-22: removed 4 ByteDance shared-infra entries (kept only in TikTok set, per user decision)
+# 用途：国内 AI 服务分流（no-resolve 版）
+# 相关域名：deepseek.com、doubao.com、moonshot.cn、siliconflow.cn、volcengine.com 等
 no_resolve: true
 asn_set:
 - AS138692

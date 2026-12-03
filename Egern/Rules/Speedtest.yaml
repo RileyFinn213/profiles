@@ -1,7 +1,5 @@
-# Source: Surge/Rules/Speedtest.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Speedtest.list
-# Preserve upstream attribution and usage requirements.
+# 用途：测速服务分流
+# 相关域名：speedtest.net、ooklaserver.net、nperf.com 等
 domain_suffix_set:
 - speedtest.net
 - ooklaserver.net

@@ -1,5 +1,3 @@
-# Source: Surge/Rules/AGE.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/AGE.list
-# Preserve upstream attribution and usage requirements.
+# 用途：AGE 动漫分流（no-resolve 版）
+# 相关域名：agedm.io、age.tv、agefans.com、agedm.com 等
 no_resolve: true

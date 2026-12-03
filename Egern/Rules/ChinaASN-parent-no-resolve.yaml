@@ -1,4 +1,5 @@
-# Derived from ChinaASN.yaml; all IP conditions skip DNS lookup.
+# 用途：中国大陆 ASN 直连（全文件 no-resolve 版）
+# 覆盖范围：中国大陆运营商与服务商 ASN 及对应 IP 段
 asn_set:
 - AS10111
 - AS10206

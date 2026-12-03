@@ -1,7 +1,5 @@
-# Source: Surge/Rules/Twitter.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Twitter.list
-# Preserve upstream attribution and usage requirements.
+# 用途：X（Twitter）分流（no-resolve 版）
+# 相关域名：x.com、twitter.com、twimg.com、t.co
 no_resolve: true
 ip_cidr_set:
 - 104.244.42.0/21

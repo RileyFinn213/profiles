@@ -1,5 +1,5 @@
-# Source: Rabbit-Spec/Surge/Rules/GlobalMedia.list
-# Incremental domains only; existing main rules keep ownership. See Rules-Conversion/Optional-integration.json.
+# 用途：海外流媒体综合分流
+# 相关域名：abema.tv、aiv-cdn.net 及海外视频站域名
 domain_set:
 - bcbolt446c5271-a.akamaihd.net
 - d17lx9ucc6k9fc.cloudfront.net

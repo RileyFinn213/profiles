@@ -1,7 +1,5 @@
-# Source: Surge/Rules/Pinterest.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Pinterest.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Pinterest 分流
+# 相关域名：pinimg.com、pin.it、pinit.com（及 pinterest 关键词）
 domain_suffix_set:
 - pinimg.com
 - pinit.com

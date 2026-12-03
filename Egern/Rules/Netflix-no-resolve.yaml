@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Netflix.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Netflix.list
-# Source: Rabbit-Spec/Surge/Rules/Netflix.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Netflix 流媒体分流（no-resolve 版）
+# 相关域名：netflix.com、nflxvideo.net、nflximg.com 等，含 Netflix IP 段
 no_resolve: true
 ip_cidr_set:
 - 103.87.204.0/22

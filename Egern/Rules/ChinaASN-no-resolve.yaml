@@ -1,7 +1,5 @@
-# Source: Surge/Rules/ChinaASN.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Sources: Rabbit-Spec/Surge (Master), lanjue4/P-Configuration (main)
-# Generated 2026-11-02. Preserve upstream attribution; not an automatic updater.
+# 用途：中国大陆 ASN 直连（no-resolve 版）
+# 覆盖范围：中国大陆运营商与服务商 ASN 及对应 IP 段
 no_resolve: true
 ip_cidr_set:
 - 1.1.8.0/24

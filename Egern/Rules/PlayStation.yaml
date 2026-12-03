@@ -1,7 +1,5 @@
-# Source: Surge/Rules/PlayStation.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/PlayStation.list
-# Preserve upstream attribution and usage requirements.
+# 用途：PlayStation / PSN 分流
+# 相关域名：playstation.com、playstationnetwork.com、sonyentertainmentnetwork.com
 domain_suffix_set:
 - playstation.com
 - playstation.net

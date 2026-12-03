@@ -1,10 +1,5 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Google.list
-# Cleaned 2026-11-22: removed 47 cross-group entries (see audit report)
-# OMITTED (process condition unsupported): PROCESS-NAME,GoogleDriveFS.exe
-# OMITTED (process condition unsupported): PROCESS-NAME,com.android.vending
-# OMITTED (process condition unsupported): PROCESS-NAME,com.google.android.gms
-# OMITTED (process condition unsupported): PROCESS-NAME,com.google.android.gsf
-# OMITTED (process condition unsupported): PROCESS-NAME,com.google.android.play.games
+# 用途：Google 服务分流
+# 相关域名：google.com、googleapis.com、gstatic.com、googleusercontent.com 等
 domain_suffix_set:
 - google.com
 - googleapis.com

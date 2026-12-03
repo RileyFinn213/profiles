@@ -1,8 +1,5 @@
-# Source: Surge/Rules/Bilibili.list
-# Synced from this repository; preserve upstream attribution and usage terms.
-# Source: Surge/Rules/Bilibili.list
-# Source: Rabbit-Spec/Surge/Rules/BiliBili.list
-# Preserve upstream attribution and usage requirements.
+# 用途：Bilibili 哔哩哔哩分流（no-resolve 版）
+# 相关域名：bilibili.com、bilivideo.com、hdslb.com、biliapi.com 等
 no_resolve: true
 ip_cidr_set:
 - 106.75.74.76/32
