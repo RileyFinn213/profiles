@@ -1,5 +1,4 @@
-# 用途：Apple 系统更新（OTA）分流
-# 相关域名：mesu.apple.com、gdmf.apple.com、appldnld.apple.com 等
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/SystemOTA/SystemOTA.list
 domain_set:
 - appldnld-cdn.apple.com.akadns.net
 - appldnld-cdn.origin-apple.com.akadns.net
