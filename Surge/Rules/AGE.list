@@ -1,9 +1,0 @@
-# 用途：AGE 动漫分流
-# 相关域名：agedm.io、age.tv、agefans.com、agedm.com 等
-DOMAIN-SUFFIX,agedm.io
-DOMAIN-SUFFIX,age.tv
-DOMAIN-SUFFIX,agefans.com
-DOMAIN-SUFFIX,agedm.com
-DOMAIN-SUFFIX,agedm.org
-DOMAIN,ageapi.omwjhz.com
-DOMAIN-KEYWORD,agedm

@@ -1,5 +1,0 @@
-# 用途：豆瓣分流
-# 相关域名：douban.com、doubanio.com、douban.fm
-host-suffix, douban.com, proxy
-host-suffix, doubanio.com, proxy
-host-suffix, douban.fm, proxy

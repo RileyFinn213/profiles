@@ -1,9 +1,0 @@
-# 用途：TMDB 影视刮削分流
-# 相关域名：themoviedb.org、tmdb.org
-host, tmdb-image-prod.b-cdn.net, proxy
-host, tmdb-web-image-prod.b-cdn.net, proxy
-host, tmdb.saltpi.cn, proxy
-host-suffix, themoviedb.org, proxy
-host-suffix, tmdb.org, proxy
-host, p1.music.126.net, proxy
-host-keyword, trakt, proxy

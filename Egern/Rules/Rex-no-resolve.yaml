@@ -1,6 +1,0 @@
-# 用途：Rex 播放器分流（no-resolve 版）
-# 相关域名：rexnow.tv、rexnow.app
-no_resolve: true
-domain_suffix_set:
-- rexnow.tv
-- updates.rexnow.app

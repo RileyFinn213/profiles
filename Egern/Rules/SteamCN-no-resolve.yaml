@@ -1,3 +1,0 @@
-# 用途：Steam 中国区下载与 CDN 直连（no-resolve 版）
-# 相关域名：steamchina.com、wmsj.cn、clngaa.com 等国内 CDN 域名
-no_resolve: true

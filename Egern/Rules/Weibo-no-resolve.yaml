@@ -1,5 +1,0 @@
-# 用途：微博分流（no-resolve 版）
-# 相关域名：weibo.com、weibo.cn、sinaimg.cn、sinajs.cn
-no_resolve: true
-asn_set:
-- AS23724

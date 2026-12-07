@@ -1,6 +1,0 @@
-# 用途：NGA 玩家社区分流（no-resolve 版）
-# 相关域名：nga.cn、ngabbs.com、178.com、ngacn.cc
-no_resolve: true
-asn_set:
-- AS135904
-- AS4808

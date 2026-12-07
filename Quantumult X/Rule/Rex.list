@@ -1,4 +1,0 @@
-# 用途：Rex 播放器分流
-# 相关域名：rexnow.tv、rexnow.app
-host-suffix, rexnow.tv, proxy
-host-suffix, updates.rexnow.app, proxy

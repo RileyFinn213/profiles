@@ -1,3 +1,0 @@
-# 用途：中国大陆域名直连大集（no-resolve 版）
-# 覆盖范围：中国大陆可直连域名（裸域名 DOMAIN-SET 格式）
-no_resolve: true

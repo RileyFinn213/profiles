@@ -1,6 +1,0 @@
-# 用途：Pinterest 分流
-# 相关域名：pinimg.com、pin.it、pinit.com（及 pinterest 关键词）
-host-suffix, pinimg.com, proxy
-host-suffix, pinit.com, proxy
-host-suffix, pin.it, proxy
-host-keyword, pinterest, proxy

@@ -1,9 +1,0 @@
-# 用途：巴哈姆特动画疯分流
-# 相关域名：gamer.com.tw、bahamut.com.tw、bahamut.akamaized.net
-host-suffix, gamer.com.tw, proxy
-host-suffix, bahamut.com.tw, proxy
-host-suffix, hinet.net, proxy
-host-suffix, viblast.com, proxy
-host, bahamut.akamaized.net, proxy
-host-suffix, bahamut.akamaized.net, proxy
-host, bahamut.akamaized.net, proxy

@@ -1,6 +1,0 @@
-# 用途：豆瓣分流
-# 相关域名：douban.com、doubanio.com、douban.fm
-domain_suffix_set:
-- douban.com
-- doubanio.com
-- douban.fm

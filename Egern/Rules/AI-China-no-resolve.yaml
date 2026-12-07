@@ -1,9 +1,0 @@
-# 用途：国内 AI 服务分流（no-resolve 版）
-# 相关域名：deepseek.com、doubao.com、moonshot.cn、siliconflow.cn、volcengine.com 等
-no_resolve: true
-asn_set:
-- AS138692
-- AS204454
-- AS134709
-- AS139070
-- AS134763

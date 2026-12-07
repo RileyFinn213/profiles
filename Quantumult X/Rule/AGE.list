@@ -1,9 +1,0 @@
-# 用途：AGE 动漫分流
-# 相关域名：agedm.io、age.tv、agefans.com、agedm.com 等
-host-suffix, agedm.io, proxy
-host-suffix, age.tv, proxy
-host-suffix, agefans.com, proxy
-host-suffix, agedm.com, proxy
-host-suffix, agedm.org, proxy
-host, ageapi.omwjhz.com, proxy
-host-keyword, agedm, proxy

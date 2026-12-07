@@ -1,7 +1,0 @@
-# 用途：海外 AI 服务分流（no-resolve 版）
-# 相关域名：openai.com、chatgpt.com、claude.ai、gemini.google、deepmind.google 等
-no_resolve: true
-ip_cidr_set:
-- 160.79.104.0/23
-ip_cidr6_set:
-- 2607:6bc0::/48

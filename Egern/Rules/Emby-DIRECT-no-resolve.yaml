@@ -1,5 +1,0 @@
-# 用途：Emby 直连服务器分流（no-resolve 版）
-# 相关域名：Emby 服务器域名（woggpan.xxooo.cf 等）
-no_resolve: true
-ip_cidr_set:
-- 121.205.88.174/32
