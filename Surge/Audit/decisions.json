@@ -1,0 +1,3041 @@
+[
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-KEYWORD,apiproxy-device-prod-nlb-",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-KEYWORD,dualstack.apiproxy-",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-KEYWORD,netflixdnstest",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,103.87.204.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,108.175.32.0/20,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,185.2.220.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,185.9.188.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,192.173.64.0/18,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,198.38.96.0/19,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,198.45.48.0/20,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,203.75.84.0/24,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,207.45.72.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,208.75.76.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,23.246.0.0/18,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,37.77.184.0/21,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,38.72.126.0/24,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,45.57.0.0/17,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,64.120.128.0/17,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,66.197.128.0/17,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,69.53.224.0/19,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "IP-CIDR,8.41.4.0/24,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-SUFFIX,fast.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-SUFFIX,netflix.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-SUFFIX,netflix.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-SUFFIX,nflxext.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-SUFFIX,nflximg.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-SUFFIX,nflximg.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-SUFFIX,nflxso.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-SUFFIX,nflxvideo.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-KEYWORD,netflixdnstest",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-KEYWORD,apiproxy-device-prod-nlb-",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-KEYWORD,dualstack.apiproxy-",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "GEOIP,NETFLIX,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Netflix.list"
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-SUFFIX,nflxsearch.net",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "LM-Firefly/Global-Services/Netflix.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/netflix.list",
+      "QuixoticHeart/surge/proxy.list",
+      "Sukka-rules/List/non_ip/stream.conf",
+      "blackmatrix7-reference/rule/Surge/Netflix/Netflix.list"
+    ]
+  },
+  {
+    "category": "Netflix",
+    "rule": "DOMAIN-SUFFIX,netflixdnstest10.com",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "LM-Firefly/Global-Services/Netflix.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/netflix.list",
+      "QuixoticHeart/surge/proxy.list",
+      "blackmatrix7-reference/rule/Surge/Netflix/Netflix.list"
+    ]
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,gvt2.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-KEYWORD,youtube",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,googlevideo.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,withyoutube.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,youtu.be",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,youtube.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,youtubeeducation.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,youtubegaming.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,youtubekids.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,youtube-nocookie.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,yt.be",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,ytimg.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN,youtubei.googleapis.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN,yt3.ggpht.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/YouTube.list"
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN-KEYWORD,-spotify-",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Spotify.list"
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN-KEYWORD,spotify.com",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Spotify.list"
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN-SUFFIX,pscdn.co",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Music/Spotify.list"
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN-SUFFIX,scdn.co",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Music/Spotify.list"
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN-SUFFIX,spotify.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Music/Spotify.list"
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN-SUFFIX,spoti.fi",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Music/Spotify.list"
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN-KEYWORD,spotify.com",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Music/Spotify.list"
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN-KEYWORD,-spotify-com",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Music/Spotify.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,byteoversea.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,ibytedtos.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,ipstatp.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-KEYWORD,tiktok",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,byteoversea.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,ibytedtos.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,muscdn.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,musical.ly",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,tiktok.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,tik-tokapi.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,tiktokcdn.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,tiktokv.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/TikTok.list"
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-KEYWORD,tiktokcdn-",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/TikTok.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,api.statsig.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,auth0.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,challenges.cloudflare.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,client-api.arkoselabs.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,events.statsigapi.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,featuregates.org",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,identrust.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,intercom.io",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,intercomcdn.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,sentry.io",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,stripe.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,turn.livekit.cloud",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-KEYWORD,openai",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,chatgpt.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,livekit.cloud",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,oaistatic.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,oaiusercontent.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-SUFFIX,openai.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN,api.statsig.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-KEYWORD,openaiapi",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN-KEYWORD,openaicom",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+  },
+  {
+    "category": "OpenAI",
+    "rule": "DOMAIN,openaiapi-site.azureedge.net",
+    "action": "duplicate",
+    "reason": "covered by suffix openaiapi-site.azureedge.net",
+    "source": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+    ]
+  },
+  {
+    "category": "Claude",
+    "rule": "DOMAIN-SUFFIX,anthropic.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Anthropic.list"
+  },
+  {
+    "category": "Claude",
+    "rule": "DOMAIN-SUFFIX,claude.ai",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Anthropic.list"
+  },
+  {
+    "category": "Claude",
+    "rule": "DOMAIN-SUFFIX,claude.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Anthropic.list"
+  },
+  {
+    "category": "Claude",
+    "rule": "DOMAIN-SUFFIX,clau.de",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Anthropic.list"
+  },
+  {
+    "category": "Claude",
+    "rule": "DOMAIN-SUFFIX,claudemcpclient.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Anthropic.list"
+  },
+  {
+    "category": "Claude",
+    "rule": "DOMAIN-SUFFIX,claudemcpcontent.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Anthropic.list"
+  },
+  {
+    "category": "Claude",
+    "rule": "DOMAIN-SUFFIX,claudeusercontent.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Anthropic.list"
+  },
+  {
+    "category": "Claude",
+    "rule": "DOMAIN,anthropic.auth0.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Anthropic.list"
+  },
+  {
+    "category": "Claude",
+    "rule": "DOMAIN,anthropic.com.cdn.cloudflare.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Anthropic.list"
+  },
+  {
+    "category": "Claude",
+    "rule": "DOMAIN,anthropic-com.ghost.io",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Anthropic.list"
+  },
+  {
+    "category": "Claude",
+    "rule": "DOMAIN,servd-anthropic-website.b-cdn.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Anthropic.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-SUFFIX,apis.google.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Gemini.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-KEYWORD,colab",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Gemini.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-KEYWORD,developerprofiles",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Gemini.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-KEYWORD,generativelanguage",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Gemini.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-SUFFIX,generativeai.google",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN,alkalimakersuite-pa.clients6.google.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-SUFFIX,deepmind.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-SUFFIX,deepmind.google",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-KEYWORD,geminiweb-pa.clients",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN,ai.google.dev",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-KEYWORD,notebooklm.google",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-KEYWORD,labs.google",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN,geminiweb-pa.clients.google.com",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list"
+    ]
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN,geminiweb-pa.clients6.google.com",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list"
+    ]
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-SUFFIX,notebooklm.google",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Matrix/Ruleset/Surge/Global.list",
+      "QuixoticHeart/surge/ai.list",
+      "Sukka-rules/List/non_ip/ai.conf",
+      "Sukka-source/Source/non_ip/ai.conf"
+    ]
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN-SUFFIX,notebooklm.google.com",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Matrix/Ruleset/Surge/Global.list",
+      "QuixoticHeart/surge/ai.list",
+      "Sukka-rules/List/non_ip/ai.conf",
+      "Sukka-source/Source/non_ip/ai.conf"
+    ]
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN,notebooklm-pa.googleapis.com",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list"
+    ]
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list"
+    ]
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN,makersuite.google.com",
+    "action": "duplicate",
+    "reason": "covered by suffix makersuite.google.com",
+    "source": [
+      "Matrix/Ruleset/Surge/Gemini.list"
+    ]
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN,bard.google.com",
+    "action": "duplicate",
+    "reason": "covered by suffix bard.google.com",
+    "source": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+    ]
+  },
+  {
+    "category": "Gemini",
+    "rule": "DOMAIN,gemini.google.com",
+    "action": "duplicate",
+    "reason": "covered by suffix gemini.google.com",
+    "source": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+    ]
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+    "action": "drop",
+    "reason": "upstream marker, not service dependency",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN,claude.site",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,chatgpt.site",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN,api.github.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-KEYWORD,openai",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "URL-REGEX,https://www\\.google\\.com/.*continue=https://gemini\\.google\\.com.+",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "GitHub",
+    "rule": "DOMAIN-KEYWORD,github",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/GitHub.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-KEYWORD,gmail",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-KEYWORD,google",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "IP-CIDR,173.194.0.0/16,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "IP-CIDR,74.125.0.0/16,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,gle",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,goog",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,appspot.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,gvt0.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,gvt1.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,gvt3.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,xn--ngstr-lra8j.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-KEYWORD,google",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-KEYWORD,.blogspot.",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "GEOIP,GOOGLE,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+  },
+  {
+    "category": "Google",
+    "rule": "PROCESS-NAME,Backup and Sync",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/GoogleDrive.list"
+  },
+  {
+    "category": "Google",
+    "rule": "USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/GoogleDrive.list"
+  },
+  {
+    "category": "Google",
+    "rule": "USER-AGENT,Google.Drive*",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/GoogleDrive.list"
+  },
+  {
+    "category": "Google",
+    "rule": "USER-AGENT,*com.google.Drive*",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Google/GoogleDrive.list"
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,google.com",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/PROXY.list",
+      "LM-Firefly/PROXY/Google.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/google.list",
+      "QuixoticHeart/surge/proxy.list",
+      "blackmatrix7-reference/rule/Surge/Google/Google.list"
+    ]
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,gmail.com",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/PROXY.list",
+      "LM-Firefly/PROXY/Google.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/google.list",
+      "QuixoticHeart/surge/proxy.list",
+      "Sukka-rules/List/non_ip/global.conf",
+      "blackmatrix7-reference/rule/Surge/Google/Google.list"
+    ]
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,googlemail.com",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/PROXY.list",
+      "LM-Firefly/PROXY/Google.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/google.list",
+      "QuixoticHeart/surge/proxy.list",
+      "blackmatrix7-reference/rule/Surge/Google/Google.list"
+    ]
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,docs.google.com",
+    "action": "duplicate",
+    "reason": "covered by suffix google.com",
+    "source": [
+      "RuleGo/Surge/Ruleset/Extra/Google/GoogleDrive.list"
+    ]
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN-SUFFIX,drive.google.com",
+    "action": "duplicate",
+    "reason": "covered by suffix google.com",
+    "source": [
+      "RuleGo/Surge/Ruleset/Extra/Google/GoogleDrive.list"
+    ]
+  },
+  {
+    "category": "Google",
+    "rule": "DOMAIN,www.googleapis.com",
+    "action": "duplicate",
+    "reason": "covered by suffix googleapis.com",
+    "source": [
+      "RuleGo/Surge/Ruleset/Extra/Google/GoogleDrive.list"
+    ]
+  },
+  {
+    "category": "PayPal",
+    "rule": "DOMAIN-KEYWORD,paypal",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/PayPal.list"
+  },
+  {
+    "category": "PayPal",
+    "rule": "USER-AGENT,PayPal*",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/PayPal.list"
+  },
+  {
+    "category": "PayPal",
+    "rule": "DOMAIN-SUFFIX,paypal.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/PayPal.list"
+  },
+  {
+    "category": "PayPal",
+    "rule": "DOMAIN-SUFFIX,paypal.me",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/PayPal.list"
+  },
+  {
+    "category": "PayPal",
+    "rule": "DOMAIN-SUFFIX,paypal-mktg.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/PayPal.list"
+  },
+  {
+    "category": "PayPal",
+    "rule": "DOMAIN-SUFFIX,paypalobjects.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/PayPal.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,adobedtm.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Disney.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,braze.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Disney.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,cdn.optimizely.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Disney.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,cws.conviva.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Disney.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,d9.flashtalking.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Disney.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Disney.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,js-agent.newrelic.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Disney.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,bamgrid.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Disney+.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,disneyplus.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Disney+.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,disney-plus.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Disney+.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,disneystreaming.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Disney+.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN-SUFFIX,dssott.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Disney+.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN,cdn.registerdisney.go.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Disney+.list"
+  },
+  {
+    "category": "Disney",
+    "rule": "DOMAIN,cdn.registerdisney.go.com",
+    "action": "duplicate",
+    "reason": "covered by suffix cdn.registerdisney.go.com",
+    "source": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ]
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,akadns.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,crashlytics.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "IP-CIDR,139.178.128.0/18,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "IP-CIDR,144.178.0.0/19,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "IP-CIDR,144.178.36.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "IP-CIDR,144.178.48.0/20,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "IP-CIDR,17.0.0.0/8,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "IP-CIDR,192.35.50.0/24,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "IP-CIDR,198.183.17.0/24,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "IP-CIDR,205.180.175.0/24,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "IP-CIDR,63.92.224.0/19,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "IP-CIDR,65.199.22.0/23,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,aaplimg.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,apple.co",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,apple.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,apple.com.cn",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,apple-cloudkit.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,apple-mapkit.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,appstore.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,cdn-apple.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,icloud.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,icloud.com.cn",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,icloud-content.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,me.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-SUFFIX,mzstatic.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-KEYWORD,apple.com.akadns.net",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-KEYWORD,apple.com.edgekey.net",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-KEYWORD,apple-support.akadns.net",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Apple",
+    "rule": "DOMAIN-KEYWORD,icloud.com.akadns.net",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,akadns.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Microsoft.list"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,azureedge.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Microsoft.list"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,cloudapp.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Microsoft.list"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,edgesuite.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Microsoft.list"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,public-trust.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Microsoft.list"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,trafficmanager.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Microsoft.list"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,uservoice.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Microsoft.list"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,windows.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Microsoft.list"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-KEYWORD,1drv",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Microsoft.list"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-KEYWORD,microsoft",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Microsoft.list"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+    "action": "drop",
+    "reason": "upstream marker, not service dependency",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,aka.ms",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,gfx.ms",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,sfx.ms",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,svc.ms",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msn.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,bing.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,live.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,live.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,lync.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msft.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,mstea.ms",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,sway.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,aadrm.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,azure.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,azure.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,skype.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msauth.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msecnd.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msedge.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msocdn.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msocsp.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,office.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,office.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,yammer.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,acompli.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,acompli.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,onenote.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,onenote.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,onestore.ms",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,outlook.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,staffhub.ms",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,windows.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,windows.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,azurerms.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,cloudapp.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msftauth.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,o365weve.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,oaspapps.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,omniroot.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,onedrive.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,sway-cdn.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,aspnetcdn.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,azureedge.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,edgesuite.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,office365.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,officeppe.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,sfbassets.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,uservoice.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msappproxy.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msidentity.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,sharepoint.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,wunderlist.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,phonefactor.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,skypeassets.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,windows-ppe.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msauthimages.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msftidentity.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,public-trust.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,virtualearth.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,visualstudio.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,windowsazure.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,assets-yammer.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,outlookmobile.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,windowsupdate.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,msftauthimages.net",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,trafficmanager.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,sway-extensions.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,cloudappsecurity.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,sharepointonline.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,skypeforbusiness.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,yammerusercontent.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-KEYWORD,1drv",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-KEYWORD,microsoft",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-KEYWORD,hotmail",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Sukka-rules/List/non_ip/microsoft.conf"
+  },
+  {
+    "category": "Microsoft",
+    "rule": "DOMAIN-SUFFIX,microsoft.com",
+    "action": "add",
+    "reason": "supported by downloaded sources; runtime need NOT established",
+    "source": [
+      "LM-Firefly/Microsoft.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/microsoft.list",
+      "QuixoticHeart/surge/proxy.list",
+      "Sukka-source/Source/non_ip/microsoft.conf",
+      "blackmatrix7-reference/rule/Surge/Microsoft/Microsoft.list"
+    ]
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR,91.108.56.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR,91.108.4.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR,91.108.8.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR,91.108.16.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR,91.108.12.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR,149.154.160.0/20,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR,91.105.192.0/23,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR,91.108.20.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR,185.76.151.0/24,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR6,2001:b28:f23d::/48,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR6,2001:b28:f23f::/48,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR6,2001:67c:4e8::/48,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR6,2001:b28:f23c::/48,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "IP-CIDR6,2a0a:f280::/32,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
+    "action": "drop",
+    "reason": "upstream marker, not service dependency",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,t.me",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,tx.me",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,tg.dev",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,legra.ph",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,graph.org",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,telegra.ph",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,telesco.pe",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,telegram.me",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,tdesktop.com",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,telegram.dog",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,telegram.org",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,telegram.space",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Telegram",
+    "rule": "DOMAIN-SUFFIX,cdn-telegram.org",
+    "action": "duplicate",
+    "reason": "exact duplicate",
+    "source": "Sukka-rules/List/non_ip/telegram.conf"
+  },
+  {
+    "category": "Twitter",
+    "rule": "DOMAIN-KEYWORD,twitter",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Twitter.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "DOMAIN-KEYWORD,facebook",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "DOMAIN-KEYWORD,fbcdn",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,103.4.96.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,129.134.0.0/17,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,157.240.0.0/17,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,173.252.64.0/18,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,179.60.192.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,185.60.216.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,204.15.20.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,31.13.24.0/21,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,31.13.64.0/18,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,45.64.40.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,66.220.144.0/20,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,69.171.224.0/19,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,69.63.176.0/20,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Facebook",
+    "rule": "IP-CIDR,74.119.76.0/22,no-resolve",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Facebook.list"
+  },
+  {
+    "category": "Twitch",
+    "rule": "DOMAIN-KEYWORD,ttvnw",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Twitch.list"
+  },
+  {
+    "category": "Bilibili",
+    "rule": "DOMAIN,apiintl.biliapi.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/BiliBili.list"
+  },
+  {
+    "category": "Bilibili",
+    "rule": "DOMAIN-SUFFIX,bilibili.tv",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/BiliBili.list"
+  },
+  {
+    "category": "Bilibili",
+    "rule": "DOMAIN-SUFFIX,biliintl.co",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/BiliBili.list"
+  },
+  {
+    "category": "Bilibili",
+    "rule": "DOMAIN-SUFFIX,smtcdns.net",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/BiliBili.list"
+  },
+  {
+    "category": "Speedtest",
+    "rule": "DOMAIN-SUFFIX,fast.com",
+    "action": "defer",
+    "reason": "shared infrastructure, cross-product or unverified ownership; runtime validation needed",
+    "source": "Matrix/Ruleset/Surge/Speedtest.list"
+  },
+  {
+    "category": "Speedtest",
+    "rule": "DOMAIN-KEYWORD,speedtest",
+    "action": "defer",
+    "reason": "IP separate; keyword/process/UA/GEOIP not automatically inherited",
+    "source": "Matrix/Ruleset/Surge/Speedtest.list"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN,ai.google.dev",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN,alkalicore-pa.clients6.google.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN,antigravity-unleash.goog",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN,antigravity.google",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN,bridge.claudeusercontent.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN,robinfrontend-pa.googleapis.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,anthropic.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,bard.google.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,chat.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,chatgpt.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,clau.de",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,claude.ai",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,claude.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,deepmind.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,deepmind.google",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,geller-pa.googleapis.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,gemini.google.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,generativeai.google",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,generativelanguage.googleapis.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,makersuite.google.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,notebooklm.google",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,notebooklm.google.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,oaistatic.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,sora.com",
+    "action": "duplicate",
+    "reason": "covered by explicit AI categories",
+    "source": "Sukka-rules/List/non_ip/ai.conf"
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN,audio4-ak-spotify-com.akamaized.net",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/spotify.list",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ]
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN,heads-ak-spotify-com.akamaized.net",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/spotify.list",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ]
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN,spotify.map.fastly.net",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/spotify.list",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ]
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN,spotify.map.fastlylb.net",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/spotify.list",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ]
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "LM-Firefly/Global-Services/Spotify.list",
+      "LM-Firefly/GlobalMedia.list",
+      "QuixoticHeart/surge/spotify.list",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ]
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN-SUFFIX,spotify-com.akamaized.net",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "LM-Firefly/Global-Services/Spotify.list",
+      "LM-Firefly/GlobalMedia.list",
+      "QuixoticHeart/surge/spotify.list",
+      "Sukka-rules/List/non_ip/stream.conf",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ]
+  },
+  {
+    "category": "Spotify",
+    "rule": "DOMAIN-SUFFIX,spotify.link",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/spotify.list"
+    ]
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN,yt3.googleusercontent.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/youtube.list"
+    ]
+  },
+  {
+    "category": "YouTube",
+    "rule": "DOMAIN-SUFFIX,youtube.googleapis.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "LM-Firefly/PROXY.list",
+      "LM-Firefly/PROXY/Google.list",
+      "QuixoticHeart/surge/youtube.list",
+      "blackmatrix7-reference/rule/Surge/YouTube/YouTube.list"
+    ]
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,cursor.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Cursor.list"
+    ]
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,cursorapi.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Cursor.list"
+    ]
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,cursor-cdn.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list",
+      "QuixoticHeart/surge/cdn.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Cursor.list"
+    ]
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,githubcopilot.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/PROXY.list",
+      "LM-Firefly/PROXY/Github.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/gits.list",
+      "QuixoticHeart/surge/microsoft.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Microsoft.list",
+      "Sukka-rules/List/non_ip/global.conf",
+      "Sukka-rules/List/non_ip/my_git.conf",
+      "Sukka-source/Source/non_ip/global.conf",
+      "Sukka-source/Source/non_ip/my_git.conf",
+      "blackmatrix7-reference/rule/Surge/GitHub/GitHub.list"
+    ]
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN,copilot.microsoft.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "ACL4SSR/Clash/Ruleset/Bing.list",
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "QuixoticHeart/surge/ai.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Microsoft.list",
+      "RuleGo/Surge/Ruleset/Proxy.list"
+    ]
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN,sydney.bing.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "QuixoticHeart/surge/ai.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Microsoft.list"
+    ]
+  },
+  {
+    "category": "AI-Other",
+    "rule": "DOMAIN-SUFFIX,pplx.ai",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Perplexity.list"
+    ]
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,tiktokcdn-us.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/Domestic-Services/ByteDance.list",
+      "LM-Firefly/Domestic.list",
+      "LM-Firefly/Global-Services/TikTok.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/cdn.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/tiktok.list",
+      "blackmatrix7-reference/rule/Surge/TikTok/TikTok.list"
+    ]
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,tiktokcdn-in.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/tiktok.list"
+    ]
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,tiktokcdn-eu.net",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/tiktok.list"
+    ]
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,tiktokv.us",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/Domestic-Services/ByteDance.list",
+      "LM-Firefly/Domestic.list",
+      "LM-Firefly/Global-Services/TikTok.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/tiktok.list",
+      "Sukka-rules/List/non_ip/stream.conf",
+      "blackmatrix7-reference/rule/Surge/TikTok/TikTok.list"
+    ]
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,tiktokv.eu",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/tiktok.list"
+    ]
+  },
+  {
+    "category": "TikTok",
+    "rule": "DOMAIN-SUFFIX,tiktokcdn-com.akamaized.net",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "QuixoticHeart/surge/tiktok.list"
+    ]
+  },
+  {
+    "category": "HBO",
+    "rule": "DOMAIN-SUFFIX,max.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "LM-Firefly/Global-Services/HBO.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/hbo.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/Streaming/!CN.list",
+      "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Max.list",
+      "Sukka-rules/List/non_ip/stream.conf"
+    ]
+  },
+  {
+    "category": "HBO",
+    "rule": "DOMAIN-SUFFIX,maxgo.com",
+    "action": "add",
+    "reason": "service-specific difference supported by snapshot; runtime need not established",
+    "source": [
+      "LM-Firefly/Global-Services/HBO.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/hbo.list",
+      "QuixoticHeart/surge/proxy.list"
+    ]
+  }
+]

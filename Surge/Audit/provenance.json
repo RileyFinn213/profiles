@@ -1,0 +1,1446 @@
+{
+  "Netflix": {
+    "DOMAIN,netflix.com.edgesuite.net": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,fast.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflix.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflix.net": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflixdnstest0.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflixdnstest1.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflixdnstest2.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflixdnstest3.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflixdnstest4.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflixdnstest5.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflixdnstest6.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflixdnstest7.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflixdnstest8.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflixdnstest9.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,nflxext.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,nflximg.com": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,nflximg.net": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,nflxso.net": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,nflxvideo.net": [
+      "Matrix/Ruleset/Surge/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,nflxsearch.net": [
+      "LM-Firefly/Global-Services/Netflix.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/netflix.list",
+      "QuixoticHeart/surge/proxy.list",
+      "Sukka-rules/List/non_ip/stream.conf",
+      "blackmatrix7-reference/rule/Surge/Netflix/Netflix.list"
+    ],
+    "DOMAIN-SUFFIX,netflixdnstest10.com": [
+      "LM-Firefly/Global-Services/Netflix.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/netflix.list",
+      "QuixoticHeart/surge/proxy.list",
+      "blackmatrix7-reference/rule/Surge/Netflix/Netflix.list"
+    ]
+  },
+  "YouTube": {
+    "DOMAIN,youtubei.googleapis.com": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN,yt3.ggpht.com": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN-SUFFIX,googlevideo.com": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN-SUFFIX,withyoutube.com": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN-SUFFIX,youtu.be": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN-SUFFIX,youtube-nocookie.com": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN-SUFFIX,youtube.com": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN-SUFFIX,youtubeeducation.com": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN-SUFFIX,youtubegaming.com": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN-SUFFIX,youtubekids.com": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN-SUFFIX,yt.be": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN-SUFFIX,ytimg.com": [
+      "Matrix/Ruleset/Surge/YouTube.list"
+    ],
+    "DOMAIN,yt3.googleusercontent.com": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/youtube.list"
+    ],
+    "DOMAIN-SUFFIX,youtube.googleapis.com": [
+      "LM-Firefly/PROXY.list",
+      "LM-Firefly/PROXY/Google.list",
+      "QuixoticHeart/surge/youtube.list",
+      "blackmatrix7-reference/rule/Surge/YouTube/YouTube.list"
+    ]
+  },
+  "Spotify": {
+    "DOMAIN-SUFFIX,pscdn.co": [
+      "Matrix/Ruleset/Surge/Spotify.list"
+    ],
+    "DOMAIN-SUFFIX,scdn.co": [
+      "Matrix/Ruleset/Surge/Spotify.list"
+    ],
+    "DOMAIN-SUFFIX,spoti.fi": [
+      "Matrix/Ruleset/Surge/Spotify.list"
+    ],
+    "DOMAIN-SUFFIX,spotify.com": [
+      "Matrix/Ruleset/Surge/Spotify.list"
+    ],
+    "DOMAIN-SUFFIX,spotifycdn.com": [
+      "Matrix/Ruleset/Surge/Spotify.list"
+    ],
+    "DOMAIN-SUFFIX,spotifycdn.net": [
+      "Matrix/Ruleset/Surge/Spotify.list"
+    ],
+    "DOMAIN,audio4-ak-spotify-com.akamaized.net": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/spotify.list",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ],
+    "DOMAIN,heads-ak-spotify-com.akamaized.net": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/spotify.list",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ],
+    "DOMAIN,spotify.map.fastly.net": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/spotify.list",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ],
+    "DOMAIN,spotify.map.fastlylb.net": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/spotify.list",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ],
+    "DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net": [
+      "LM-Firefly/Global-Services/Spotify.list",
+      "LM-Firefly/GlobalMedia.list",
+      "QuixoticHeart/surge/spotify.list",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ],
+    "DOMAIN-SUFFIX,spotify-com.akamaized.net": [
+      "LM-Firefly/Global-Services/Spotify.list",
+      "LM-Firefly/GlobalMedia.list",
+      "QuixoticHeart/surge/spotify.list",
+      "Sukka-rules/List/non_ip/stream.conf",
+      "blackmatrix7-reference/rule/Surge/Spotify/Spotify.list"
+    ],
+    "DOMAIN-SUFFIX,spotify.link": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/spotify.list"
+    ]
+  },
+  "TikTok": {
+    "DOMAIN-SUFFIX,muscdn.com": [
+      "Matrix/Ruleset/Surge/TikTok.list"
+    ],
+    "DOMAIN-SUFFIX,musical.ly": [
+      "Matrix/Ruleset/Surge/TikTok.list"
+    ],
+    "DOMAIN-SUFFIX,tik-tokapi.com": [
+      "Matrix/Ruleset/Surge/TikTok.list"
+    ],
+    "DOMAIN-SUFFIX,tiktok.com": [
+      "Matrix/Ruleset/Surge/TikTok.list"
+    ],
+    "DOMAIN-SUFFIX,tiktokcdn.com": [
+      "Matrix/Ruleset/Surge/TikTok.list"
+    ],
+    "DOMAIN-SUFFIX,tiktokv.com": [
+      "Matrix/Ruleset/Surge/TikTok.list"
+    ],
+    "DOMAIN-SUFFIX,tiktokcdn-eu.com": [
+      "RuleGo/Surge/Ruleset/Extra/Streaming/Video/TikTok.list"
+    ],
+    "DOMAIN-SUFFIX,ttwstatic.com": [
+      "RuleGo/Surge/Ruleset/Extra/Streaming/Video/TikTok.list"
+    ],
+    "DOMAIN-SUFFIX,tiktokcdn-us.com": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/Domestic-Services/ByteDance.list",
+      "LM-Firefly/Domestic.list",
+      "LM-Firefly/Global-Services/TikTok.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/cdn.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/tiktok.list",
+      "blackmatrix7-reference/rule/Surge/TikTok/TikTok.list"
+    ],
+    "DOMAIN-SUFFIX,tiktokcdn-in.com": [
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/tiktok.list"
+    ],
+    "DOMAIN-SUFFIX,tiktokcdn-eu.net": [
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/tiktok.list"
+    ],
+    "DOMAIN-SUFFIX,tiktokv.us": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/Domestic-Services/ByteDance.list",
+      "LM-Firefly/Domestic.list",
+      "LM-Firefly/Global-Services/TikTok.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/tiktok.list",
+      "Sukka-rules/List/non_ip/stream.conf",
+      "blackmatrix7-reference/rule/Surge/TikTok/TikTok.list"
+    ],
+    "DOMAIN-SUFFIX,tiktokv.eu": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/proxy.list",
+      "QuixoticHeart/surge/tiktok.list"
+    ],
+    "DOMAIN-SUFFIX,tiktokcdn-com.akamaized.net": [
+      "QuixoticHeart/surge/tiktok.list"
+    ]
+  },
+  "OpenAI": {
+    "DOMAIN-SUFFIX,chatgpt.com": [
+      "Matrix/Ruleset/Surge/OpenAI.list"
+    ],
+    "DOMAIN-SUFFIX,chatgpt.livekit.cloud": [
+      "Matrix/Ruleset/Surge/OpenAI.list"
+    ],
+    "DOMAIN-SUFFIX,oaistatic.com": [
+      "Matrix/Ruleset/Surge/OpenAI.list"
+    ],
+    "DOMAIN-SUFFIX,oaiusercontent.com": [
+      "Matrix/Ruleset/Surge/OpenAI.list"
+    ],
+    "DOMAIN-SUFFIX,openai.com": [
+      "Matrix/Ruleset/Surge/OpenAI.list"
+    ],
+    "DOMAIN-SUFFIX,openaiapi-site.azureedge.net": [
+      "Matrix/Ruleset/Surge/OpenAI.list"
+    ],
+    "DOMAIN-SUFFIX,chat.com": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+    ],
+    "DOMAIN-SUFFIX,sora.com": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+    ],
+    "DOMAIN,api-iam.intercom.io": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+    ],
+    "DOMAIN,o33249.ingest.sentry.io": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/OpenAI.list"
+    ]
+  },
+  "Claude": {
+    "DOMAIN,anthropic-com.ghost.io": [
+      "Matrix/Ruleset/Surge/Claude.list"
+    ],
+    "DOMAIN,anthropic.auth0.com": [
+      "Matrix/Ruleset/Surge/Claude.list"
+    ],
+    "DOMAIN,anthropic.com.cdn.cloudflare.net": [
+      "Matrix/Ruleset/Surge/Claude.list"
+    ],
+    "DOMAIN,servd-anthropic-website.b-cdn.net": [
+      "Matrix/Ruleset/Surge/Claude.list"
+    ],
+    "DOMAIN-SUFFIX,anthropic.com": [
+      "Matrix/Ruleset/Surge/Claude.list"
+    ],
+    "DOMAIN-SUFFIX,clau.de": [
+      "Matrix/Ruleset/Surge/Claude.list"
+    ],
+    "DOMAIN-SUFFIX,claude.ai": [
+      "Matrix/Ruleset/Surge/Claude.list"
+    ],
+    "DOMAIN-SUFFIX,claude.com": [
+      "Matrix/Ruleset/Surge/Claude.list"
+    ],
+    "DOMAIN-SUFFIX,claudemcpclient.com": [
+      "Matrix/Ruleset/Surge/Claude.list"
+    ],
+    "DOMAIN-SUFFIX,claudemcpcontent.com": [
+      "Matrix/Ruleset/Surge/Claude.list"
+    ],
+    "DOMAIN-SUFFIX,claudeusercontent.com": [
+      "Matrix/Ruleset/Surge/Claude.list"
+    ]
+  },
+  "Gemini": {
+    "DOMAIN,ai.google.dev": [
+      "Matrix/Ruleset/Surge/Gemini.list"
+    ],
+    "DOMAIN,alkalimakersuite-pa.clients6.google.com": [
+      "Matrix/Ruleset/Surge/Gemini.list"
+    ],
+    "DOMAIN-SUFFIX,bard.google.com": [
+      "Matrix/Ruleset/Surge/Gemini.list"
+    ],
+    "DOMAIN-SUFFIX,deepmind.com": [
+      "Matrix/Ruleset/Surge/Gemini.list"
+    ],
+    "DOMAIN-SUFFIX,deepmind.google": [
+      "Matrix/Ruleset/Surge/Gemini.list"
+    ],
+    "DOMAIN-SUFFIX,gemini.google.com": [
+      "Matrix/Ruleset/Surge/Gemini.list"
+    ],
+    "DOMAIN-SUFFIX,generativeai.google": [
+      "Matrix/Ruleset/Surge/Gemini.list"
+    ],
+    "DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com": [
+      "Matrix/Ruleset/Surge/Gemini.list"
+    ],
+    "DOMAIN-SUFFIX,makersuite.google.com": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+    ],
+    "DOMAIN,aistudio.google.com": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+    ],
+    "DOMAIN,alkalicore-pa.clients6.google.com": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+    ],
+    "DOMAIN,antigravity.google": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+    ],
+    "DOMAIN,antigravity-unleash.goog": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+    ],
+    "DOMAIN-SUFFIX,geller-pa.googleapis.com": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+    ],
+    "DOMAIN-SUFFIX,generativelanguage.googleapis.com": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+    ],
+    "DOMAIN,robinfrontend-pa.googleapis.com": [
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Google.list"
+    ],
+    "DOMAIN,geminiweb-pa.clients.google.com": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list"
+    ],
+    "DOMAIN,geminiweb-pa.clients6.google.com": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list"
+    ],
+    "DOMAIN-SUFFIX,notebooklm.google": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Matrix/Ruleset/Surge/Global.list",
+      "QuixoticHeart/surge/ai.list",
+      "Sukka-rules/List/non_ip/ai.conf",
+      "Sukka-source/Source/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,notebooklm.google.com": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Matrix/Ruleset/Surge/Global.list",
+      "QuixoticHeart/surge/ai.list",
+      "Sukka-rules/List/non_ip/ai.conf",
+      "Sukka-source/Source/non_ip/ai.conf"
+    ],
+    "DOMAIN,notebooklm-pa.googleapis.com": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list"
+    ],
+    "DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list"
+    ],
+    "DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,gemini.google": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN,aicode.googleapis.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN,aisandbox-pa.googleapis.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,cloudcode-pa.googleapis.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN,daily-cloudcode-pa.googleapis.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN,aida.googleapis.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,aistudio.google.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN,jules.google.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ]
+  },
+  "AI-Other": {
+    "DOMAIN-SUFFIX,g.ai": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,x.ai": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,ai.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,dify.ai": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,meta.ai": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,poe.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,grok.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,groq.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,cursor.sh": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,jasper.ai": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,openart.ai": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,clipdrop.co": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,opencode.ai": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN,cloud.zed.dev": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN,openrouter.ai": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,perplexity.ai": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN,api.jetbrains.ai": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN,server.codeium.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN,gateway.ai.cloudflare.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN,server.self-serve.windsurf.com": [
+      "Sukka-rules/List/non_ip/ai.conf"
+    ],
+    "DOMAIN-SUFFIX,cursor.com": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Cursor.list"
+    ],
+    "DOMAIN-SUFFIX,cursorapi.com": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Cursor.list"
+    ],
+    "DOMAIN-SUFFIX,cursor-cdn.com": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list",
+      "QuixoticHeart/surge/cdn.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Cursor.list"
+    ],
+    "DOMAIN-SUFFIX,githubcopilot.com": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/PROXY.list",
+      "LM-Firefly/PROXY/Github.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/gits.list",
+      "QuixoticHeart/surge/microsoft.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Microsoft.list",
+      "Sukka-rules/List/non_ip/global.conf",
+      "Sukka-rules/List/non_ip/my_git.conf",
+      "Sukka-source/Source/non_ip/global.conf",
+      "Sukka-source/Source/non_ip/my_git.conf",
+      "blackmatrix7-reference/rule/Surge/GitHub/GitHub.list"
+    ],
+    "DOMAIN,copilot.microsoft.com": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "ACL4SSR/Clash/Ruleset/Bing.list",
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "QuixoticHeart/surge/ai.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Microsoft.list",
+      "RuleGo/Surge/Ruleset/Proxy.list"
+    ],
+    "DOMAIN,sydney.bing.com": [
+      "ACL4SSR/Clash/Ruleset/AI.list",
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "QuixoticHeart/surge/ai.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,pplx.ai": [
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/ai.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/AI.list",
+      "RuleGo/Surge/Ruleset/Extra/GenAI/Perplexity.list"
+    ]
+  },
+  "GitHub": {
+    "DOMAIN-SUFFIX,github.com": [
+      "Matrix/Ruleset/Surge/GitHub.list"
+    ],
+    "DOMAIN-SUFFIX,github.io": [
+      "Matrix/Ruleset/Surge/GitHub.list"
+    ],
+    "DOMAIN-SUFFIX,githubapp.com": [
+      "Matrix/Ruleset/Surge/GitHub.list"
+    ],
+    "DOMAIN-SUFFIX,githubassets.com": [
+      "Matrix/Ruleset/Surge/GitHub.list"
+    ],
+    "DOMAIN-SUFFIX,githubusercontent.com": [
+      "Matrix/Ruleset/Surge/GitHub.list"
+    ]
+  },
+  "Google": {
+    "DOMAIN-SUFFIX,1e100.net": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,2mdn.net": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,app-measurement.net": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,c.gle": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,g.co": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,ggpht.com": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,goo.gl": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,googleapis.cn": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,googleapis.com": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,gstatic.cn": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,gstatic.com": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,gvt0.com": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,gvt1.com": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,gvt2.com": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,gvt3.com": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,xn--ngstr-lra8j.com": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,youtu.be": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,youtube-nocookie.com": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,youtube.com": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,yt.be": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,ytimg.com": [
+      "Matrix/Ruleset/Surge/Google.list"
+    ],
+    "DOMAIN-SUFFIX,ai.dev": [
+      "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+    ],
+    "DOMAIN-SUFFIX,ai.studio": [
+      "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+    ],
+    "DOMAIN-SUFFIX,apigee.com": [
+      "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+    ],
+    "DOMAIN-SUFFIX,blogger.com": [
+      "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+    ],
+    "DOMAIN-SUFFIX,deepmind.com": [
+      "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+    ],
+    "DOMAIN-SUFFIX,tenor.com": [
+      "RuleGo/Surge/Ruleset/Extra/Google/Google.list"
+    ],
+    "DOMAIN-SUFFIX,googledrive.com": [
+      "RuleGo/Surge/Ruleset/Extra/Google/GoogleDrive.list"
+    ],
+    "DOMAIN-SUFFIX,googleusercontent.com": [
+      "RuleGo/Surge/Ruleset/Extra/Google/GoogleDrive.list"
+    ],
+    "DOMAIN-SUFFIX,google.com": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/PROXY.list",
+      "LM-Firefly/PROXY/Google.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/google.list",
+      "QuixoticHeart/surge/proxy.list",
+      "blackmatrix7-reference/rule/Surge/Google/Google.list"
+    ],
+    "DOMAIN-SUFFIX,gmail.com": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/PROXY.list",
+      "LM-Firefly/PROXY/Google.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/google.list",
+      "QuixoticHeart/surge/proxy.list",
+      "Sukka-rules/List/non_ip/global.conf",
+      "blackmatrix7-reference/rule/Surge/Google/Google.list"
+    ],
+    "DOMAIN-SUFFIX,googlemail.com": [
+      "ACL4SSR/Clash/Ruleset/ProxyGFWlist.list",
+      "LM-Firefly/PROXY.list",
+      "LM-Firefly/PROXY/Google.list",
+      "Loyalsoldier/ruleset/gfw.txt",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/google.list",
+      "QuixoticHeart/surge/proxy.list",
+      "blackmatrix7-reference/rule/Surge/Google/Google.list"
+    ]
+  },
+  "PayPal": {
+    "DOMAIN-SUFFIX,paypal-mktg.com": [
+      "Matrix/Ruleset/Surge/PayPal.list"
+    ],
+    "DOMAIN-SUFFIX,paypal.com": [
+      "Matrix/Ruleset/Surge/PayPal.list"
+    ],
+    "DOMAIN-SUFFIX,paypal.me": [
+      "Matrix/Ruleset/Surge/PayPal.list"
+    ],
+    "DOMAIN-SUFFIX,paypalobjects.com": [
+      "Matrix/Ruleset/Surge/PayPal.list"
+    ]
+  },
+  "Disney": {
+    "DOMAIN-SUFFIX,bam.nr-data.net": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ],
+    "DOMAIN-SUFFIX,bamgrid.com": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ],
+    "DOMAIN-SUFFIX,cdn.registerdisney.go.com": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ],
+    "DOMAIN-SUFFIX,disney-plus.net": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ],
+    "DOMAIN-SUFFIX,disney-portal.my.onetrust.com": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ],
+    "DOMAIN-SUFFIX,disney.demdex.net": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ],
+    "DOMAIN-SUFFIX,disney.my.sentry.io": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ],
+    "DOMAIN-SUFFIX,disneyplus.bn5x.net": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ],
+    "DOMAIN-SUFFIX,disneyplus.com": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ],
+    "DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ],
+    "DOMAIN-SUFFIX,disneystreaming.com": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ],
+    "DOMAIN-SUFFIX,dssott.com": [
+      "Matrix/Ruleset/Surge/Disney.list"
+    ]
+  },
+  "Apple": {
+    "DOMAIN,apple.comscoreresearch.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,aaplimg.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,apple-cloudkit.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,apple-dns.net": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,apple-mapkit.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,apple.co": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,apple.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,apple.com.cn": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,apple.news": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,appstore.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,cdn-apple.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,icloud-content.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,icloud.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,icloud.com.cn": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,itunes.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,me.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,mzstatic.com": [
+      "Matrix/Ruleset/Surge/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,apple-livephotoskit.com": [
+      "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,applemusic.com": [
+      "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+    ],
+    "DOMAIN-SUFFIX,apzones.com": [
+      "RuleGo/Surge/Ruleset/Extra/Apple/Apple.list"
+    ]
+  },
+  "Microsoft": {
+    "DOMAIN-SUFFIX,aadrm.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,acompli.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,acompli.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,aka.ms": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,aspnetcdn.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,assets-yammer.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,azure.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,azure.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,azureiotcentral.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,azurerms.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,bing.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,bing.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,bingapis.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,cloudappsecurity.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,gfx.ms": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,hotmail.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,live.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,live.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,lync.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msappproxy.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msauth.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msauthimages.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msecnd.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msedge.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msft.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msftauth.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msftauthimages.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msftidentity.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msidentity.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msn.cn": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msn.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msocdn.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,msocsp.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,mstea.ms": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,o365weve.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,oaspapps.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,office.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,office.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,office365.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,officeppe.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,omniroot.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,onedrive.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,onenote.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,onenote.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,onestore.ms": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,outlook.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,outlookmobile.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,phonefactor.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,sfbassets.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,sfx.ms": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,sharepoint.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,sharepointonline.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,skype.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,skypeassets.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,skypeforbusiness.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,staffhub.ms": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,svc.ms": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,sway-cdn.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,sway-extensions.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,sway.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,virtualearth.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,visualstudio.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,windows-ppe.net": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,windows.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,windowsazure.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,windowsupdate.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,wunderlist.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,yammer.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,yammerusercontent.com": [
+      "Matrix/Ruleset/Surge/Microsoft.list"
+    ],
+    "DOMAIN-SUFFIX,aria.ms": [
+      "Sukka-rules/List/non_ip/microsoft.conf"
+    ],
+    "DOMAIN-SUFFIX,asp.net": [
+      "Sukka-rules/List/non_ip/microsoft.conf"
+    ],
+    "DOMAIN-SUFFIX,docs.com": [
+      "Sukka-rules/List/non_ip/microsoft.conf"
+    ],
+    "DOMAIN-SUFFIX,xbox.com": [
+      "Sukka-rules/List/non_ip/microsoft.conf"
+    ],
+    "DOMAIN-SUFFIX,clarity.ms": [
+      "Sukka-rules/List/non_ip/microsoft.conf"
+    ],
+    "DOMAIN-SUFFIX,appcenter.ms": [
+      "Sukka-rules/List/non_ip/microsoft.conf"
+    ],
+    "DOMAIN-SUFFIX,xboxlive.com": [
+      "Sukka-rules/List/non_ip/microsoft.conf"
+    ],
+    "DOMAIN-SUFFIX,xboxservices.com": [
+      "Sukka-rules/List/non_ip/microsoft.conf"
+    ],
+    "DOMAIN-SUFFIX,powershellgallery.com": [
+      "Sukka-rules/List/non_ip/microsoft.conf"
+    ],
+    "DOMAIN-SUFFIX,microsoft.com": [
+      "LM-Firefly/Microsoft.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/Global.list",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/gfw.list",
+      "QuixoticHeart/surge/microsoft.list",
+      "QuixoticHeart/surge/proxy.list",
+      "Sukka-source/Source/non_ip/microsoft.conf",
+      "blackmatrix7-reference/rule/Surge/Microsoft/Microsoft.list"
+    ]
+  },
+  "Telegram": {
+    "DOMAIN-SUFFIX,cdn-telegram.org": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,comments.app": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,graph.org": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,legra.ph": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,quiz.directory": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,t.me": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,tdesktop.com": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,telegra.ph": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,telegram.dog": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,telegram.me": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,telegram.org": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,telegram.space": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,telegram-cdn.org": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,telesco.pe": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,tg.dev": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,tx.me": [
+      "RuleGo/Surge/Ruleset/Extra/Telegram.list"
+    ],
+    "DOMAIN-SUFFIX,telega.one": [
+      "Sukka-rules/List/non_ip/telegram.conf"
+    ]
+  },
+  "Twitter": {
+    "DOMAIN-SUFFIX,periscope.tv": [
+      "Matrix/Ruleset/Surge/Twitter.list"
+    ],
+    "DOMAIN-SUFFIX,pscp.tv": [
+      "Matrix/Ruleset/Surge/Twitter.list"
+    ],
+    "DOMAIN-SUFFIX,t.co": [
+      "Matrix/Ruleset/Surge/Twitter.list"
+    ],
+    "DOMAIN-SUFFIX,twimg.co": [
+      "Matrix/Ruleset/Surge/Twitter.list"
+    ],
+    "DOMAIN-SUFFIX,twimg.com": [
+      "Matrix/Ruleset/Surge/Twitter.list"
+    ],
+    "DOMAIN-SUFFIX,twimg.org": [
+      "Matrix/Ruleset/Surge/Twitter.list"
+    ],
+    "DOMAIN-SUFFIX,twitpic.com": [
+      "Matrix/Ruleset/Surge/Twitter.list"
+    ],
+    "DOMAIN-SUFFIX,twitter.com": [
+      "Matrix/Ruleset/Surge/Twitter.list"
+    ],
+    "DOMAIN-SUFFIX,twitter.jp": [
+      "Matrix/Ruleset/Surge/Twitter.list"
+    ],
+    "DOMAIN-SUFFIX,vine.co": [
+      "Matrix/Ruleset/Surge/Twitter.list"
+    ],
+    "DOMAIN-SUFFIX,x.com": [
+      "Matrix/Ruleset/Surge/Twitter.list"
+    ]
+  },
+  "Facebook": {
+    "DOMAIN-SUFFIX,facebook.com": [
+      "Matrix/Ruleset/Surge/Facebook.list"
+    ],
+    "DOMAIN-SUFFIX,fb.com": [
+      "Matrix/Ruleset/Surge/Facebook.list"
+    ],
+    "DOMAIN-SUFFIX,fb.me": [
+      "Matrix/Ruleset/Surge/Facebook.list"
+    ],
+    "DOMAIN-SUFFIX,fbcdn.com": [
+      "Matrix/Ruleset/Surge/Facebook.list"
+    ],
+    "DOMAIN-SUFFIX,fbcdn.net": [
+      "Matrix/Ruleset/Surge/Facebook.list"
+    ]
+  },
+  "Discord": {
+    "DOMAIN-SUFFIX,discord.co": [
+      "Matrix/Ruleset/Surge/Discord.list"
+    ],
+    "DOMAIN-SUFFIX,discord.com": [
+      "Matrix/Ruleset/Surge/Discord.list"
+    ],
+    "DOMAIN-SUFFIX,discord.gg": [
+      "Matrix/Ruleset/Surge/Discord.list"
+    ],
+    "DOMAIN-SUFFIX,discord.media": [
+      "Matrix/Ruleset/Surge/Discord.list"
+    ],
+    "DOMAIN-SUFFIX,discordapp.com": [
+      "Matrix/Ruleset/Surge/Discord.list"
+    ],
+    "DOMAIN-SUFFIX,discordapp.net": [
+      "Matrix/Ruleset/Surge/Discord.list"
+    ]
+  },
+  "Twitch": {
+    "DOMAIN-SUFFIX,ext-twitch.tv": [
+      "Matrix/Ruleset/Surge/Twitch.list"
+    ],
+    "DOMAIN-SUFFIX,jtvnw.net": [
+      "Matrix/Ruleset/Surge/Twitch.list"
+    ],
+    "DOMAIN-SUFFIX,ttvnw.net": [
+      "Matrix/Ruleset/Surge/Twitch.list"
+    ],
+    "DOMAIN-SUFFIX,twitch-ext.rootonline.de": [
+      "Matrix/Ruleset/Surge/Twitch.list"
+    ],
+    "DOMAIN-SUFFIX,twitch.tv": [
+      "Matrix/Ruleset/Surge/Twitch.list"
+    ],
+    "DOMAIN-SUFFIX,twitchcdn.net": [
+      "Matrix/Ruleset/Surge/Twitch.list"
+    ]
+  },
+  "HBO": {
+    "DOMAIN-SUFFIX,hbo.com": [
+      "Matrix/Ruleset/Surge/HBO.list"
+    ],
+    "DOMAIN-SUFFIX,hbogo.com": [
+      "Matrix/Ruleset/Surge/HBO.list"
+    ],
+    "DOMAIN-SUFFIX,hbomax.com": [
+      "Matrix/Ruleset/Surge/HBO.list"
+    ],
+    "DOMAIN-SUFFIX,hbomaxcdn.com": [
+      "Matrix/Ruleset/Surge/HBO.list"
+    ],
+    "DOMAIN-SUFFIX,hbonow.com": [
+      "Matrix/Ruleset/Surge/HBO.list"
+    ],
+    "DOMAIN-SUFFIX,max.com": [
+      "LM-Firefly/Global-Services/HBO.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/hbo.list",
+      "QuixoticHeart/surge/proxy.list",
+      "RuleGo/Surge/Ruleset/Extra/Streaming/!CN.list",
+      "RuleGo/Surge/Ruleset/Extra/Streaming/Video/Max.list",
+      "Sukka-rules/List/non_ip/stream.conf"
+    ],
+    "DOMAIN-SUFFIX,maxgo.com": [
+      "LM-Firefly/Global-Services/HBO.list",
+      "LM-Firefly/GlobalMedia.list",
+      "Loyalsoldier/ruleset/proxy.txt",
+      "Matrix/Ruleset/Surge/PROXY.list",
+      "QuixoticHeart/surge/hbo.list",
+      "QuixoticHeart/surge/proxy.list"
+    ]
+  },
+  "AppleTV": {
+    "DOMAIN,np-edge.itunes.apple.com": [
+      "Matrix/Ruleset/Surge/AppleTV.list"
+    ],
+    "DOMAIN,play-edge.itunes.apple.com": [
+      "Matrix/Ruleset/Surge/AppleTV.list"
+    ],
+    "DOMAIN-SUFFIX,tv.apple.com": [
+      "Matrix/Ruleset/Surge/AppleTV.list"
+    ]
+  },
+  "Bilibili": {
+    "DOMAIN,upos-hz-mirrorakam.akamaized.net": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,acg.tv": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,acgvideo.com": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,b23.tv": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,bigfun.cn": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,bigfunapp.cn": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,biliapi.com": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,biliapi.net": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,bilibili.co": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,bilibili.com": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,biligame.com": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,biligame.net": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,biliimg.com": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,bilivideo.cn": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,bilivideo.com": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,hdslb.com": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,im9.com": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ]
+  },
+  "Steam": {
+    "DOMAIN,steambroadcast.akamaized.net": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN,steamcommunity-a.akamaihd.net": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN,steampipe.akamaized.net": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN,steamstore-a.akamaihd.net": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN,steamusercontent-a.akamaihd.net": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN,steamuserimages-a.akamaihd.net": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN-SUFFIX,fanatical.com": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN-SUFFIX,humblebundle.com": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN-SUFFIX,playartifact.com": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN-SUFFIX,steam-chat.com": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN-SUFFIX,steamcommunity.com": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN-SUFFIX,steamgames.com": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN-SUFFIX,steampowered.com": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN-SUFFIX,steamstat.us": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN-SUFFIX,steamstatic.com": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN-SUFFIX,underlords.com": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ],
+    "DOMAIN-SUFFIX,valvesoftware.com": [
+      "Matrix/Ruleset/Surge/Steam.list"
+    ]
+  },
+  "Speedtest": {
+    "DOMAIN-SUFFIX,cdnst.net": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,cellmaps.com": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,ekahau.cloud": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,ekahau.com": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,ookla.com": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,ooklaserver.net": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,pingtest.net": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,speed.cloudflare.com": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,speed.dler.io": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,speedtest.co": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,speedtest.net": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,speedtestcustom.com": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ],
+    "DOMAIN-SUFFIX,webtest.net": [
+      "Matrix/Ruleset/Surge/Speedtest.list"
+    ]
+  },
+  "BiliIntl": {
+    "DOMAIN-SUFFIX,bilibili.tv": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN-SUFFIX,biliintl.co": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ],
+    "DOMAIN,apiintl.biliapi.net": [
+      "Matrix/Ruleset/Surge/BiliBili.list"
+    ]
+  }
+}
