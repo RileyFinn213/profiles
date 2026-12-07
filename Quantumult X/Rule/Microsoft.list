@@ -80,3 +80,4 @@ host-suffix, xboxlive.com, proxy
 host-suffix, xboxservices.com, proxy
 host-suffix, yammer.com, proxy
 host-suffix, yammerusercontent.com, proxy
+host-suffix, microsoftonline.com, proxy
