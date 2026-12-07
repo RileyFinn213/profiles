@@ -1,0 +1,2 @@
+# Social/Gaming supplement
+Instagram and Reddit core domains from ACL4SSR snapshot; Pinterest, WhatsApp and PlayStation curated from legacy service domains with platform/third-party domains excluded; Pinterest.com restores core host formerly keyword-dependent. Epic excludes shared helpshift.com. No claim of full voice/game-port coverage. Ads disabled in slim composition; no standalone ASN collection.
