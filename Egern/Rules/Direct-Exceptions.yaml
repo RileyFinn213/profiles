@@ -1,0 +1,32 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Direct-Exceptions.domainset
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_set": [
+    "dl.steam.ksyna.com",
+    "lv.queniujq.cn",
+    "netease.ugcvideoss.ourdvs.com",
+    "steampipe.steamcontent.tnkjmec.com",
+    "xz.pphimalayanrt.com"
+  ],
+  "domain_suffix_set": [
+    "cm.steampowered.com",
+    "csgo.com.cn",
+    "csgo.wmsj.cn",
+    "dl.steam.clngaa.com",
+    "dota2.com.cn",
+    "dota2.wmsj.cn",
+    "music.126.net",
+    "music.163.com",
+    "st.dl.bscstorage.net",
+    "st.dl.eccdnx.com",
+    "st.dl.pinyuncloud.com",
+    "steamchina.cn",
+    "steamchina.com",
+    "steamcontent.com",
+    "steampowered.com.8686c.com",
+    "steamserver.net",
+    "steamstatic.com.8686c.com",
+    "wmsjsteam.com",
+    "yunxinfw.com"
+  ]
+}

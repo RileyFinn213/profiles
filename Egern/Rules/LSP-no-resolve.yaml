@@ -1,3 +1,5 @@
-# 用途：成人视频站分流（no-resolve 版）
-# 相关域名：missav123.com、pornhub.com
-no_resolve: true
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/LSP.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "no_resolve": true
+}

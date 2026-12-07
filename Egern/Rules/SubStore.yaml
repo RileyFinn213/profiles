@@ -1,9 +1,10 @@
-# 用途：Sub-Store 本地服务直连
-# 覆盖范围：localhost、.local 及局域网 IP
-domain_suffix_set:
-- local
-domain_set:
-- localhost
-domain_keyword_set:
-- sub-store
-- substore
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/SubStore.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_set": [
+    "localhost"
+  ],
+  "domain_suffix_set": [
+    "local"
+  ]
+}

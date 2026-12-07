@@ -1,0 +1,27 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Direct-Exceptions.domainset
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host, dl.steam.ksyna.com, proxy
+host, lv.queniujq.cn, proxy
+host, netease.ugcvideoss.ourdvs.com, proxy
+host, steampipe.steamcontent.tnkjmec.com, proxy
+host, xz.pphimalayanrt.com, proxy
+host-suffix, cm.steampowered.com, proxy
+host-suffix, csgo.com.cn, proxy
+host-suffix, csgo.wmsj.cn, proxy
+host-suffix, dl.steam.clngaa.com, proxy
+host-suffix, dota2.com.cn, proxy
+host-suffix, dota2.wmsj.cn, proxy
+host-suffix, music.126.net, proxy
+host-suffix, music.163.com, proxy
+host-suffix, st.dl.bscstorage.net, proxy
+host-suffix, st.dl.eccdnx.com, proxy
+host-suffix, st.dl.pinyuncloud.com, proxy
+host-suffix, steamchina.cn, proxy
+host-suffix, steamchina.com, proxy
+host-suffix, steamcontent.com, proxy
+host-suffix, steampowered.com.8686c.com, proxy
+host-suffix, steamserver.net, proxy
+host-suffix, steamstatic.com.8686c.com, proxy
+host-suffix, wmsjsteam.com, proxy
+host-suffix, yunxinfw.com, proxy

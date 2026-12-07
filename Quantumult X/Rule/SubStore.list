@@ -1,20 +1,5 @@
-# 用途：Sub-Store 本地服务直连
-# 覆盖范围：localhost、.local 及局域网 IP
-host-suffix, local, proxy
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/SubStore.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
 host, localhost, proxy
-host-keyword, sub-store, proxy
-host-keyword, substore, proxy
-ip-cidr, 0.0.0.0/8, proxy
-ip-cidr, 10.0.0.0/8, proxy
-ip-cidr, 100.64.0.0/10, proxy
-ip-cidr, 127.0.0.0/8, proxy
-ip-cidr, 169.254.0.0/16, proxy
-ip-cidr, 172.16.0.0/12, proxy
-ip-cidr, 192.0.0.0/24, proxy
-ip-cidr, 192.0.2.0/24, proxy
-ip-cidr, 192.168.0.0/16, proxy
-ip-cidr, 224.0.0.0/4, proxy
-ip-cidr, 240.0.0.0/4, proxy
-ip6-cidr, ::1/128, proxy
-ip6-cidr, fc00::/7, proxy
-ip6-cidr, fe80::/10, proxy
+host-suffix, local, proxy

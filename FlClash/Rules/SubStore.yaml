@@ -1,0 +1,8 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/SubStore.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "payload": [
+    "DOMAIN,localhost",
+    "DOMAIN-SUFFIX,local"
+  ]
+}

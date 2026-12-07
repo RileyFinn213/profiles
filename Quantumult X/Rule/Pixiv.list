@@ -1,13 +1,12 @@
-# 用途：Pixiv 分流
-# 相关域名：pixiv.net、pximg.net、fanbox.cc、booth.pm
-host-suffix, pixiv.net, proxy
-host-suffix, pixiv.me, proxy
-host-suffix, pximg.net, proxy
-host-suffix, pixiv.org, proxy
-host-suffix, pixiv.co.jp, proxy
-host-suffix, pixiv.net.co, proxy
-host-suffix, fanbox.cc, proxy
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Pixiv.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
 host-suffix, booth.pm, proxy
 host-suffix, comic-art.com, proxy
-host-keyword, pixiv, proxy
-host-keyword, pximg, proxy
+host-suffix, fanbox.cc, proxy
+host-suffix, pixiv.co.jp, proxy
+host-suffix, pixiv.me, proxy
+host-suffix, pixiv.net, proxy
+host-suffix, pixiv.net.co, proxy
+host-suffix, pixiv.org, proxy
+host-suffix, pximg.net, proxy

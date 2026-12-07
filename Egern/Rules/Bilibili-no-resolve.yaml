@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Bilibili.list
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Bilibili.domainset
 # Generated from published slim rules; keep upstream attribution.
 {
   "no_resolve": true

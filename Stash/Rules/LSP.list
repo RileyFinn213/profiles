@@ -1,4 +1,4 @@
-# 用途：成人视频站分流
-# 相关域名：missav123.com、pornhub.com
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/LSP.list
+# Generated from published slim rules; keep upstream attribution.
 DOMAIN-SUFFIX,missav123.com
 DOMAIN-SUFFIX,pornhub.com

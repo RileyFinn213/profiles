@@ -1,4 +1,5 @@
-# 用途：成人视频站分流
-# 相关域名：missav123.com、pornhub.com
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/LSP.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
 host-suffix, missav123.com, proxy
 host-suffix, pornhub.com, proxy

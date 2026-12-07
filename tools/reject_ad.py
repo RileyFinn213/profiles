@@ -31,7 +31,7 @@ def refresh_surge():
     kept = [line for line in lines if not excluded(line)]
     if not any(re.match(r'^DOMAIN(?:-SUFFIX)?,', line, re.I) for line in kept):
         raise ValueError('Empty or unrecognized rejectAd download')
-    path = Path(__file__).resolve().parents[1] / 'Surge/Rules/rejectAd.list'
+    path = Path(__file__).resolve().parents[1] / 'Legacy/Surge/Rules/rejectAd.list'
     path.write_bytes(''.join(kept).encode('utf-8'))
 
 

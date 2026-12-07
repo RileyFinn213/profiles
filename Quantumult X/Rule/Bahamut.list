@@ -1,9 +1,6 @@
-# 用途：巴哈姆特动画疯分流
-# 相关域名：gamer.com.tw、bahamut.com.tw、bahamut.akamaized.net
-host-suffix, gamer.com.tw, proxy
-host-suffix, bahamut.com.tw, proxy
-host-suffix, hinet.net, proxy
-host-suffix, viblast.com, proxy
-host, bahamut.akamaized.net, proxy
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Bahamut.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
 host-suffix, bahamut.akamaized.net, proxy
-host, bahamut.akamaized.net, proxy
+host-suffix, bahamut.com.tw, proxy
+host-suffix, gamer.com.tw, proxy

@@ -1,15 +1,15 @@
-# 用途：Pixiv 分流
-# 相关域名：pixiv.net、pximg.net、fanbox.cc、booth.pm
-domain_suffix_set:
-- pixiv.net
-- pixiv.me
-- pximg.net
-- pixiv.org
-- pixiv.co.jp
-- pixiv.net.co
-- fanbox.cc
-- booth.pm
-- comic-art.com
-domain_keyword_set:
-- pixiv
-- pximg
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Pixiv.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_suffix_set": [
+    "booth.pm",
+    "comic-art.com",
+    "fanbox.cc",
+    "pixiv.co.jp",
+    "pixiv.me",
+    "pixiv.net",
+    "pixiv.net.co",
+    "pixiv.org",
+    "pximg.net"
+  ]
+}
