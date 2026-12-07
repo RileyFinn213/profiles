@@ -1,3 +1,5 @@
-# 用途：PayPal 分流（no-resolve 版）
-# 相关域名：paypal.com 及 PayPal 关联服务域名
-no_resolve: true
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/PayPal.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "no_resolve": true
+}

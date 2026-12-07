@@ -1,0 +1,13 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/OpenAI.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host, api-iam.intercom.io, proxy
+host, o33249.ingest.sentry.io, proxy
+host-suffix, chat.com, proxy
+host-suffix, chatgpt.com, proxy
+host-suffix, chatgpt.livekit.cloud, proxy
+host-suffix, oaistatic.com, proxy
+host-suffix, oaiusercontent.com, proxy
+host-suffix, openai.com, proxy
+host-suffix, openaiapi-site.azureedge.net, proxy
+host-suffix, sora.com, proxy

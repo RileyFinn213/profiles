@@ -1,0 +1,6 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/BiliIntl.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host-suffix, bilibili.tv, proxy
+host-suffix, biliintl.co, proxy
+host, apiintl.biliapi.net, proxy

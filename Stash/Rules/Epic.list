@@ -1,36 +1,5 @@
-# 用途：Epic Games 分流
-# 相关域名：epicgames.com、fortnite.com、unrealengine.com 等
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Epic.list
+# Generated from published slim rules; keep upstream attribution.
 DOMAIN-SUFFIX,epicgames.com
-DOMAIN-SUFFIX,unrealengine.com
 DOMAIN-SUFFIX,epicgames.dev
-DOMAIN-SUFFIX,epiconlineimages.com
-DOMAIN-SUFFIX,fortnite.com
-DOMAIN-SUFFIX,helpshift.com
-DOMAIN-SUFFIX,paragon.com
-DOMAIN-SUFFIX,playparagon.com
-DOMAIN-SUFFIX,shadowcomplex.com
-DOMAIN-SUFFIX,spyjinx.com
-DOMAIN-SUFFIX,unrealtournament.com
-DOMAIN-SUFFIX,entitlements.com
-DOMAIN,cloudflare.epicgamescdn.com
-DOMAIN-SUFFIX,3lateral.com
-DOMAIN-SUFFIX,artstation.com
-DOMAIN-SUFFIX,artstationmedia.com
-DOMAIN-SUFFIX,battlebreakers.com
-DOMAIN-SUFFIX,capturingreality.com
-DOMAIN-SUFFIX,cubicmotion.com
-DOMAIN-SUFFIX,eac-cdn.com
-DOMAIN-SUFFIX,easy.ac
-DOMAIN-SUFFIX,easyanticheat.net
-DOMAIN-SUFFIX,egdownload.fastly-edge.com
-DOMAIN-SUFFIX,epicgamescdn.com
-DOMAIN-SUFFIX,fab.com
-DOMAIN-SUFFIX,fortnite-vod.akamaized.net
-DOMAIN-SUFFIX,hyprsense.com
-DOMAIN-SUFFIX,quixel.com
-DOMAIN-SUFFIX,quixel.se
-DOMAIN-SUFFIX,radgametools.com
-DOMAIN-SUFFIX,realityscan.com
-DOMAIN-SUFFIX,roborecall.com
-DOMAIN-SUFFIX,sketchfab.com
-DOMAIN-SUFFIX,twinmotion.com
+DOMAIN-SUFFIX,unrealengine.com

@@ -1,9 +1,6 @@
-# 用途：Apple TV+ 流媒体分流
-# 相关域名：tv.apple.com、hls.itunes.apple.com、play-edge.apple.com
-host-suffix, tv.apple.com, proxy
-host-suffix, tv.applemusic.com, proxy
-host-suffix, hls.itunes.apple.com, proxy
-host-suffix, hls-amt.itunes.apple.com, proxy
-host-suffix, play-edge.apple.com, proxy
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/AppleTV.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
 host, np-edge.itunes.apple.com, proxy
 host, play-edge.itunes.apple.com, proxy
+host-suffix, tv.apple.com, proxy

@@ -1,0 +1,30 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/AI-Other.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host, api.jetbrains.ai, proxy
+host, cloud.zed.dev, proxy
+host, copilot.microsoft.com, proxy
+host, gateway.ai.cloudflare.com, proxy
+host, openrouter.ai, proxy
+host, server.codeium.com, proxy
+host, server.self-serve.windsurf.com, proxy
+host, sydney.bing.com, proxy
+host-suffix, ai.com, proxy
+host-suffix, clipdrop.co, proxy
+host-suffix, cursor-cdn.com, proxy
+host-suffix, cursor.com, proxy
+host-suffix, cursor.sh, proxy
+host-suffix, cursorapi.com, proxy
+host-suffix, dify.ai, proxy
+host-suffix, g.ai, proxy
+host-suffix, githubcopilot.com, proxy
+host-suffix, grok.com, proxy
+host-suffix, groq.com, proxy
+host-suffix, jasper.ai, proxy
+host-suffix, meta.ai, proxy
+host-suffix, openart.ai, proxy
+host-suffix, opencode.ai, proxy
+host-suffix, perplexity.ai, proxy
+host-suffix, poe.com, proxy
+host-suffix, pplx.ai, proxy
+host-suffix, x.ai, proxy

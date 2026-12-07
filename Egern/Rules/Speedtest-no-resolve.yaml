@@ -1,3 +1,5 @@
-# 用途：测速服务分流（no-resolve 版）
-# 相关域名：speedtest.net、ooklaserver.net、nperf.com 等
-no_resolve: true
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Speedtest.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "no_resolve": true
+}

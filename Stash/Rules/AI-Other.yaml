@@ -1,0 +1,33 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/AI-Other.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "payload": [
+    "DOMAIN,api.jetbrains.ai",
+    "DOMAIN,cloud.zed.dev",
+    "DOMAIN,copilot.microsoft.com",
+    "DOMAIN,gateway.ai.cloudflare.com",
+    "DOMAIN,openrouter.ai",
+    "DOMAIN,server.codeium.com",
+    "DOMAIN,server.self-serve.windsurf.com",
+    "DOMAIN,sydney.bing.com",
+    "DOMAIN-SUFFIX,ai.com",
+    "DOMAIN-SUFFIX,clipdrop.co",
+    "DOMAIN-SUFFIX,cursor-cdn.com",
+    "DOMAIN-SUFFIX,cursor.com",
+    "DOMAIN-SUFFIX,cursor.sh",
+    "DOMAIN-SUFFIX,cursorapi.com",
+    "DOMAIN-SUFFIX,dify.ai",
+    "DOMAIN-SUFFIX,g.ai",
+    "DOMAIN-SUFFIX,githubcopilot.com",
+    "DOMAIN-SUFFIX,grok.com",
+    "DOMAIN-SUFFIX,groq.com",
+    "DOMAIN-SUFFIX,jasper.ai",
+    "DOMAIN-SUFFIX,meta.ai",
+    "DOMAIN-SUFFIX,openart.ai",
+    "DOMAIN-SUFFIX,opencode.ai",
+    "DOMAIN-SUFFIX,perplexity.ai",
+    "DOMAIN-SUFFIX,poe.com",
+    "DOMAIN-SUFFIX,pplx.ai",
+    "DOMAIN-SUFFIX,x.ai"
+  ]
+}

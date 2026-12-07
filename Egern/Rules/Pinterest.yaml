@@ -1,8 +1,10 @@
-# 用途：Pinterest 分流
-# 相关域名：pinimg.com、pin.it、pinit.com（及 pinterest 关键词）
-domain_suffix_set:
-- pinimg.com
-- pinit.com
-- pin.it
-domain_keyword_set:
-- pinterest
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Pinterest.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_suffix_set": [
+    "pinterest.com",
+    "pinimg.com",
+    "pinit.com",
+    "pin.it"
+  ]
+}

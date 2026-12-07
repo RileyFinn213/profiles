@@ -1,3 +1,5 @@
-# 用途：TikTok 分流（no-resolve 版）
-# 相关域名：tiktok.com、tiktokv.com、musical.ly、byteoversea.com 等
-no_resolve: true
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/TikTok.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "no_resolve": true
+}

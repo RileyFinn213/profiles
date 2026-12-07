@@ -1,0 +1,34 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Gemini.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host, ai.google.dev, proxy
+host, aicode.googleapis.com, proxy
+host, aida.googleapis.com, proxy
+host, aisandbox-pa.googleapis.com, proxy
+host, aistudio.google.com, proxy
+host, alkalicore-pa.clients6.google.com, proxy
+host, alkalimakersuite-pa.clients6.google.com, proxy
+host, antigravity-unleash.goog, proxy
+host, antigravity.google, proxy
+host, daily-cloudcode-pa.googleapis.com, proxy
+host, daily-cloudcode-pa.sandbox.googleapis.com, proxy
+host, geminiweb-pa.clients.google.com, proxy
+host, geminiweb-pa.clients6.google.com, proxy
+host, jules.google.com, proxy
+host, notebooklm-pa.googleapis.com, proxy
+host, robinfrontend-pa.googleapis.com, proxy
+host, webchannel-alkalimakersuite-pa.clients6.google.com, proxy
+host-suffix, aistudio.google.com, proxy
+host-suffix, bard.google.com, proxy
+host-suffix, cloudcode-pa.googleapis.com, proxy
+host-suffix, deepmind.com, proxy
+host-suffix, deepmind.google, proxy
+host-suffix, geller-pa.googleapis.com, proxy
+host-suffix, gemini.google, proxy
+host-suffix, gemini.google.com, proxy
+host-suffix, generativeai.google, proxy
+host-suffix, generativelanguage.googleapis.com, proxy
+host-suffix, makersuite.google.com, proxy
+host-suffix, notebooklm.google, proxy
+host-suffix, notebooklm.google.com, proxy
+host-suffix, proactivebackend-pa.googleapis.com, proxy

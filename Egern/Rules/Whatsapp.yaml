@@ -1,18 +1,12 @@
-# 用途：WhatsApp 分流
-# 相关域名：whatsapp.com、whatsapp.net、wa.me 等，含 WhatsApp IP 段
-domain_suffix_set:
-- wa.me
-- whatsapp-plus.info
-- whatsapp-plus.me
-- whatsapp-plus.net
-- whatsapp.biz
-- whatsapp.cc
-- whatsapp.com
-- whatsapp.info
-- whatsapp.net
-- whatsapp.org
-- whatsapp.tv
-- whatsappbrand.com
-- whatsappbusiness.com
-domain_keyword_set:
-- whatsapp
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Whatsapp.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_suffix_set": [
+    "wa.me",
+    "whatsapp.com",
+    "whatsapp.net",
+    "whatsapp.biz",
+    "whatsappbrand.com",
+    "whatsappbusiness.com"
+  ]
+}

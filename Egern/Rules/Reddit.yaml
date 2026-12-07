@@ -1,14 +1,10 @@
-# 用途：Reddit 分流
-# 相关域名：reddit.com、redditmedia.com、redd.it
-domain_suffix_set:
-- reddit.com
-- redditmedia.com
-- redditstatic.com
-- redd.it
-- redditmail.com
-- reddithelp.com
-- redditstatus.com
-- redditinc.com
-domain_keyword_set:
-- reddit
-- redditmedia
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Reddit.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_suffix_set": [
+    "redditmedia.com",
+    "redd.it",
+    "reddit.com",
+    "redditstatic.com"
+  ]
+}

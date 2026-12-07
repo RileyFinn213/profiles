@@ -1,3 +1,5 @@
-# 用途：Epic Games 分流（no-resolve 版）
-# 相关域名：epicgames.com、fortnite.com、unrealengine.com 等
-no_resolve: true
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Epic.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "no_resolve": true
+}

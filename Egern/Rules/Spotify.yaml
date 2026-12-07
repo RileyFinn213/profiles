@@ -1,43 +1,21 @@
-# 用途：Spotify 分流
-# 相关域名：spotify.com、scdn.co、spotifycdn.com
-domain_suffix_set:
-- spotify.com
-- scdn.co
-- spoti.fi
-- spotifycdn.com
-- spotifycdn.net
-- pscdn.co
-- spotify.link
-- spotifycodes.com
-- spotify-everywhere.com
-- byspotify.com
-- lifeatspotify.com
-- spotify.map.fastly.net
-- audio-ak-spotify-com.akamaized.net
-- heads4-ak-spotify-com.akamaized.net
-- spotify-com.akamaized.net
-- spotify.app.link
-- spotify.com.edgesuite.net
-- spotify.design
-- spotifycharts.com
-- spotifyforbrands.com
-- spotifyforvendors.com
-- spotifyjobs.com
-- spotilocal.com
-- tospotify.com
-domain_keyword_set:
-- spotify
-- audio-ak-spotify
-- heads-ak-spotify
-- -spotify-
-- -spotify-com
-- spotify.com
-domain_set:
-- audio4-ak-spotify-com.akamaized.net
-- cdn-spotify-experiments.conductrics.com
-- heads-ak-spotify-com.akamaized.net
-- spotify.map.fastlylb.net
-user_agent_set:
-- Spotify*
-process_name_set:
-- com.spotify.music
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Spotify.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_set": [
+    "audio4-ak-spotify-com.akamaized.net",
+    "heads-ak-spotify-com.akamaized.net",
+    "spotify.map.fastly.net",
+    "spotify.map.fastlylb.net"
+  ],
+  "domain_suffix_set": [
+    "audio-ak-spotify-com.akamaized.net",
+    "pscdn.co",
+    "scdn.co",
+    "spoti.fi",
+    "spotify-com.akamaized.net",
+    "spotify.com",
+    "spotify.link",
+    "spotifycdn.com",
+    "spotifycdn.net"
+  ]
+}

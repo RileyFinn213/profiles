@@ -1,0 +1,14 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Claude.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host, anthropic-com.ghost.io, proxy
+host, anthropic.auth0.com, proxy
+host, anthropic.com.cdn.cloudflare.net, proxy
+host, servd-anthropic-website.b-cdn.net, proxy
+host-suffix, anthropic.com, proxy
+host-suffix, clau.de, proxy
+host-suffix, claude.ai, proxy
+host-suffix, claude.com, proxy
+host-suffix, claudemcpclient.com, proxy
+host-suffix, claudemcpcontent.com, proxy
+host-suffix, claudeusercontent.com, proxy

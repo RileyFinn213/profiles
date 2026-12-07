@@ -1,3 +1,5 @@
-# 用途：GitHub 分流（no-resolve 版）
-# 相关域名：github.com、githubusercontent.com、githubassets.com、ghcr.io 等
-no_resolve: true
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Github.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "no_resolve": true
+}

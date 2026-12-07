@@ -1,3 +1,5 @@
-# 用途：Reddit 分流（no-resolve 版）
-# 相关域名：reddit.com、redditmedia.com、redd.it
-no_resolve: true
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Reddit.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "no_resolve": true
+}

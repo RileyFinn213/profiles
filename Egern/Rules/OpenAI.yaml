@@ -1,0 +1,18 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/OpenAI.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_set": [
+    "api-iam.intercom.io",
+    "o33249.ingest.sentry.io"
+  ],
+  "domain_suffix_set": [
+    "chat.com",
+    "chatgpt.com",
+    "chatgpt.livekit.cloud",
+    "oaistatic.com",
+    "oaiusercontent.com",
+    "openai.com",
+    "openaiapi-site.azureedge.net",
+    "sora.com"
+  ]
+}

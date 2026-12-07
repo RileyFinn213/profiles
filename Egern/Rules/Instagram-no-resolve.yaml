@@ -1,3 +1,5 @@
-# 用途：Instagram 分流（no-resolve 版）
-# 相关域名：instagram.com、cdninstagram.com、instagr.am
-no_resolve: true
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Instagram.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "no_resolve": true
+}

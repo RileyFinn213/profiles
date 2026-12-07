@@ -1,23 +1,12 @@
-# 用途：PlayStation / PSN 分流
-# 相关域名：playstation.com、playstationnetwork.com、sonyentertainmentnetwork.com
-domain_suffix_set:
-- playstation.com
-- playstation.net
-- playstation.org
-- playstationnetwork.com
-- sonyentertainmentnetwork.com
-- sonyentertainmentnetwork.net
-- psn.com
-- scea.com
-- scei.co.jp
-- scee.com
-- scestatic.com
-- sony.com
-- sony.net
-- playstationlivearea.com
-- playstationmusic.com
-- playstationvideo.com
-- playstation
-domain_keyword_set:
-- playstation
-- sonyentertainmentnetwork
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/PlayStation.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_suffix_set": [
+    "playstation.com",
+    "playstation.net",
+    "playstationnetwork.com",
+    "sonyentertainmentnetwork.com",
+    "psn.com",
+    "scestatic.com"
+  ]
+}

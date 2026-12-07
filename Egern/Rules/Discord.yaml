@@ -1,18 +1,12 @@
-# 用途：Discord 分流
-# 相关域名：discord.com、discordapp.com、discord.gg、discordcdn.com 等
-domain_suffix_set:
-- discord.com
-- discordapp.com
-- discordapp.net
-- discord.gg
-- discord.media
-- discord.design
-- discordstatus.com
-- discordcdn.com
-- discordmerch.com
-- discordpartygames.com
-- discord-activities.com
-- discord-attachments-uploads-prd.s3.amazonaws.com
-- dis.gd
-- discord.co
-- discord.v-gg
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Discord.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_suffix_set": [
+    "discord.co",
+    "discord.com",
+    "discord.gg",
+    "discord.media",
+    "discordapp.com",
+    "discordapp.net"
+  ]
+}

@@ -1,17 +1,9 @@
-# 用途：Discord 分流
-# 相关域名：discord.com、discordapp.com、discord.gg、discordcdn.com 等
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Discord.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host-suffix, discord.co, proxy
 host-suffix, discord.com, proxy
-host-suffix, discordapp.com, proxy
-host-suffix, discordapp.net, proxy
 host-suffix, discord.gg, proxy
 host-suffix, discord.media, proxy
-host-suffix, discord.design, proxy
-host-suffix, discordstatus.com, proxy
-host-suffix, discordcdn.com, proxy
-host-suffix, discordmerch.com, proxy
-host-suffix, discordpartygames.com, proxy
-host-suffix, discord-activities.com, proxy
-host-suffix, discord-attachments-uploads-prd.s3.amazonaws.com, proxy
-host-suffix, dis.gd, proxy
-host-suffix, discord.co, proxy
-host-suffix, discord.v-gg, proxy
+host-suffix, discordapp.com, proxy
+host-suffix, discordapp.net, proxy

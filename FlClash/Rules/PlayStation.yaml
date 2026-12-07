@@ -1,22 +1,12 @@
-# 用途：PlayStation / PSN 分流
-# 相关域名：playstation.com、playstationnetwork.com、sonyentertainmentnetwork.com
-payload:
-- DOMAIN-SUFFIX,playstation.com
-- DOMAIN-SUFFIX,playstation.net
-- DOMAIN-SUFFIX,playstation.org
-- DOMAIN-SUFFIX,playstationnetwork.com
-- DOMAIN-SUFFIX,sonyentertainmentnetwork.com
-- DOMAIN-SUFFIX,sonyentertainmentnetwork.net
-- DOMAIN-SUFFIX,psn.com
-- DOMAIN-SUFFIX,scea.com
-- DOMAIN-SUFFIX,scei.co.jp
-- DOMAIN-SUFFIX,scee.com
-- DOMAIN-SUFFIX,scestatic.com
-- DOMAIN-SUFFIX,sony.com
-- DOMAIN-SUFFIX,sony.net
-- DOMAIN-SUFFIX,playstationlivearea.com
-- DOMAIN-SUFFIX,playstationmusic.com
-- DOMAIN-SUFFIX,playstationvideo.com
-- DOMAIN-KEYWORD,playstation
-- DOMAIN-KEYWORD,sonyentertainmentnetwork
-- DOMAIN-SUFFIX,playstation
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/PlayStation.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "payload": [
+    "DOMAIN-SUFFIX,playstation.com",
+    "DOMAIN-SUFFIX,playstation.net",
+    "DOMAIN-SUFFIX,playstationnetwork.com",
+    "DOMAIN-SUFFIX,sonyentertainmentnetwork.com",
+    "DOMAIN-SUFFIX,psn.com",
+    "DOMAIN-SUFFIX,scestatic.com"
+  ]
+}

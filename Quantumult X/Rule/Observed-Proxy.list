@@ -1,0 +1,6 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Observed-Proxy.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host-suffix, skylinewebcams.com, proxy
+host, data-api.similarsites.com, proxy
+host, rssfind.val.run, proxy

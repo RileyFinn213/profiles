@@ -1,71 +1,13 @@
-# 用途：HBO / Max 流媒体分流
-# 相关域名：max.com、hbomax.com、hbo.com、hbogoasia.com 等
-domain_suffix_set:
-- max.com
-- hbomax.com
-- hbogo.com
-- hbo.com
-- hbomaxcdn.com
-- hboasia.com
-- hbogoasia.com
-- hbogoasia.hk
-- discomax.com
-- wbd.com
-- execute-api.us-east-1.amazonaws.com
-- beforeigners.com
-- brightline.tv
-- cinemax.com
-- elpionero.es
-- forthethrone.com
-- hbo
-- hbo-europe.com
-- hbo.ba
-- hbo.bg
-- hbo.com.c.footprint.net
-- hbo.com.edgesuite.net
-- hbo.cz
-- hbo.eu
-- hbo.hr
-- hbo.hu
-- hbo.map.fastly.net
-- hbo.me
-- hbo.mk
-- hbo.pl
-- hbo.ro
-- hbo.rs
-- hbo.sk
-- hboaccess.com
-- hboarchives.com
-- hboenterprises.com
-- hboespana.com
-- hbogo.co.th
-- hbogo.cz
-- hbogo.eu
-- hbogo.hu
-- hbogo.sk
-- hbogoasia.id
-- hbogoasia.my
-- hbogoasia.ph
-- hbogoasia.sg
-- hbogoasia.tw
-- hboinflight.com
-- hbolacontent.net
-- hbolaunchpad.com
-- hbomailman.com
-- hbomax-images.warnermediacdn.com
-- hbomax.eu
-- hbomaxdash.s.llnwi.net
-- hbomediarelations.com
-- hbonordic.com
-- hbonordic.tv
-- hbonow.com
-- hboportugal.com
-- hboprod.com
-- hbospain.com
-- hbotvsales.com
-- homebox.com
-- homeboxoffice.com
-- maxgo.com
-- redbyhbo.com
-domain_set:
-- beam-images.warnermediacdn.com
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/HBO.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_suffix_set": [
+    "hbo.com",
+    "hbogo.com",
+    "hbomax.com",
+    "hbomaxcdn.com",
+    "hbonow.com",
+    "max.com",
+    "maxgo.com"
+  ]
+}

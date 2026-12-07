@@ -1,3 +1,5 @@
-# 用途：Twitch 分流（no-resolve 版）
-# 相关域名：twitch.tv、ttvnw.net、jtvnw.net
-no_resolve: true
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Twitch.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "no_resolve": true
+}

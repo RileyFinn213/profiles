@@ -1,0 +1,11 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/BiliIntl.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "domain_suffix_set": [
+    "bilibili.tv",
+    "biliintl.co"
+  ],
+  "domain_set": [
+    "apiintl.biliapi.net"
+  ]
+}

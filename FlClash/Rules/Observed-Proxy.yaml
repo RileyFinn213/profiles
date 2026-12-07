@@ -1,0 +1,9 @@
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Observed-Proxy.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "payload": [
+    "DOMAIN-SUFFIX,skylinewebcams.com",
+    "DOMAIN,data-api.similarsites.com",
+    "DOMAIN,rssfind.val.run"
+  ]
+}
