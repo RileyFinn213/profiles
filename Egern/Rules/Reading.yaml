@@ -1,6 +1,7 @@
 # 用途：小说阅读站分流
 # 相关域名：biquge365.net、52bqg.com、hetushu.com 等笔趣阁类站点
 domain_suffix_set:
+- zongheng.com
 - 0xs.net
 - 52bqg.com
 - 96dushu.com
