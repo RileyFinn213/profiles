@@ -2,3 +2,11 @@
 # 相关域名：rexnow.tv、rexnow.app
 DOMAIN-SUFFIX,rexnow.tv
 DOMAIN-SUFFIX,updates.rexnow.app
+
+# Rex observed auxiliary services; proxy path preferred in limited public HEAD comparison.
+# Exact hosts only; full authenticated API/playback validation pending.
+DOMAIN,api.theintrodb.org
+DOMAIN,api.introdb.app
+DOMAIN,playback.theotherdb.org
+DOMAIN,next.xifanacg.com
+DOMAIN,subhd.one
