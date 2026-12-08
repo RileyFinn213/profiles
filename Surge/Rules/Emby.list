@@ -1,13 +1,21 @@
 # 用途：Emby 媒体服务器分流
 # 相关域名：各 Emby 服务器域名（okemby.org、origamiart.uk 等）
+# Rex observed: emby101.origamiart.uk:443; user-selected Origami playback transferred 151742761 bytes in one connection.
 DOMAIN-SUFFIX,origamiart.uk
+# Rex observed: link00.okemby.org:8443; media connection transferred 854286772 bytes.
 DOMAIN-SUFFIX,okemby.org
+# Rex observed server endpoint: emby.sadchicktv.com:443; playback not separately verified.
 DOMAIN-SUFFIX,sadchicktv.com
+# Rex observed server endpoint: emby.chapanda.site:443; some connections received zero bytes.
 DOMAIN-SUFFIX,chapanda.site
+# Rex observed server endpoint: media.nijigem.by:443.
 DOMAIN-SUFFIX,nijigem.by
+# Rex observed server endpoint: cf.imetyou.top:443.
 DOMAIN-SUFFIX,imetyou.top
 DOMAIN-SUFFIX,28.ai
+# Rex observed server endpoint: test.28.al:443.
 DOMAIN-SUFFIX,28.al
+# Rex observed server endpoint: eb.zzm.li:443.
 DOMAIN-SUFFIX,zzm.li
 DOMAIN-SUFFIX,xying1314.xyz
 DOMAIN,dmbus.cc
