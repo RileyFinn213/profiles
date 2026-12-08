@@ -1,0 +1,9 @@
+{
+  "upstream": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt",
+  "entries": 26659,
+  "sha256_domainset": "fb648964f8314187aaf82d9f9f5068dbe3de10a28aaddd97a1a4ab91d96069c5",
+  "before_commit": "a500bbfe32289dae76074f4728a3f3bef18117a5",
+  "compatibility": "Proxy.list remains RULE-SET; Proxy.domainset uses DOMAIN-SET",
+  "tests": "25 representative routing checks; benchmarks 263172ns and 206967ns",
+  "limitations": "Routing samples only, not universal functional coverage. Domestic precedence retained; 134 exact overlaps observed before merge."
+}
