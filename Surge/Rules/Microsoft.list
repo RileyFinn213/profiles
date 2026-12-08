@@ -1,4 +1,6 @@
-# OFFLINE CANDIDATE - NOT DEPLOYED. Domain-only; not coverage-equivalent.
+# Restored core/regional service coverage; archive-supported, not every endpoint function-tested
+DOMAIN-SUFFIX,1drv.com
+DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,aadrm.com
 DOMAIN-SUFFIX,acompli.com
 DOMAIN-SUFFIX,acompli.net
@@ -18,12 +20,15 @@ DOMAIN-SUFFIX,bingapis.com
 DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,cloudappsecurity.com
 DOMAIN-SUFFIX,docs.com
+DOMAIN-SUFFIX,edgeservices.bing.com.edgekey.net
 DOMAIN-SUFFIX,gfx.ms
 DOMAIN-SUFFIX,hotmail.com
 DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,live.net
 DOMAIN-SUFFIX,lync.com
 DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,microsoftidentity.com
+DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,msappproxy.net
 DOMAIN-SUFFIX,msauth.net
 DOMAIN-SUFFIX,msauthimages.net
@@ -32,7 +37,9 @@ DOMAIN-SUFFIX,msedge.net
 DOMAIN-SUFFIX,msft.net
 DOMAIN-SUFFIX,msftauth.net
 DOMAIN-SUFFIX,msftauthimages.net
+DOMAIN-SUFFIX,msftconnecttest.com
 DOMAIN-SUFFIX,msftidentity.com
+DOMAIN-SUFFIX,msftstatic.com
 DOMAIN-SUFFIX,msidentity.com
 DOMAIN-SUFFIX,msn.cn
 DOMAIN-SUFFIX,msn.com
@@ -52,12 +59,14 @@ DOMAIN-SUFFIX,onenote.net
 DOMAIN-SUFFIX,onestore.ms
 DOMAIN-SUFFIX,outlook.com
 DOMAIN-SUFFIX,outlookmobile.com
+DOMAIN-SUFFIX,passport.net
 DOMAIN-SUFFIX,phonefactor.net
 DOMAIN-SUFFIX,powershellgallery.com
 DOMAIN-SUFFIX,sfbassets.com
 DOMAIN-SUFFIX,sfx.ms
 DOMAIN-SUFFIX,sharepoint.com
 DOMAIN-SUFFIX,sharepointonline.com
+DOMAIN-SUFFIX,skydrive.lnk.to
 DOMAIN-SUFFIX,skype.com
 DOMAIN-SUFFIX,skypeassets.com
 DOMAIN-SUFFIX,skypeforbusiness.com
@@ -78,4 +87,3 @@ DOMAIN-SUFFIX,xboxlive.com
 DOMAIN-SUFFIX,xboxservices.com
 DOMAIN-SUFFIX,yammer.com
 DOMAIN-SUFFIX,yammerusercontent.com
-DOMAIN-SUFFIX,microsoftonline.com

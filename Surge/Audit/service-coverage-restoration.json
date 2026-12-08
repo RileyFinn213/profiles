@@ -1,0 +1,24 @@
+{
+  "previous_main": "0a90e4142ed38795276ea6eb299dbab1d265dc92",
+  "counts": {
+    "TikTok": 25,
+    "Apple": 27,
+    "YouTube": 168,
+    "Spotify": 19,
+    "PayPal": 5,
+    "Microsoft": 88,
+    "Netflix": 24,
+    "Google": 204
+  },
+  "method": "Functional regional/authentication/CDN restoration. Shared infrastructure not blindly restored.",
+  "limitations": [
+    "AI gaps remain under review",
+    "IP-only coverage remains under review",
+    "No full login/playback functional tests"
+  ],
+  "payment_services_deferred": [
+    "braintreegateway.com",
+    "braintreepayments.com",
+    "venmo.com"
+  ]
+}

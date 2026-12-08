@@ -1,5 +1,6 @@
-# OFFLINE CANDIDATE - NOT DEPLOYED. Domain-only; not coverage-equivalent.
+# Restored core/regional service coverage; archive-supported, not every endpoint function-tested
 DOMAIN-SUFFIX,paypal-mktg.com
 DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypal.com.cn
 DOMAIN-SUFFIX,paypal.me
 DOMAIN-SUFFIX,paypalobjects.com
