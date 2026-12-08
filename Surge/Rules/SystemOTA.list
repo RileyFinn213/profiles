@@ -1,0 +1,8 @@
+# OTA only: does not intentionally block OCSP/certification/diagnostics
+DOMAIN,mesu.apple.com
+DOMAIN,gdmf.apple.com
+DOMAIN,swscan.apple.com
+DOMAIN,swdownload.apple.com
+DOMAIN,swcdn.apple.com
+DOMAIN,swdist.apple.com
+DOMAIN,swquery.apple.com

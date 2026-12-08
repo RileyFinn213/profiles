@@ -1,6 +1,6 @@
 {
-  "categories": 26,
-  "generated_files": 182,
+  "categories": 28,
+  "generated_files": 196,
   "counts": {
     "OpenAI": {
       "source": "Surge/Rules/OpenAI.list",
@@ -204,13 +204,13 @@
     },
     "China": {
       "source": "Surge/Rules/China.list",
-      "source_rules": 1483,
-      "Loon": 1483,
-      "Stash": 1483,
-      "FlClash": 1483,
-      "Egern_normal": 1483,
+      "source_rules": 109558,
+      "Loon": 109558,
+      "Stash": 109558,
+      "FlClash": 109558,
+      "Egern_normal": 109558,
       "Egern_no_resolve": 0,
-      "QuantumultX": 1483
+      "QuantumultX": 109558
     },
     "Direct-Exceptions": {
       "source": "Surge/Rules/Direct-Exceptions.domainset",
@@ -261,6 +261,26 @@
       "Egern_normal": 3,
       "Egern_no_resolve": 0,
       "QuantumultX": 3
+    },
+    "rejectAd": {
+      "source": "Surge/Rules/rejectAd.list",
+      "source_rules": 1997,
+      "Loon": 1997,
+      "Stash": 1997,
+      "FlClash": 1997,
+      "Egern_normal": 1997,
+      "Egern_no_resolve": 0,
+      "QuantumultX": 1997
+    },
+    "SystemOTA": {
+      "source": "Surge/Rules/SystemOTA.list",
+      "source_rules": 7,
+      "Loon": 7,
+      "Stash": 7,
+      "FlClash": 7,
+      "Egern_normal": 7,
+      "Egern_no_resolve": 0,
+      "QuantumultX": 7
     }
   },
   "limitations": [

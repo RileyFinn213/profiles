@@ -1,3 +1,5 @@
-# 用途：Apple 系统更新（OTA）分流（no-resolve 版）
-# 相关域名：mesu.apple.com、gdmf.apple.com、appldnld.apple.com 等
-no_resolve: true
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/SystemOTA.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "no_resolve": true
+}
