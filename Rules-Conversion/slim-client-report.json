@@ -1,6 +1,6 @@
 {
-  "categories": 28,
-  "generated_files": 196,
+  "categories": 29,
+  "generated_files": 203,
   "counts": {
     "OpenAI": {
       "source": "Surge/Rules/OpenAI.list",
@@ -104,13 +104,13 @@
     },
     "Microsoft": {
       "source": "Surge/Rules/Microsoft.list",
-      "source_rules": 79,
-      "Loon": 79,
-      "Stash": 79,
-      "FlClash": 79,
-      "Egern_normal": 79,
+      "source_rules": 80,
+      "Loon": 80,
+      "Stash": 80,
+      "FlClash": 80,
+      "Egern_normal": 80,
       "Egern_no_resolve": 0,
-      "QuantumultX": 79
+      "QuantumultX": 80
     },
     "Apple": {
       "source": "Surge/Rules/Apple.list",
@@ -281,6 +281,16 @@
       "Egern_normal": 7,
       "Egern_no_resolve": 0,
       "QuantumultX": 7
+    },
+    "LAN": {
+      "source": "Surge/Rules/LAN.list",
+      "source_rules": 16,
+      "Loon": 16,
+      "Stash": 16,
+      "FlClash": 16,
+      "Egern_normal": 5,
+      "Egern_no_resolve": 11,
+      "QuantumultX": 16
     }
   },
   "limitations": [

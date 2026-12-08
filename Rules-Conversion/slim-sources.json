@@ -1,5 +1,5 @@
 {
-  "source_commit": "8830c6d12186c19bb56f822b68f44ce62f4001da",
+  "source_commit": "459c848774ad4ff1effec3d640a2090953c52459",
   "sources": [
     "Surge/Rules/OpenAI.list",
     "Surge/Rules/Claude.list",
@@ -28,7 +28,8 @@
     "Surge/Rules/SubStore.list",
     "Surge/Rules/Bahamut.list",
     "Surge/Rules/rejectAd.list",
-    "Surge/Rules/SystemOTA.list"
+    "Surge/Rules/SystemOTA.list",
+    "Surge/Rules/LAN.list"
   ],
   "scope": "Active curated category resources; custom Emby/TMDB/Rex/Reading retained separately"
 }
