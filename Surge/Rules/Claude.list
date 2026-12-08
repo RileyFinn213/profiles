@@ -1,4 +1,4 @@
-# OFFLINE CANDIDATE - NOT DEPLOYED. Domain-only; not coverage-equivalent.
+# Functional AI domain coverage restored; no blanket shared-cloud IP/ASN rules
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
@@ -10,3 +10,4 @@ DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claude-files.com

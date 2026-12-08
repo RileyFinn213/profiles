@@ -1,0 +1,25 @@
+{
+  "previous_commit": "21931b0b7801e71e4e23cf2e0b7e0f7b912ce470",
+  "counts": {
+    "OpenAI": 17,
+    "Claude": 12,
+    "Gemini": 42,
+    "AI-Other": 110
+  },
+  "candidate_additions_before_dedup": 110,
+  "routing_checks": "34/34 passed",
+  "benchmarks_ns": [
+    284302,
+    216267
+  ],
+  "sources": [
+    "pre-slim archive c0b321eaf09b005ae7f4c11aa3e6ac15533dcfb2",
+    "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps"
+  ],
+  "pending": [
+    "shared third-party login/payment dependencies: no blanket AI route",
+    "ChatGPT voice official 849-prefix snapshot: not enabled; scope UDP3478 and real test needed",
+    "authenticated login/upload/voice and media playback not exercised"
+  ],
+  "recent_ip_only": "Telegram and DoH classified; server management FINAL retained; no observed AI IP-only miss in current recent window"
+}
