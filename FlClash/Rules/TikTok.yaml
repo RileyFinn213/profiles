@@ -1,20 +1,17 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/TikTok.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,muscdn.com",
-    "DOMAIN-SUFFIX,musical.ly",
-    "DOMAIN-SUFFIX,tik-tokapi.com",
-    "DOMAIN-SUFFIX,tiktok.com",
-    "DOMAIN-SUFFIX,tiktokcdn-com.akamaized.net",
-    "DOMAIN-SUFFIX,tiktokcdn-eu.com",
-    "DOMAIN-SUFFIX,tiktokcdn-eu.net",
-    "DOMAIN-SUFFIX,tiktokcdn-in.com",
-    "DOMAIN-SUFFIX,tiktokcdn-us.com",
-    "DOMAIN-SUFFIX,tiktokcdn.com",
-    "DOMAIN-SUFFIX,tiktokv.com",
-    "DOMAIN-SUFFIX,tiktokv.eu",
-    "DOMAIN-SUFFIX,tiktokv.us",
-    "DOMAIN-SUFFIX,ttwstatic.com"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,muscdn.com"
+  - "DOMAIN-SUFFIX,musical.ly"
+  - "DOMAIN-SUFFIX,tik-tokapi.com"
+  - "DOMAIN-SUFFIX,tiktok.com"
+  - "DOMAIN-SUFFIX,tiktokcdn-com.akamaized.net"
+  - "DOMAIN-SUFFIX,tiktokcdn-eu.com"
+  - "DOMAIN-SUFFIX,tiktokcdn-eu.net"
+  - "DOMAIN-SUFFIX,tiktokcdn-in.com"
+  - "DOMAIN-SUFFIX,tiktokcdn-us.com"
+  - "DOMAIN-SUFFIX,tiktokcdn.com"
+  - "DOMAIN-SUFFIX,tiktokv.com"
+  - "DOMAIN-SUFFIX,tiktokv.eu"
+  - "DOMAIN-SUFFIX,tiktokv.us"
+  - "DOMAIN-SUFFIX,ttwstatic.com"

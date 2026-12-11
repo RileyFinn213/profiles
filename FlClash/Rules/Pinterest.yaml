@@ -1,10 +1,7 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Pinterest.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,pinterest.com",
-    "DOMAIN-SUFFIX,pinimg.com",
-    "DOMAIN-SUFFIX,pinit.com",
-    "DOMAIN-SUFFIX,pin.it"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,pinterest.com"
+  - "DOMAIN-SUFFIX,pinimg.com"
+  - "DOMAIN-SUFFIX,pinit.com"
+  - "DOMAIN-SUFFIX,pin.it"

@@ -1,11 +1,8 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Github.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,github.com",
-    "DOMAIN-SUFFIX,github.io",
-    "DOMAIN-SUFFIX,githubapp.com",
-    "DOMAIN-SUFFIX,githubassets.com",
-    "DOMAIN-SUFFIX,githubusercontent.com"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,github.com"
+  - "DOMAIN-SUFFIX,github.io"
+  - "DOMAIN-SUFFIX,githubapp.com"
+  - "DOMAIN-SUFFIX,githubassets.com"
+  - "DOMAIN-SUFFIX,githubusercontent.com"

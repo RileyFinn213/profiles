@@ -1,10 +1,7 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/PayPal.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,paypal-mktg.com",
-    "DOMAIN-SUFFIX,paypal.com",
-    "DOMAIN-SUFFIX,paypal.me",
-    "DOMAIN-SUFFIX,paypalobjects.com"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,paypal-mktg.com"
+  - "DOMAIN-SUFFIX,paypal.com"
+  - "DOMAIN-SUFFIX,paypal.me"
+  - "DOMAIN-SUFFIX,paypalobjects.com"

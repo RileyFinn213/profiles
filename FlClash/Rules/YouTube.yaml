@@ -1,20 +1,17 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/YouTube.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN,youtubei.googleapis.com",
-    "DOMAIN,yt3.ggpht.com",
-    "DOMAIN,yt3.googleusercontent.com",
-    "DOMAIN-SUFFIX,googlevideo.com",
-    "DOMAIN-SUFFIX,withyoutube.com",
-    "DOMAIN-SUFFIX,youtu.be",
-    "DOMAIN-SUFFIX,youtube-nocookie.com",
-    "DOMAIN-SUFFIX,youtube.com",
-    "DOMAIN-SUFFIX,youtube.googleapis.com",
-    "DOMAIN-SUFFIX,youtubeeducation.com",
-    "DOMAIN-SUFFIX,youtubegaming.com",
-    "DOMAIN-SUFFIX,youtubekids.com",
-    "DOMAIN-SUFFIX,yt.be",
-    "DOMAIN-SUFFIX,ytimg.com"
-  ]
-}
+payload:
+  - "DOMAIN,youtubei.googleapis.com"
+  - "DOMAIN,yt3.ggpht.com"
+  - "DOMAIN,yt3.googleusercontent.com"
+  - "DOMAIN-SUFFIX,googlevideo.com"
+  - "DOMAIN-SUFFIX,withyoutube.com"
+  - "DOMAIN-SUFFIX,youtu.be"
+  - "DOMAIN-SUFFIX,youtube-nocookie.com"
+  - "DOMAIN-SUFFIX,youtube.com"
+  - "DOMAIN-SUFFIX,youtube.googleapis.com"
+  - "DOMAIN-SUFFIX,youtubeeducation.com"
+  - "DOMAIN-SUFFIX,youtubegaming.com"
+  - "DOMAIN-SUFFIX,youtubekids.com"
+  - "DOMAIN-SUFFIX,yt.be"
+  - "DOMAIN-SUFFIX,ytimg.com"

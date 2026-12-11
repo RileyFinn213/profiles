@@ -1,15 +1,12 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Pixiv.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,booth.pm",
-    "DOMAIN-SUFFIX,comic-art.com",
-    "DOMAIN-SUFFIX,fanbox.cc",
-    "DOMAIN-SUFFIX,pixiv.co.jp",
-    "DOMAIN-SUFFIX,pixiv.me",
-    "DOMAIN-SUFFIX,pixiv.net",
-    "DOMAIN-SUFFIX,pixiv.net.co",
-    "DOMAIN-SUFFIX,pixiv.org",
-    "DOMAIN-SUFFIX,pximg.net"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,booth.pm"
+  - "DOMAIN-SUFFIX,comic-art.com"
+  - "DOMAIN-SUFFIX,fanbox.cc"
+  - "DOMAIN-SUFFIX,pixiv.co.jp"
+  - "DOMAIN-SUFFIX,pixiv.me"
+  - "DOMAIN-SUFFIX,pixiv.net"
+  - "DOMAIN-SUFFIX,pixiv.net.co"
+  - "DOMAIN-SUFFIX,pixiv.org"
+  - "DOMAIN-SUFFIX,pximg.net"

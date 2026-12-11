@@ -1,9 +1,6 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Epic.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,epicgames.com",
-    "DOMAIN-SUFFIX,epicgames.dev",
-    "DOMAIN-SUFFIX,unrealengine.com"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,epicgames.com"
+  - "DOMAIN-SUFFIX,epicgames.dev"
+  - "DOMAIN-SUFFIX,unrealengine.com"

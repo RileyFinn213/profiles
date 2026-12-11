@@ -1,12 +1,9 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/PlayStation.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,playstation.com",
-    "DOMAIN-SUFFIX,playstation.net",
-    "DOMAIN-SUFFIX,playstationnetwork.com",
-    "DOMAIN-SUFFIX,sonyentertainmentnetwork.com",
-    "DOMAIN-SUFFIX,psn.com",
-    "DOMAIN-SUFFIX,scestatic.com"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,playstation.com"
+  - "DOMAIN-SUFFIX,playstation.net"
+  - "DOMAIN-SUFFIX,playstationnetwork.com"
+  - "DOMAIN-SUFFIX,sonyentertainmentnetwork.com"
+  - "DOMAIN-SUFFIX,psn.com"
+  - "DOMAIN-SUFFIX,scestatic.com"

@@ -1,10 +1,7 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Reddit.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,redditmedia.com",
-    "DOMAIN-SUFFIX,redd.it",
-    "DOMAIN-SUFFIX,reddit.com",
-    "DOMAIN-SUFFIX,redditstatic.com"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,redditmedia.com"
+  - "DOMAIN-SUFFIX,redd.it"
+  - "DOMAIN-SUFFIX,reddit.com"
+  - "DOMAIN-SUFFIX,redditstatic.com"

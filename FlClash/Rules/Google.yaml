@@ -1,38 +1,35 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Google.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,1e100.net",
-    "DOMAIN-SUFFIX,2mdn.net",
-    "DOMAIN-SUFFIX,ai.dev",
-    "DOMAIN-SUFFIX,ai.studio",
-    "DOMAIN-SUFFIX,apigee.com",
-    "DOMAIN-SUFFIX,app-measurement.net",
-    "DOMAIN-SUFFIX,blogger.com",
-    "DOMAIN-SUFFIX,c.gle",
-    "DOMAIN-SUFFIX,deepmind.com",
-    "DOMAIN-SUFFIX,g.co",
-    "DOMAIN-SUFFIX,ggpht.com",
-    "DOMAIN-SUFFIX,gmail.com",
-    "DOMAIN-SUFFIX,goo.gl",
-    "DOMAIN-SUFFIX,google.com",
-    "DOMAIN-SUFFIX,googleapis.cn",
-    "DOMAIN-SUFFIX,googleapis.com",
-    "DOMAIN-SUFFIX,googledrive.com",
-    "DOMAIN-SUFFIX,googlemail.com",
-    "DOMAIN-SUFFIX,googleusercontent.com",
-    "DOMAIN-SUFFIX,gstatic.cn",
-    "DOMAIN-SUFFIX,gstatic.com",
-    "DOMAIN-SUFFIX,gvt0.com",
-    "DOMAIN-SUFFIX,gvt1.com",
-    "DOMAIN-SUFFIX,gvt2.com",
-    "DOMAIN-SUFFIX,gvt3.com",
-    "DOMAIN-SUFFIX,tenor.com",
-    "DOMAIN-SUFFIX,xn--ngstr-lra8j.com",
-    "DOMAIN-SUFFIX,youtu.be",
-    "DOMAIN-SUFFIX,youtube-nocookie.com",
-    "DOMAIN-SUFFIX,youtube.com",
-    "DOMAIN-SUFFIX,yt.be",
-    "DOMAIN-SUFFIX,ytimg.com"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,1e100.net"
+  - "DOMAIN-SUFFIX,2mdn.net"
+  - "DOMAIN-SUFFIX,ai.dev"
+  - "DOMAIN-SUFFIX,ai.studio"
+  - "DOMAIN-SUFFIX,apigee.com"
+  - "DOMAIN-SUFFIX,app-measurement.net"
+  - "DOMAIN-SUFFIX,blogger.com"
+  - "DOMAIN-SUFFIX,c.gle"
+  - "DOMAIN-SUFFIX,deepmind.com"
+  - "DOMAIN-SUFFIX,g.co"
+  - "DOMAIN-SUFFIX,ggpht.com"
+  - "DOMAIN-SUFFIX,gmail.com"
+  - "DOMAIN-SUFFIX,goo.gl"
+  - "DOMAIN-SUFFIX,google.com"
+  - "DOMAIN-SUFFIX,googleapis.cn"
+  - "DOMAIN-SUFFIX,googleapis.com"
+  - "DOMAIN-SUFFIX,googledrive.com"
+  - "DOMAIN-SUFFIX,googlemail.com"
+  - "DOMAIN-SUFFIX,googleusercontent.com"
+  - "DOMAIN-SUFFIX,gstatic.cn"
+  - "DOMAIN-SUFFIX,gstatic.com"
+  - "DOMAIN-SUFFIX,gvt0.com"
+  - "DOMAIN-SUFFIX,gvt1.com"
+  - "DOMAIN-SUFFIX,gvt2.com"
+  - "DOMAIN-SUFFIX,gvt3.com"
+  - "DOMAIN-SUFFIX,tenor.com"
+  - "DOMAIN-SUFFIX,xn--ngstr-lra8j.com"
+  - "DOMAIN-SUFFIX,youtu.be"
+  - "DOMAIN-SUFFIX,youtube-nocookie.com"
+  - "DOMAIN-SUFFIX,youtube.com"
+  - "DOMAIN-SUFFIX,yt.be"
+  - "DOMAIN-SUFFIX,ytimg.com"

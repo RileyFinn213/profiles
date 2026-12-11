@@ -1,13 +1,10 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/HBO.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,hbo.com",
-    "DOMAIN-SUFFIX,hbogo.com",
-    "DOMAIN-SUFFIX,hbomax.com",
-    "DOMAIN-SUFFIX,hbomaxcdn.com",
-    "DOMAIN-SUFFIX,hbonow.com",
-    "DOMAIN-SUFFIX,max.com",
-    "DOMAIN-SUFFIX,maxgo.com"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,hbo.com"
+  - "DOMAIN-SUFFIX,hbogo.com"
+  - "DOMAIN-SUFFIX,hbomax.com"
+  - "DOMAIN-SUFFIX,hbomaxcdn.com"
+  - "DOMAIN-SUFFIX,hbonow.com"
+  - "DOMAIN-SUFFIX,max.com"
+  - "DOMAIN-SUFFIX,maxgo.com"

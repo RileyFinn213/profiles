@@ -1,12 +1,9 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Twitch.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,ext-twitch.tv",
-    "DOMAIN-SUFFIX,jtvnw.net",
-    "DOMAIN-SUFFIX,ttvnw.net",
-    "DOMAIN-SUFFIX,twitch-ext.rootonline.de",
-    "DOMAIN-SUFFIX,twitch.tv",
-    "DOMAIN-SUFFIX,twitchcdn.net"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,ext-twitch.tv"
+  - "DOMAIN-SUFFIX,jtvnw.net"
+  - "DOMAIN-SUFFIX,ttvnw.net"
+  - "DOMAIN-SUFFIX,twitch-ext.rootonline.de"
+  - "DOMAIN-SUFFIX,twitch.tv"
+  - "DOMAIN-SUFFIX,twitchcdn.net"

@@ -1,9 +1,6 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/BiliIntl.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,bilibili.tv",
-    "DOMAIN-SUFFIX,biliintl.co",
-    "DOMAIN,apiintl.biliapi.net"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,bilibili.tv"
+  - "DOMAIN-SUFFIX,biliintl.co"
+  - "DOMAIN,apiintl.biliapi.net"

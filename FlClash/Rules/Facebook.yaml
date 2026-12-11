@@ -1,11 +1,8 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Facebook.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,facebook.com",
-    "DOMAIN-SUFFIX,fb.com",
-    "DOMAIN-SUFFIX,fb.me",
-    "DOMAIN-SUFFIX,fbcdn.com",
-    "DOMAIN-SUFFIX,fbcdn.net"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,facebook.com"
+  - "DOMAIN-SUFFIX,fb.com"
+  - "DOMAIN-SUFFIX,fb.me"
+  - "DOMAIN-SUFFIX,fbcdn.com"
+  - "DOMAIN-SUFFIX,fbcdn.net"

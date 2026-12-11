@@ -1,12 +1,9 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Discord.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,discord.co",
-    "DOMAIN-SUFFIX,discord.com",
-    "DOMAIN-SUFFIX,discord.gg",
-    "DOMAIN-SUFFIX,discord.media",
-    "DOMAIN-SUFFIX,discordapp.com",
-    "DOMAIN-SUFFIX,discordapp.net"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,discord.co"
+  - "DOMAIN-SUFFIX,discord.com"
+  - "DOMAIN-SUFFIX,discord.gg"
+  - "DOMAIN-SUFFIX,discord.media"
+  - "DOMAIN-SUFFIX,discordapp.com"
+  - "DOMAIN-SUFFIX,discordapp.net"

@@ -1,18 +1,15 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Disney+.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,bam.nr-data.net",
-    "DOMAIN-SUFFIX,bamgrid.com",
-    "DOMAIN-SUFFIX,cdn.registerdisney.go.com",
-    "DOMAIN-SUFFIX,disney-plus.net",
-    "DOMAIN-SUFFIX,disney-portal.my.onetrust.com",
-    "DOMAIN-SUFFIX,disney.demdex.net",
-    "DOMAIN-SUFFIX,disney.my.sentry.io",
-    "DOMAIN-SUFFIX,disneyplus.bn5x.net",
-    "DOMAIN-SUFFIX,disneyplus.com",
-    "DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net",
-    "DOMAIN-SUFFIX,disneystreaming.com",
-    "DOMAIN-SUFFIX,dssott.com"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,bam.nr-data.net"
+  - "DOMAIN-SUFFIX,bamgrid.com"
+  - "DOMAIN-SUFFIX,cdn.registerdisney.go.com"
+  - "DOMAIN-SUFFIX,disney-plus.net"
+  - "DOMAIN-SUFFIX,disney-portal.my.onetrust.com"
+  - "DOMAIN-SUFFIX,disney.demdex.net"
+  - "DOMAIN-SUFFIX,disney.my.sentry.io"
+  - "DOMAIN-SUFFIX,disneyplus.bn5x.net"
+  - "DOMAIN-SUFFIX,disneyplus.com"
+  - "DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net"
+  - "DOMAIN-SUFFIX,disneystreaming.com"
+  - "DOMAIN-SUFFIX,dssott.com"

@@ -1,9 +1,6 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/AppleTV.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN,np-edge.itunes.apple.com",
-    "DOMAIN,play-edge.itunes.apple.com",
-    "DOMAIN-SUFFIX,tv.apple.com"
-  ]
-}
+payload:
+  - "DOMAIN,np-edge.itunes.apple.com"
+  - "DOMAIN,play-edge.itunes.apple.com"
+  - "DOMAIN-SUFFIX,tv.apple.com"

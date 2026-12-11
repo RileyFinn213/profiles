@@ -1,9 +1,6 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Bahamut.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,bahamut.akamaized.net",
-    "DOMAIN-SUFFIX,bahamut.com.tw",
-    "DOMAIN-SUFFIX,gamer.com.tw"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,bahamut.akamaized.net"
+  - "DOMAIN-SUFFIX,bahamut.com.tw"
+  - "DOMAIN-SUFFIX,gamer.com.tw"

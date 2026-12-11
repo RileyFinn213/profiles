@@ -1,13 +1,10 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/SystemOTA.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN,mesu.apple.com",
-    "DOMAIN,gdmf.apple.com",
-    "DOMAIN,swscan.apple.com",
-    "DOMAIN,swdownload.apple.com",
-    "DOMAIN,swcdn.apple.com",
-    "DOMAIN,swdist.apple.com",
-    "DOMAIN,swquery.apple.com"
-  ]
-}
+payload:
+  - "DOMAIN,mesu.apple.com"
+  - "DOMAIN,gdmf.apple.com"
+  - "DOMAIN,swscan.apple.com"
+  - "DOMAIN,swdownload.apple.com"
+  - "DOMAIN,swcdn.apple.com"
+  - "DOMAIN,swdist.apple.com"
+  - "DOMAIN,swquery.apple.com"

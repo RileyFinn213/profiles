@@ -1,12 +1,9 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Whatsapp.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN-SUFFIX,wa.me",
-    "DOMAIN-SUFFIX,whatsapp.com",
-    "DOMAIN-SUFFIX,whatsapp.net",
-    "DOMAIN-SUFFIX,whatsapp.biz",
-    "DOMAIN-SUFFIX,whatsappbrand.com",
-    "DOMAIN-SUFFIX,whatsappbusiness.com"
-  ]
-}
+payload:
+  - "DOMAIN-SUFFIX,wa.me"
+  - "DOMAIN-SUFFIX,whatsapp.com"
+  - "DOMAIN-SUFFIX,whatsapp.net"
+  - "DOMAIN-SUFFIX,whatsapp.biz"
+  - "DOMAIN-SUFFIX,whatsappbrand.com"
+  - "DOMAIN-SUFFIX,whatsappbusiness.com"

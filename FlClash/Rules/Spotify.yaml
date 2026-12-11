@@ -1,19 +1,16 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Spotify.list
 # Generated from published slim rules; keep upstream attribution.
-{
-  "payload": [
-    "DOMAIN,audio4-ak-spotify-com.akamaized.net",
-    "DOMAIN,heads-ak-spotify-com.akamaized.net",
-    "DOMAIN,spotify.map.fastly.net",
-    "DOMAIN,spotify.map.fastlylb.net",
-    "DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net",
-    "DOMAIN-SUFFIX,pscdn.co",
-    "DOMAIN-SUFFIX,scdn.co",
-    "DOMAIN-SUFFIX,spoti.fi",
-    "DOMAIN-SUFFIX,spotify-com.akamaized.net",
-    "DOMAIN-SUFFIX,spotify.com",
-    "DOMAIN-SUFFIX,spotify.link",
-    "DOMAIN-SUFFIX,spotifycdn.com",
-    "DOMAIN-SUFFIX,spotifycdn.net"
-  ]
-}
+payload:
+  - "DOMAIN,audio4-ak-spotify-com.akamaized.net"
+  - "DOMAIN,heads-ak-spotify-com.akamaized.net"
+  - "DOMAIN,spotify.map.fastly.net"
+  - "DOMAIN,spotify.map.fastlylb.net"
+  - "DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net"
+  - "DOMAIN-SUFFIX,pscdn.co"
+  - "DOMAIN-SUFFIX,scdn.co"
+  - "DOMAIN-SUFFIX,spoti.fi"
+  - "DOMAIN-SUFFIX,spotify-com.akamaized.net"
+  - "DOMAIN-SUFFIX,spotify.com"
+  - "DOMAIN-SUFFIX,spotify.link"
+  - "DOMAIN-SUFFIX,spotifycdn.com"
+  - "DOMAIN-SUFFIX,spotifycdn.net"
