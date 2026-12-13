@@ -1,6 +1,6 @@
 // Display adapted from xiao-vvv/surge-dstatus-panel (MIT); see komari-vps-LICENSE.txt.
 const a = Object.fromEntries(String($argument || '').split('&').map(x => {const i=x.indexOf('=');return [x.slice(0,i),x.slice(i+1)];}));
-const key='komari-vps-v2:'+a.url, now=Date.now();
+const key='komari-vps-v3:'+a.url, now=Date.now();
 const colors={good:'#34C759',alert:'#FF9500',error:'#FF3B30',info:'#8E8E93'};
 function out(title,lines,state,icon){$done({title,content:lines.join('\n'),icon,'icon-color':colors[state]});}
 function read(){try{return JSON.parse($persistentStore.read(key)||'null');}catch(_){return null;}}
@@ -21,9 +21,9 @@ function draw(rows,stale){
   return out(`VPS ${rows.length-off.length}/${rows.length} 在线`,lines.concat(tail),off.length?'error':warn||stale?'alert':'good','globe.asia.australia.fill');
  }
  const r=rows.find(x=>x.name===a.node);if(!r)return out(a.node,['未找到节点'],'info','tray');
- const lines=[],div=r.name==='DR'?1e9:2**30,unit=r.name==='DR'?'GB':'GiB',pr=ratio(r);
+ const lines=[],div=1e9,unit='GB',pr=ratio(r);
  if(!fresh(r))lines.push('最近 5 分钟无上报');
- lines.push((pr===null?'流量未上报':`流量 ${(r.used/div).toFixed(2)} / ${r.limit/div} ${unit} (${pr.toFixed(1)}%)`)+(r.resetDay?` · ${r.resetDay}日重置`:''));
+ lines.push((pr===null?'流量未上报':`流量 ${Number((r.used/div).toFixed(3))} / ${r.limit/div} ${unit} (${pr.toFixed(1)}%)`)+(r.resetDay?` · ${r.resetDay}日重置`:''));
  lines.push(`CPU ${pct(r.cpu)} · 内存 ${pct(r.mem)} · 磁盘 ${pct(r.disk)}`,`↑ ${speed(r.up)}  ↓ ${speed(r.down)}`);
  const billing=[];if(r.expiry)billing.push(`${r.expiry} 到期`);if(Number.isFinite(r.price))billing.push(`${r.currency||''}${r.price}${r.cycle===365?'/年':r.cycle>0?'/'+r.cycle+'天':''}`);if(billing.length)lines.push(billing.join(' · '));
  const flag={AWS:'🇸🇬',PC:'🇩🇪',DR:'🇺🇸'}[r.name]||'';const warn=hot(r)||high(r)||remaining(r)<=14||stale;
