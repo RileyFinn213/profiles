@@ -184,13 +184,13 @@
     },
     "Speedtest": {
       "source": "Surge/Rules/Speedtest.list",
-      "source_rules": 60,
-      "Loon": 60,
-      "Stash": 60,
-      "FlClash": 60,
-      "Egern_normal": 60,
+      "source_rules": 61,
+      "Loon": 61,
+      "Stash": 61,
+      "FlClash": 61,
+      "Egern_normal": 61,
       "Egern_no_resolve": 0,
-      "QuantumultX": 60
+      "QuantumultX": 61
     },
     "Bilibili": {
       "source": "Surge/Rules/Bilibili.domainset",

@@ -61,3 +61,4 @@ payload:
   - "DOMAIN-SUFFIX,wifiman.com"
   - "DOMAIN-SUFFIX,wifiman.me"
   - "DOMAIN-KEYWORD,speedtest"
+  - "DOMAIN-KEYWORD,ookla"

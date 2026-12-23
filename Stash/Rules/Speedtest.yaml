@@ -61,6 +61,7 @@
     "DOMAIN-SUFFIX,webtest.net",
     "DOMAIN-SUFFIX,wifiman.com",
     "DOMAIN-SUFFIX,wifiman.me",
-    "DOMAIN-KEYWORD,speedtest"
+    "DOMAIN-KEYWORD,speedtest",
+    "DOMAIN-KEYWORD,ookla"
   ]
 }

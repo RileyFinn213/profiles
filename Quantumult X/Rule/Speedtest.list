@@ -61,3 +61,4 @@ host-suffix, webtest.net, proxy
 host-suffix, wifiman.com, proxy
 host-suffix, wifiman.me, proxy
 host-keyword, speedtest, proxy
+host-keyword, ookla, proxy
