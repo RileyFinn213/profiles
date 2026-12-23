@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Speedtest.domainset
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Speedtest.list
 # Generated from published slim rules; keep upstream attribution.
 # Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
 host, 77.testdebit.info, proxy
@@ -60,3 +60,4 @@ host-suffix, speedtestcustom.com, proxy
 host-suffix, webtest.net, proxy
 host-suffix, wifiman.com, proxy
 host-suffix, wifiman.me, proxy
+host-keyword, speedtest, proxy

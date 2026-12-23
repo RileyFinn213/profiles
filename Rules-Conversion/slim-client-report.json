@@ -183,14 +183,14 @@
       "QuantumultX": 839
     },
     "Speedtest": {
-      "source": "Surge/Rules/Speedtest.domainset",
-      "source_rules": 59,
-      "Loon": 59,
-      "Stash": 59,
-      "FlClash": 59,
-      "Egern_normal": 59,
+      "source": "Surge/Rules/Speedtest.list",
+      "source_rules": 60,
+      "Loon": 60,
+      "Stash": 60,
+      "FlClash": 60,
+      "Egern_normal": 60,
       "Egern_no_resolve": 0,
-      "QuantumultX": 59
+      "QuantumultX": 60
     },
     "Bilibili": {
       "source": "Surge/Rules/Bilibili.domainset",

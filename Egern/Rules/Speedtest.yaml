@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Speedtest.domainset
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Speedtest.list
 # Generated from published slim rules; keep upstream attribution.
 {
   "domain_set": [
@@ -63,5 +63,8 @@
     "webtest.net",
     "wifiman.com",
     "wifiman.me"
+  ],
+  "domain_keyword_set": [
+    "speedtest"
   ]
 }

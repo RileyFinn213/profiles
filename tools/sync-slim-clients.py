@@ -4,8 +4,8 @@ import json,ipaddress
 ROOT=Path(__file__).resolve().parents[1]
 manifest=json.loads((ROOT/'Rules-Conversion/slim-sources.json').read_text())
 outputs={};report={}
-maptype={'DOMAIN':'domain','DOMAIN-SUFFIX':'domain_suffix','IP-CIDR':'ip_cidr','IP-CIDR6':'ip_cidr6'}
-qxmap={'DOMAIN':'host','DOMAIN-SUFFIX':'host-suffix','IP-CIDR':'ip-cidr','IP-CIDR6':'ip6-cidr'}
+maptype={'DOMAIN':'domain','DOMAIN-SUFFIX':'domain_suffix','DOMAIN-KEYWORD':'domain_keyword','IP-CIDR':'ip_cidr','IP-CIDR6':'ip_cidr6'}
+qxmap={'DOMAIN':'host','DOMAIN-SUFFIX':'host-suffix','DOMAIN-KEYWORD':'host-keyword','IP-CIDR':'ip-cidr','IP-CIDR6':'ip6-cidr'}
 for rel in manifest['sources']:
  p=ROOT/rel;name=p.stem;rows=[]
  for num,line in enumerate(p.read_text().splitlines(),1):
@@ -32,8 +32,8 @@ for rel in manifest['sources']:
  def put(path,text):outputs[path]=text
  put('Loon/Rules/'+name+'.list',header+'\n'.join(rows)+'\n')
  put('Stash/Rules/'+name+'.list',header+'\n'.join(rows)+'\n')
- for client in ['Stash','FlClash']:
-  put(client+'/Rules/'+name+'.yaml',header+json.dumps({'payload':rows},ensure_ascii=False,indent=2)+'\n')
+ put('Stash/Rules/'+name+'.yaml',header+json.dumps({'payload':rows},ensure_ascii=False,indent=2)+'\n')
+ put('FlClash/Rules/'+name+'.yaml',header+'payload:\n'+'\n'.join('  - '+json.dumps(r,ensure_ascii=False) for r in rows)+'\n')
  put('Egern/Rules/'+name+'.yaml',header+json.dumps(egern,ensure_ascii=False,indent=2)+'\n')
  put('Egern/Rules/'+name+'-no-resolve.yaml',header+json.dumps({'no_resolve':True,**nr},ensure_ascii=False,indent=2)+'\n')
  put('Quantumult X/Rule/'+name+'.list',header+'# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.\n'+'\n'.join(qx)+'\n')

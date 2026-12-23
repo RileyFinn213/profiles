@@ -1,4 +1,4 @@
-# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Speedtest.domainset
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Speedtest.list
 # Generated from published slim rules; keep upstream attribution.
 DOMAIN,77.testdebit.info
 DOMAIN,cdn.nperf.com
@@ -59,3 +59,4 @@ DOMAIN-SUFFIX,speedtestcustom.com
 DOMAIN-SUFFIX,webtest.net
 DOMAIN-SUFFIX,wifiman.com
 DOMAIN-SUFFIX,wifiman.me
+DOMAIN-KEYWORD,speedtest

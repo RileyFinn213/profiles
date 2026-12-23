@@ -19,7 +19,7 @@
     "Surge/Rules/Social.domainset",
     "Surge/Rules/Streaming.domainset",
     "Surge/Rules/Gaming.domainset",
-    "Surge/Rules/Speedtest.domainset",
+    "Surge/Rules/Speedtest.list",
     "Surge/Rules/Bilibili.domainset",
     "Surge/Rules/China.list",
     "Surge/Rules/Direct-Exceptions.domainset",
