@@ -1996,3 +1996,7 @@ DOMAIN-SUFFIX,yuedu.iqiyi.com
 DOMAIN-SUFFIX,zemanta.com
 DOMAIN-SUFFIX,zhengxiaoliu.top
 DOMAIN-SUFFIX,znsv.baidu.com
+# Added 2026-12-23: ad SDKs observed falling through to Final
+DOMAIN-SUFFIX,cas.ai
+DOMAIN-SUFFIX,moloco.com
+DOMAIN-SUFFIX,vungle.com
