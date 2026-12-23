@@ -12,3 +12,4 @@ host-suffix, claude.com, proxy
 host-suffix, claudemcpclient.com, proxy
 host-suffix, claudemcpcontent.com, proxy
 host-suffix, claudeusercontent.com, proxy
+host-suffix, claude-files.com, proxy

@@ -2,6 +2,7 @@
 # Generated from published slim rules; keep upstream attribution.
 {
   "domain_set": [
+    "apple-relay.fastly-edge.com",
     "apple.comscoreresearch.com"
   ],
   "domain_suffix_set": [
@@ -10,19 +11,25 @@
     "apple-dns.net",
     "apple-livephotoskit.com",
     "apple-mapkit.com",
+    "apple.cn",
     "apple.co",
     "apple.com",
     "apple.com.cn",
     "apple.news",
+    "appleimg.com",
     "applemusic.com",
+    "appsto.re",
     "appstore.com",
     "apzones.com",
     "cdn-apple.com",
     "icloud-content.com",
+    "icloud-content.com.cn",
+    "icloud.cn",
     "icloud.com",
     "icloud.com.cn",
     "itunes.com",
     "me.com",
-    "mzstatic.com"
+    "mzstatic.com",
+    "swift.org"
   ]
 }

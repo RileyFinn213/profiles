@@ -11,6 +11,13 @@
     "DOMAIN-SUFFIX,oaiusercontent.com",
     "DOMAIN-SUFFIX,openai.com",
     "DOMAIN-SUFFIX,openaiapi-site.azureedge.net",
-    "DOMAIN-SUFFIX,sora.com"
+    "DOMAIN-SUFFIX,sora.com",
+    "DOMAIN-SUFFIX,oaistatsig.com",
+    "DOMAIN-SUFFIX,searchgpt.com",
+    "DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net",
+    "DOMAIN,cdn.openaimerge.com",
+    "DOMAIN,openaicom.imgix.net",
+    "DOMAIN,openaiassets.blob.core.windows.net",
+    "DOMAIN,openaicomproductionae4b.blob.core.windows.net"
   ]
 }

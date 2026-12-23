@@ -1,23 +1,30 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Apple.list
 # Generated from published slim rules; keep upstream attribution.
 # Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host, apple-relay.fastly-edge.com, proxy
 host, apple.comscoreresearch.com, proxy
 host-suffix, aaplimg.com, proxy
 host-suffix, apple-cloudkit.com, proxy
 host-suffix, apple-dns.net, proxy
 host-suffix, apple-livephotoskit.com, proxy
 host-suffix, apple-mapkit.com, proxy
+host-suffix, apple.cn, proxy
 host-suffix, apple.co, proxy
 host-suffix, apple.com, proxy
 host-suffix, apple.com.cn, proxy
 host-suffix, apple.news, proxy
+host-suffix, appleimg.com, proxy
 host-suffix, applemusic.com, proxy
+host-suffix, appsto.re, proxy
 host-suffix, appstore.com, proxy
 host-suffix, apzones.com, proxy
 host-suffix, cdn-apple.com, proxy
 host-suffix, icloud-content.com, proxy
+host-suffix, icloud-content.com.cn, proxy
+host-suffix, icloud.cn, proxy
 host-suffix, icloud.com, proxy
 host-suffix, icloud.com.cn, proxy
 host-suffix, itunes.com, proxy
 host-suffix, me.com, proxy
 host-suffix, mzstatic.com, proxy
+host-suffix, swift.org, proxy

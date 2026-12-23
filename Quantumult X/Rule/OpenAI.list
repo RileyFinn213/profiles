@@ -11,3 +11,10 @@ host-suffix, oaiusercontent.com, proxy
 host-suffix, openai.com, proxy
 host-suffix, openaiapi-site.azureedge.net, proxy
 host-suffix, sora.com, proxy
+host-suffix, oaistatsig.com, proxy
+host-suffix, searchgpt.com, proxy
+host-suffix, openai.com.cdn.cloudflare.net, proxy
+host, cdn.openaimerge.com, proxy
+host, openaicom.imgix.net, proxy
+host, openaiassets.blob.core.windows.net, proxy
+host, openaicomproductionae4b.blob.core.windows.net, proxy

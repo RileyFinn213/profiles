@@ -2,6 +2,8 @@
 # Generated from published slim rules; keep upstream attribution.
 {
   "domain_suffix_set": [
+    "1drv.com",
+    "1drv.ms",
     "aadrm.com",
     "acompli.com",
     "acompli.net",
@@ -21,12 +23,15 @@
     "clarity.ms",
     "cloudappsecurity.com",
     "docs.com",
+    "edgeservices.bing.com.edgekey.net",
     "gfx.ms",
     "hotmail.com",
     "live.com",
     "live.net",
     "lync.com",
     "microsoft.com",
+    "microsoftidentity.com",
+    "microsoftonline.com",
     "msappproxy.net",
     "msauth.net",
     "msauthimages.net",
@@ -35,7 +40,9 @@
     "msft.net",
     "msftauth.net",
     "msftauthimages.net",
+    "msftconnecttest.com",
     "msftidentity.com",
+    "msftstatic.com",
     "msidentity.com",
     "msn.cn",
     "msn.com",
@@ -55,12 +62,14 @@
     "onestore.ms",
     "outlook.com",
     "outlookmobile.com",
+    "passport.net",
     "phonefactor.net",
     "powershellgallery.com",
     "sfbassets.com",
     "sfx.ms",
     "sharepoint.com",
     "sharepointonline.com",
+    "skydrive.lnk.to",
     "skype.com",
     "skypeassets.com",
     "skypeforbusiness.com",
@@ -80,7 +89,6 @@
     "xboxlive.com",
     "xboxservices.com",
     "yammer.com",
-    "yammerusercontent.com",
-    "microsoftonline.com"
+    "yammerusercontent.com"
   ]
 }

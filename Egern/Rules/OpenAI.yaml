@@ -3,7 +3,11 @@
 {
   "domain_set": [
     "api-iam.intercom.io",
-    "o33249.ingest.sentry.io"
+    "o33249.ingest.sentry.io",
+    "cdn.openaimerge.com",
+    "openaicom.imgix.net",
+    "openaiassets.blob.core.windows.net",
+    "openaicomproductionae4b.blob.core.windows.net"
   ],
   "domain_suffix_set": [
     "chat.com",
@@ -13,6 +17,9 @@
     "oaiusercontent.com",
     "openai.com",
     "openaiapi-site.azureedge.net",
-    "sora.com"
+    "sora.com",
+    "oaistatsig.com",
+    "searchgpt.com",
+    "openai.com.cdn.cloudflare.net"
   ]
 }

@@ -5,7 +5,6 @@ host, ai.google.dev, proxy
 host, aicode.googleapis.com, proxy
 host, aida.googleapis.com, proxy
 host, aisandbox-pa.googleapis.com, proxy
-host, aistudio.google.com, proxy
 host, alkalicore-pa.clients6.google.com, proxy
 host, alkalimakersuite-pa.clients6.google.com, proxy
 host, antigravity-unleash.goog, proxy
@@ -14,7 +13,6 @@ host, daily-cloudcode-pa.googleapis.com, proxy
 host, daily-cloudcode-pa.sandbox.googleapis.com, proxy
 host, geminiweb-pa.clients.google.com, proxy
 host, geminiweb-pa.clients6.google.com, proxy
-host, jules.google.com, proxy
 host, notebooklm-pa.googleapis.com, proxy
 host, robinfrontend-pa.googleapis.com, proxy
 host, webchannel-alkalimakersuite-pa.clients6.google.com, proxy
@@ -32,3 +30,16 @@ host-suffix, makersuite.google.com, proxy
 host-suffix, notebooklm.google, proxy
 host-suffix, notebooklm.google.com, proxy
 host-suffix, proactivebackend-pa.googleapis.com, proxy
+host-suffix, ai.google, proxy
+host-suffix, flow.google, proxy
+host-suffix, flow.google.com, proxy
+host-suffix, jules.google, proxy
+host-suffix, jules.google.com, proxy
+host-suffix, labs.google, proxy
+host-suffix, labs.google.com, proxy
+host-suffix, notebook.google, proxy
+host-suffix, notebook.google.com, proxy
+host-suffix, opal.google, proxy
+host-suffix, opal.google.com, proxy
+host-suffix, gemini.gstatic.com, proxy
+host, stitch.withgoogle.com, proxy

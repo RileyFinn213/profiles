@@ -12,3 +12,4 @@ payload:
   - "DOMAIN-SUFFIX,claudemcpclient.com"
   - "DOMAIN-SUFFIX,claudemcpcontent.com"
   - "DOMAIN-SUFFIX,claudeusercontent.com"
+  - "DOMAIN-SUFFIX,claude-files.com"

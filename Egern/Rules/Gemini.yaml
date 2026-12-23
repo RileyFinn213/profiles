@@ -6,7 +6,6 @@
     "aicode.googleapis.com",
     "aida.googleapis.com",
     "aisandbox-pa.googleapis.com",
-    "aistudio.google.com",
     "alkalicore-pa.clients6.google.com",
     "alkalimakersuite-pa.clients6.google.com",
     "antigravity-unleash.goog",
@@ -15,10 +14,10 @@
     "daily-cloudcode-pa.sandbox.googleapis.com",
     "geminiweb-pa.clients.google.com",
     "geminiweb-pa.clients6.google.com",
-    "jules.google.com",
     "notebooklm-pa.googleapis.com",
     "robinfrontend-pa.googleapis.com",
-    "webchannel-alkalimakersuite-pa.clients6.google.com"
+    "webchannel-alkalimakersuite-pa.clients6.google.com",
+    "stitch.withgoogle.com"
   ],
   "domain_suffix_set": [
     "aistudio.google.com",
@@ -34,6 +33,18 @@
     "makersuite.google.com",
     "notebooklm.google",
     "notebooklm.google.com",
-    "proactivebackend-pa.googleapis.com"
+    "proactivebackend-pa.googleapis.com",
+    "ai.google",
+    "flow.google",
+    "flow.google.com",
+    "jules.google",
+    "jules.google.com",
+    "labs.google",
+    "labs.google.com",
+    "notebook.google",
+    "notebook.google.com",
+    "opal.google",
+    "opal.google.com",
+    "gemini.gstatic.com"
   ]
 }

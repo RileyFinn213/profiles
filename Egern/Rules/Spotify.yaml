@@ -3,19 +3,25 @@
 {
   "domain_set": [
     "audio4-ak-spotify-com.akamaized.net",
+    "cdn-spotify-experiments.conductrics.com",
     "heads-ak-spotify-com.akamaized.net",
     "spotify.map.fastly.net",
     "spotify.map.fastlylb.net"
   ],
   "domain_suffix_set": [
     "audio-ak-spotify-com.akamaized.net",
+    "heads4-ak-spotify-com.akamaized.net",
     "pscdn.co",
     "scdn.co",
     "spoti.fi",
     "spotify-com.akamaized.net",
+    "spotify.app.link",
     "spotify.com",
+    "spotify.com.edgesuite.net",
     "spotify.link",
     "spotifycdn.com",
-    "spotifycdn.net"
+    "spotifycdn.net",
+    "spotifycodes.com",
+    "spotilocal.com"
   ]
 }

@@ -1,6 +1,9 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/TikTok.list
 # Generated from published slim rules; keep upstream attribution.
 # Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host, lf16-effectcdn.byteeffecttos-g.com, proxy
+host, lf16-pkgcdn.pitaya-clientai.com, proxy
+host, p16-tiktokcdn-com.akamaized.net, proxy
 host-suffix, muscdn.com, proxy
 host-suffix, musical.ly, proxy
 host-suffix, tik-tokapi.com, proxy
@@ -11,7 +14,15 @@ host-suffix, tiktokcdn-eu.net, proxy
 host-suffix, tiktokcdn-in.com, proxy
 host-suffix, tiktokcdn-us.com, proxy
 host-suffix, tiktokcdn.com, proxy
+host-suffix, tiktokcdn.com.edgesuite.net, proxy
+host-suffix, tiktokinit.com, proxy
+host-suffix, tiktokshop.com, proxy
 host-suffix, tiktokv.com, proxy
+host-suffix, tiktokv.com.edgekey.net, proxy
+host-suffix, tiktokv.com.edgesuite.net, proxy
 host-suffix, tiktokv.eu, proxy
 host-suffix, tiktokv.us, proxy
+host-suffix, tiktokwdata.com, proxy
+host-suffix, ttlivecdn.com, proxy
+host-suffix, ttplugins.com, proxy
 host-suffix, ttwstatic.com, proxy

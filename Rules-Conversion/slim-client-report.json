@@ -4,83 +4,83 @@
   "counts": {
     "OpenAI": {
       "source": "Surge/Rules/OpenAI.list",
-      "source_rules": 10,
-      "Loon": 10,
-      "Stash": 10,
-      "FlClash": 10,
-      "Egern_normal": 10,
+      "source_rules": 17,
+      "Loon": 17,
+      "Stash": 17,
+      "FlClash": 17,
+      "Egern_normal": 17,
       "Egern_no_resolve": 0,
-      "QuantumultX": 10
+      "QuantumultX": 17
     },
     "Claude": {
       "source": "Surge/Rules/Claude.list",
-      "source_rules": 11,
-      "Loon": 11,
-      "Stash": 11,
-      "FlClash": 11,
-      "Egern_normal": 11,
+      "source_rules": 12,
+      "Loon": 12,
+      "Stash": 12,
+      "FlClash": 12,
+      "Egern_normal": 12,
       "Egern_no_resolve": 0,
-      "QuantumultX": 11
+      "QuantumultX": 12
     },
     "Gemini": {
       "source": "Surge/Rules/Gemini.list",
-      "source_rules": 31,
-      "Loon": 31,
-      "Stash": 31,
-      "FlClash": 31,
-      "Egern_normal": 31,
+      "source_rules": 42,
+      "Loon": 42,
+      "Stash": 42,
+      "FlClash": 42,
+      "Egern_normal": 42,
       "Egern_no_resolve": 0,
-      "QuantumultX": 31
+      "QuantumultX": 42
     },
     "AI-Other": {
       "source": "Surge/Rules/AI-Other.list",
-      "source_rules": 27,
-      "Loon": 27,
-      "Stash": 27,
-      "FlClash": 27,
-      "Egern_normal": 27,
+      "source_rules": 110,
+      "Loon": 110,
+      "Stash": 110,
+      "FlClash": 110,
+      "Egern_normal": 110,
       "Egern_no_resolve": 0,
-      "QuantumultX": 27
+      "QuantumultX": 110
     },
     "Netflix": {
       "source": "Surge/Rules/Netflix.list",
-      "source_rules": 21,
-      "Loon": 21,
-      "Stash": 21,
-      "FlClash": 21,
-      "Egern_normal": 21,
+      "source_rules": 24,
+      "Loon": 24,
+      "Stash": 24,
+      "FlClash": 24,
+      "Egern_normal": 24,
       "Egern_no_resolve": 0,
-      "QuantumultX": 21
+      "QuantumultX": 24
     },
     "YouTube": {
       "source": "Surge/Rules/YouTube.list",
-      "source_rules": 14,
-      "Loon": 14,
-      "Stash": 14,
-      "FlClash": 14,
-      "Egern_normal": 14,
+      "source_rules": 168,
+      "Loon": 168,
+      "Stash": 168,
+      "FlClash": 168,
+      "Egern_normal": 168,
       "Egern_no_resolve": 0,
-      "QuantumultX": 14
+      "QuantumultX": 168
     },
     "Spotify": {
       "source": "Surge/Rules/Spotify.list",
-      "source_rules": 13,
-      "Loon": 13,
-      "Stash": 13,
-      "FlClash": 13,
-      "Egern_normal": 13,
+      "source_rules": 19,
+      "Loon": 19,
+      "Stash": 19,
+      "FlClash": 19,
+      "Egern_normal": 19,
       "Egern_no_resolve": 0,
-      "QuantumultX": 13
+      "QuantumultX": 19
     },
     "TikTok": {
       "source": "Surge/Rules/TikTok.list",
-      "source_rules": 14,
-      "Loon": 14,
-      "Stash": 14,
-      "FlClash": 14,
-      "Egern_normal": 14,
+      "source_rules": 25,
+      "Loon": 25,
+      "Stash": 25,
+      "FlClash": 25,
+      "Egern_normal": 25,
       "Egern_no_resolve": 0,
-      "QuantumultX": 14
+      "QuantumultX": 25
     },
     "Github": {
       "source": "Surge/Rules/Github.list",
@@ -94,53 +94,53 @@
     },
     "Google": {
       "source": "Surge/Rules/Google.list",
-      "source_rules": 32,
-      "Loon": 32,
-      "Stash": 32,
-      "FlClash": 32,
-      "Egern_normal": 32,
+      "source_rules": 204,
+      "Loon": 204,
+      "Stash": 204,
+      "FlClash": 204,
+      "Egern_normal": 204,
       "Egern_no_resolve": 0,
-      "QuantumultX": 32
+      "QuantumultX": 204
     },
     "Microsoft": {
       "source": "Surge/Rules/Microsoft.list",
-      "source_rules": 80,
-      "Loon": 80,
-      "Stash": 80,
-      "FlClash": 80,
-      "Egern_normal": 80,
+      "source_rules": 88,
+      "Loon": 88,
+      "Stash": 88,
+      "FlClash": 88,
+      "Egern_normal": 88,
       "Egern_no_resolve": 0,
-      "QuantumultX": 80
+      "QuantumultX": 88
     },
     "Apple": {
       "source": "Surge/Rules/Apple.list",
-      "source_rules": 20,
-      "Loon": 20,
-      "Stash": 20,
-      "FlClash": 20,
-      "Egern_normal": 20,
+      "source_rules": 27,
+      "Loon": 27,
+      "Stash": 27,
+      "FlClash": 27,
+      "Egern_normal": 27,
       "Egern_no_resolve": 0,
-      "QuantumultX": 20
+      "QuantumultX": 27
     },
     "PayPal": {
       "source": "Surge/Rules/PayPal.list",
-      "source_rules": 4,
-      "Loon": 4,
-      "Stash": 4,
-      "FlClash": 4,
-      "Egern_normal": 4,
+      "source_rules": 5,
+      "Loon": 5,
+      "Stash": 5,
+      "FlClash": 5,
+      "Egern_normal": 5,
       "Egern_no_resolve": 0,
-      "QuantumultX": 4
+      "QuantumultX": 5
     },
     "Proxy": {
       "source": "Surge/Rules/Proxy.list",
-      "source_rules": 418,
-      "Loon": 418,
-      "Stash": 418,
-      "FlClash": 418,
-      "Egern_normal": 418,
+      "source_rules": 26659,
+      "Loon": 26659,
+      "Stash": 26659,
+      "FlClash": 26659,
+      "Egern_normal": 26659,
       "Egern_no_resolve": 0,
-      "QuantumultX": 418
+      "QuantumultX": 26659
     },
     "Telegram-IP": {
       "source": "Surge/Rules/Telegram-IP.list",

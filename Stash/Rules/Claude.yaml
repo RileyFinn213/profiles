@@ -12,6 +12,7 @@
     "DOMAIN-SUFFIX,claude.com",
     "DOMAIN-SUFFIX,claudemcpclient.com",
     "DOMAIN-SUFFIX,claudemcpcontent.com",
-    "DOMAIN-SUFFIX,claudeusercontent.com"
+    "DOMAIN-SUFFIX,claudeusercontent.com",
+    "DOMAIN-SUFFIX,claude-files.com"
   ]
 }

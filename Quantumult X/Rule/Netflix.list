@@ -3,7 +3,10 @@
 # Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
 host, netflix.com.edgesuite.net, proxy
 host-suffix, fast.com, proxy
+host-suffix, netflix.ca, proxy
 host-suffix, netflix.com, proxy
+host-suffix, netflix.com.au, proxy
+host-suffix, netflix.com.edgesuite.net, proxy
 host-suffix, netflix.net, proxy
 host-suffix, netflixdnstest0.com, proxy
 host-suffix, netflixdnstest1.com, proxy

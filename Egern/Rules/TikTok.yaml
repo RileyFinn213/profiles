@@ -1,6 +1,11 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/TikTok.list
 # Generated from published slim rules; keep upstream attribution.
 {
+  "domain_set": [
+    "lf16-effectcdn.byteeffecttos-g.com",
+    "lf16-pkgcdn.pitaya-clientai.com",
+    "p16-tiktokcdn-com.akamaized.net"
+  ],
   "domain_suffix_set": [
     "muscdn.com",
     "musical.ly",
@@ -12,9 +17,17 @@
     "tiktokcdn-in.com",
     "tiktokcdn-us.com",
     "tiktokcdn.com",
+    "tiktokcdn.com.edgesuite.net",
+    "tiktokinit.com",
+    "tiktokshop.com",
     "tiktokv.com",
+    "tiktokv.com.edgekey.net",
+    "tiktokv.com.edgesuite.net",
     "tiktokv.eu",
     "tiktokv.us",
+    "tiktokwdata.com",
+    "ttlivecdn.com",
+    "ttplugins.com",
     "ttwstatic.com"
   ]
 }

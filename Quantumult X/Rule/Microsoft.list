@@ -1,6 +1,8 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Microsoft.list
 # Generated from published slim rules; keep upstream attribution.
 # Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host-suffix, 1drv.com, proxy
+host-suffix, 1drv.ms, proxy
 host-suffix, aadrm.com, proxy
 host-suffix, acompli.com, proxy
 host-suffix, acompli.net, proxy
@@ -20,12 +22,15 @@ host-suffix, bingapis.com, proxy
 host-suffix, clarity.ms, proxy
 host-suffix, cloudappsecurity.com, proxy
 host-suffix, docs.com, proxy
+host-suffix, edgeservices.bing.com.edgekey.net, proxy
 host-suffix, gfx.ms, proxy
 host-suffix, hotmail.com, proxy
 host-suffix, live.com, proxy
 host-suffix, live.net, proxy
 host-suffix, lync.com, proxy
 host-suffix, microsoft.com, proxy
+host-suffix, microsoftidentity.com, proxy
+host-suffix, microsoftonline.com, proxy
 host-suffix, msappproxy.net, proxy
 host-suffix, msauth.net, proxy
 host-suffix, msauthimages.net, proxy
@@ -34,7 +39,9 @@ host-suffix, msedge.net, proxy
 host-suffix, msft.net, proxy
 host-suffix, msftauth.net, proxy
 host-suffix, msftauthimages.net, proxy
+host-suffix, msftconnecttest.com, proxy
 host-suffix, msftidentity.com, proxy
+host-suffix, msftstatic.com, proxy
 host-suffix, msidentity.com, proxy
 host-suffix, msn.cn, proxy
 host-suffix, msn.com, proxy
@@ -54,12 +61,14 @@ host-suffix, onenote.net, proxy
 host-suffix, onestore.ms, proxy
 host-suffix, outlook.com, proxy
 host-suffix, outlookmobile.com, proxy
+host-suffix, passport.net, proxy
 host-suffix, phonefactor.net, proxy
 host-suffix, powershellgallery.com, proxy
 host-suffix, sfbassets.com, proxy
 host-suffix, sfx.ms, proxy
 host-suffix, sharepoint.com, proxy
 host-suffix, sharepointonline.com, proxy
+host-suffix, skydrive.lnk.to, proxy
 host-suffix, skype.com, proxy
 host-suffix, skypeassets.com, proxy
 host-suffix, skypeforbusiness.com, proxy
@@ -80,4 +89,3 @@ host-suffix, xboxlive.com, proxy
 host-suffix, xboxservices.com, proxy
 host-suffix, yammer.com, proxy
 host-suffix, yammerusercontent.com, proxy
-host-suffix, microsoftonline.com, proxy
