@@ -1,5 +1,6 @@
-# 用途：TMDB 影视刮削分流
-# 相关域名：themoviedb.org、tmdb.org
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/TMDB.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
 host, tmdb-image-prod.b-cdn.net, proxy
 host, tmdb-web-image-prod.b-cdn.net, proxy
 host, tmdb.saltpi.cn, proxy
@@ -7,3 +8,4 @@ host-suffix, themoviedb.org, proxy
 host-suffix, tmdb.org, proxy
 host, p1.music.126.net, proxy
 host-keyword, trakt, proxy
+host, imdb-video.media-imdb.com, proxy

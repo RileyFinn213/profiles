@@ -29,7 +29,11 @@
     "Surge/Rules/Bahamut.list",
     "Surge/Rules/rejectAd.list",
     "Surge/Rules/SystemOTA.list",
-    "Surge/Rules/LAN.list"
+    "Surge/Rules/LAN.list",
+    "Surge/Rules/Emby.list",
+    "Surge/Rules/TMDB.list",
+    "Surge/Rules/Rex.list",
+    "Surge/Rules/Reading.list"
   ],
-  "scope": "Active curated category resources; custom Emby/TMDB/Rex/Reading retained separately"
+  "scope": "Active curated category resources"
 }

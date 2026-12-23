@@ -1,6 +1,6 @@
-# 用途：Emby 媒体服务器分流
-# 相关域名：各 Emby 服务器域名（okemby.org、origamiart.uk 等）
-DOMAIN-SUFFIX,origamiart.uk
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Emby.list
+# Generated from published slim rules; keep upstream attribution.
+DOMAIN-SUFFIX,origamiart.fun
 DOMAIN-SUFFIX,okemby.org
 DOMAIN-SUFFIX,sadchicktv.com
 DOMAIN-SUFFIX,chapanda.site
@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,28.ai
 DOMAIN-SUFFIX,28.al
 DOMAIN-SUFFIX,zzm.li
 DOMAIN-SUFFIX,xying1314.xyz
+DOMAIN-SUFFIX,yuchu.tv
 DOMAIN,dmbus.cc
 DOMAIN,www.7sefun.top
 DOMAIN,api.changzhang.tv

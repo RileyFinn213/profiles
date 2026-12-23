@@ -1,3 +1,5 @@
-# 用途：TMDB 影视刮削分流（no-resolve 版）
-# 相关域名：themoviedb.org、tmdb.org
-no_resolve: true
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/TMDB.list
+# Generated from published slim rules; keep upstream attribution.
+{
+  "no_resolve": true
+}

@@ -1,6 +1,7 @@
-# 用途：Emby 媒体服务器分流
-# 相关域名：各 Emby 服务器域名（okemby.org、origamiart.uk 等）
-host-suffix, origamiart.uk, proxy
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Emby.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host-suffix, origamiart.fun, proxy
 host-suffix, okemby.org, proxy
 host-suffix, sadchicktv.com, proxy
 host-suffix, chapanda.site, proxy
@@ -10,6 +11,7 @@ host-suffix, 28.ai, proxy
 host-suffix, 28.al, proxy
 host-suffix, zzm.li, proxy
 host-suffix, xying1314.xyz, proxy
+host-suffix, yuchu.tv, proxy
 host, dmbus.cc, proxy
 host, www.7sefun.top, proxy
 host, api.changzhang.tv, proxy

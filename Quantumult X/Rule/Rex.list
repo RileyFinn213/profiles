@@ -1,4 +1,10 @@
-# 用途：Rex 播放器分流
-# 相关域名：rexnow.tv、rexnow.app
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Rex.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
 host-suffix, rexnow.tv, proxy
 host-suffix, updates.rexnow.app, proxy
+host, api.theintrodb.org, proxy
+host, api.introdb.app, proxy
+host, playback.theotherdb.org, proxy
+host, next.xifanacg.com, proxy
+host, subhd.one, proxy

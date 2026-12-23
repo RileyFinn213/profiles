@@ -1,4 +1,9 @@
-# 用途：Rex 播放器分流
-# 相关域名：rexnow.tv、rexnow.app
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Rex.list
+# Generated from published slim rules; keep upstream attribution.
 DOMAIN-SUFFIX,rexnow.tv
 DOMAIN-SUFFIX,updates.rexnow.app
+DOMAIN,api.theintrodb.org
+DOMAIN,api.introdb.app
+DOMAIN,playback.theotherdb.org
+DOMAIN,next.xifanacg.com
+DOMAIN,subhd.one

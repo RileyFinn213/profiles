@@ -1,6 +1,6 @@
 {
-  "categories": 29,
-  "generated_files": 203,
+  "categories": 33,
+  "generated_files": 231,
   "counts": {
     "OpenAI": {
       "source": "Surge/Rules/OpenAI.list",
@@ -291,6 +291,46 @@
       "Egern_normal": 5,
       "Egern_no_resolve": 11,
       "QuantumultX": 16
+    },
+    "Emby": {
+      "source": "Surge/Rules/Emby.list",
+      "source_rules": 32,
+      "Loon": 32,
+      "Stash": 32,
+      "FlClash": 32,
+      "Egern_normal": 27,
+      "Egern_no_resolve": 5,
+      "QuantumultX": 32
+    },
+    "TMDB": {
+      "source": "Surge/Rules/TMDB.list",
+      "source_rules": 8,
+      "Loon": 8,
+      "Stash": 8,
+      "FlClash": 8,
+      "Egern_normal": 8,
+      "Egern_no_resolve": 0,
+      "QuantumultX": 8
+    },
+    "Rex": {
+      "source": "Surge/Rules/Rex.list",
+      "source_rules": 7,
+      "Loon": 7,
+      "Stash": 7,
+      "FlClash": 7,
+      "Egern_normal": 7,
+      "Egern_no_resolve": 0,
+      "QuantumultX": 7
+    },
+    "Reading": {
+      "source": "Surge/Rules/Reading.list",
+      "source_rules": 27,
+      "Loon": 27,
+      "Stash": 27,
+      "FlClash": 27,
+      "Egern_normal": 27,
+      "Egern_no_resolve": 0,
+      "QuantumultX": 27
     }
   },
   "limitations": [

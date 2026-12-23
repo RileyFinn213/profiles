@@ -1,5 +1,6 @@
-# 用途：小说阅读站分流
-# 相关域名：biquge365.net、52bqg.com、hetushu.com 等笔趣阁类站点
+# Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Reading.list
+# Generated from published slim rules; keep upstream attribution.
+# Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
 host-suffix, 0xs.net, proxy
 host-suffix, 52bqg.com, proxy
 host-suffix, 96dushu.com, proxy
@@ -26,4 +27,4 @@ host-suffix, xiaoshuohu.com, proxy
 host-suffix, xszj.org, proxy
 host-suffix, xtxxs9.com, proxy
 host-suffix, yeudusk.com, proxy
-host-suffix, zongheng.com, direct
+host-suffix, zongheng.com, proxy
