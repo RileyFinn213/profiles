@@ -1,0 +1,50 @@
+# GitHub 发布版：脚本使用本目录远程链接，无需手动安装本地脚本。
+# 仅离线生成；未导入、未启用。先按 README 安装两个本地脚本。
+
+# --- 02-search-artifact.snippet ---
+# 原作者 lutqhysky；脚本源 Alex0510/Eric。修改会员显示与用户资料，并非服务端授权。
+# 必须先将随附 SearchArtifact.js 复制到 Quantumult X Scripts 目录。
+http:\/\/wallpaper\.soutushenqi\.com\/api\/v1\/account\/token url script-response-body https://raw.githubusercontent.com/RileyFinn213/profiles/main/Quantumult%20X/Surge-Converted/scripts/SearchArtifact.js
+
+# --- 07-amap.snippet ---
+# 高德地图；原作者 RuCu6 / kokoryh / ishowshu / 可莉；来源 LoonLab，CC BY-NC-SA 4.0。
+# 仅转换现有 Map Local 与内联 jq；未包含无法核验的远端脚本。
+(?i)^https://amap-aos-info-nogw\.amap\.com/ws/aos/alimama/splash_screen_rt url reject-dict
+(?i)^https://m5\.amap\.com/ws/shield/search/new_hotword\? url reject-dict
+(?i)^https://m5\.amap\.com/ws/faas/amap-navigation/card-service-(?:car-end|route-plan) url reject-dict
+(?i)^https://m5\.amap\.com/ws/shield/search_poi/tips_adv\? url reject-dict
+(?i)^https://oss\.amap\.com/ws/banner/lists/\? url reject-dict
+(?i)^https://ai\.amap\.com/v1/ai_rec/home_qs\? url reject-dict
+(?i)^https://m5\.amap\.com/ws/aos/main/page/product/list\? url reject-dict
+(?i)^https://m5\.amap\.com/ws/faas/amap-navigation/(?:main-page-assets|main-page-aiqs|main-page-location|ridewalk-end-fc|usr-profile-fc/homeV2) url reject-dict
+(?i)^https://m5\.amap\.com/ws/(?:mapapi/hint_text/offline_data|message/notice/list|shield/search/new_hotword) url reject-dict
+(?i)^https://m5\.amap\.com/ws/valueadded/weather/v2\? url reject-dict
+(?i)^https://sns\.amap\.com/ws/msgbox/pull_mp\? url reject-dict
+(?i)^https://m5\.amap\.com/ws/c3frontend/af-comment/contentNearbyCard\? url reject-dict
+(?i)^https://m5-zb\.amap\.com/ws/boss/(?:order/car/(?:feedback/get_card_questions|feedback/viptips|king_toolbox_car_bubble|remark/satisfactionConf|rights_information)|tips/onscene_visual_optimization) url reject-dict
+(?i)^https://m5-zb\.amap\.com/ws/boss/(?:pay/web/paySuccess/info/request|transportation/diversion/resource/driving) url reject-dict
+(?i)^https://m5\.amap\.com/ws/info_bff/rankingCard\? url reject-dict
+(?i)^https://m5\.amap\.com/ws/shield/search_business/process/marketingOperationStructured\? url jsonjq-response-body 'delpaths([["data","tipsOperationLocation"], ["obj","data","resourcePlacement"]])'
+(?i)^https://m5\.amap\.com/ws/shield/search_poi/homepage\? url jsonjq-response-body 'delpaths([["history_tags"]])'
+(?i)^https://m5-zb\.amap\.com/ws/sharedtrip/taxi/order_detail_car_tips\? url jsonjq-response-body 'delpaths([["data","carTips","data","popupInfo"]])'
+(?i)^https://m5\.amap\.com/ws/shield/dsp/profile/index/nodefaasv3\? url jsonjq-response-body 'del(.data.tipData, .data.wallet) | .data.cardList |= map(select(.dataKey == "MineNewFootprintCard" or .dataKey == "MineNewBEntranceCardV4")) | (.data.cardList[] | select(.dataKey == "MineNewBEntranceCardV4") | .content.entranceList_1) |= map(select(.id == 7 or .id == 8 or .id == 10 or .id == 17)) | (.data.cardList[] | select(.dataKey == "MineNewBEntranceCardV4") | .content.entranceList_2) |= map(select(.id == 1 or .id == 32 or .id == 9 or .id == 14))'
+(?i)^https://sns\.amap\.com/ws/opc/tools/list\? url jsonjq-response-body '(if (type == "object") and ((.data | type) == "object") and ((.data.category | type) == "array") then (.data.category[] | select(type == "object") | .tools | select(type == "array") | .[] | select(type == "object")) |= del(.tips) else . end) | (if (type == "object") and ((.data | type) == "object") and ((.data.category | type) == "array") then (.data.category[] | select(type == "object") | .tools | select(type == "array")) |= map(select(if type == "object" then (((.id | type) == "string" and .id == "547") or ((.id | type) == "number" and .id == 547)) | not else true end)) else . end)'
+(?i)^https://info\.amap\.com/ws/c3frontend/af-search/search\? url jsonjq-response-body 'if (try (.data.modules.quickLink.data.list | type) catch null) == "array" then .data.modules.quickLink.data.list |= map(if type == "object" and (.badge | type) == "object" and (.badge | has("text")) then .badge.text = "" else . end) else . end'
+(?i)^https://m5-zb\.amap\.com/ws/amap/hitch/passenger/content_info\? url jsonjq-response-body 'delpaths([["data","lubanData","banner"]])'
+(?i)^https://center\.amap\.com/ws/amc/server/conv/raise_list\? url jsonjq-response-body 'def on_path($p; $t; f): if (try (getpath($p) | type == $t) catch false) then getpath($p) |= f else . end; on_path(["data","dataList"]; "array"; map(select(if type == "object" then (has("categoryId") or ((.data | type) == "object" and .data.id == "M_100007")) else false end)))'
+(?i)^https://info\.amap\.com/ws/shield/search_business/process/middleLayer/sug\? url jsonjq-response-body '.tip_list |= map(select(.tip.task_tag == "common_content_general" or .tip.task_tag == "sp"))'
+(?i)^https://m5\.amap\.com/ws/smartui/near_recommend\? url jsonjq-response-body 'delpaths([["data","operation_activity"]])'
+
+# --- 12-google.snippet ---
+# 原模块未声明作者；Google Rewrite。增加域名边界，防止误匹配相似域名。
+^https?://(?:www\.)?g\.cn(?=[:/?#]|$) url 302 https://www.google.com
+^https?://(?:www\.)?google\.cn(?=[:/?#]|$) url 302 https://www.google.com
+
+# --- 13-boxjs.snippet ---
+# 原作者 ChavyLeung；基于作者官方 QX 版；需先安装随附 chavy.boxjs.js。
+# BoxJs 是高权限脚本管理工具，请勿导入不可信订阅或执行其脚本。
+
+^https?:\/\/(.+\.)?boxjs\.(com|net) url script-analyze-echo-response https://raw.githubusercontent.com/RileyFinn213/profiles/main/Quantumult%20X/Surge-Converted/scripts/chavy.boxjs.js
+
+
+hostname = wallpaper.soutushenqi.com, *.amap.com, www.google.cn, www.g.cn, google.cn, g.cn, boxjs.com, boxjs.net, *.boxjs.com, *.boxjs.net

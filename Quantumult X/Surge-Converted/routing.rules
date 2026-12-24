@@ -1,0 +1,8 @@
+# 粘贴到 [filter_local]；不要导入重写。
+# Reloc Anti-Snapback：原模块未声明作者。此行为会影响系统定位校验。
+host, gs-loc.apple.com, reject
+host, gs-loc-cn.apple.com, reject
+# 高德地图；原作者/许可见 README。
+host, amap-aos-info-nogw.amap.com, reject
+host, free-aos-cdn-image.amap.com, reject
+host-suffix, v.smtcdns.com, reject

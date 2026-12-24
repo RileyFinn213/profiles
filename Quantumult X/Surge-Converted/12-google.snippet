@@ -1,0 +1,5 @@
+# GitHub 发布版：脚本使用本目录远程链接，无需手动安装本地脚本。
+# 原模块未声明作者；Google Rewrite。增加域名边界，防止误匹配相似域名。
+^https?://(?:www\.)?g\.cn(?=[:/?#]|$) url 302 https://www.google.com
+^https?://(?:www\.)?google\.cn(?=[:/?#]|$) url 302 https://www.google.com
+hostname = www.google.cn, www.g.cn, google.cn, g.cn
