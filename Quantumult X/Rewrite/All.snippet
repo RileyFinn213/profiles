@@ -1,12 +1,12 @@
 # GitHub 发布版：脚本使用本目录远程链接，无需手动安装本地脚本。
 # 仅离线生成；未导入、未启用。先按 README 安装两个本地脚本。
 
-# --- 02-search-artifact.snippet ---
+# --- Rewrite/SearchArtifact.snippet ---
 # 原作者 lutqhysky；脚本源 Alex0510/Eric。修改会员显示与用户资料，并非服务端授权。
 # 必须先将随附 SearchArtifact.js 复制到 Quantumult X Scripts 目录。
 http:\/\/wallpaper\.soutushenqi\.com\/api\/v1\/account\/token url script-response-body https://raw.githubusercontent.com/RileyFinn213/profiles/main/Quantumult%20X/Script/SearchArtifact.js
 
-# --- 07-amap.snippet ---
+# --- Rewrite/AMap.snippet ---
 # 高德地图；原作者 RuCu6 / kokoryh / ishowshu / 可莉；来源 LoonLab，CC BY-NC-SA 4.0。
 # 仅转换现有 Map Local 与内联 jq；未包含无法核验的远端脚本。
 (?i)^https://amap-aos-info-nogw\.amap\.com/ws/aos/alimama/splash_screen_rt url reject-dict
@@ -35,12 +35,12 @@ http:\/\/wallpaper\.soutushenqi\.com\/api\/v1\/account\/token url script-respons
 (?i)^https://info\.amap\.com/ws/shield/search_business/process/middleLayer/sug\? url jsonjq-response-body '.tip_list |= map(select(.tip.task_tag == "common_content_general" or .tip.task_tag == "sp"))'
 (?i)^https://m5\.amap\.com/ws/smartui/near_recommend\? url jsonjq-response-body 'delpaths([["data","operation_activity"]])'
 
-# --- 12-google.snippet ---
+# --- Rewrite/Google.snippet ---
 # 原模块未声明作者；Google Rewrite。增加域名边界，防止误匹配相似域名。
 ^https?://(?:www\.)?g\.cn(?=[:/?#]|$) url 302 https://www.google.com
 ^https?://(?:www\.)?google\.cn(?=[:/?#]|$) url 302 https://www.google.com
 
-# --- 13-boxjs.snippet ---
+# --- Rewrite/BoxJS.snippet ---
 # 原作者 ChavyLeung；基于作者官方 QX 版；需先安装随附 chavy.boxjs.js。
 # BoxJs 是高权限脚本管理工具，请勿导入不可信订阅或执行其脚本。
 

@@ -10,10 +10,10 @@
 
 ## 文件与安全边界
 
-- `ready/all-checked.snippet`：合并重写资源，**没有 `[rewrite_local]` 段头**，只有一条合并后的 `hostname`。不要直接当完整 QX 配置使用。
-- `ready/02-search-artifact.snippet`、`07-amap.snippet`、`12-google.snippet`、`13-boxjs.snippet`：可分别选择，避免不需要的会员显示修改或高权限 BoxJs。
+- `ready/Rewrite/All.snippet`：合并重写资源，**没有 `[rewrite_local]` 段头**，只有一条合并后的 `hostname`。不要直接当完整 QX 配置使用。
+- `ready/Rewrite/SearchArtifact.snippet`、`Rewrite/AMap.snippet`、`Rewrite/Google.snippet`、`Rewrite/BoxJS.snippet`：可分别选择，避免不需要的会员显示修改或高权限 BoxJs。
 - `ready/scripts/SearchArtifact.js`、`ready/scripts/chavy.boxjs.js`：冻结的已审计原作者脚本，**须先手动复制到 QX 的本地 Scripts 目录**；保留原脚本内容，没有兼容壳。重写引用的是这些本地文件名，不会随上游悄悄更新。
-- `ready/routing.rules`：另存的分流，内容无段头，粘贴至 QX `[filter_local]`，不导入重写。
+- `ready/Rule/Converted.rules`：另存的分流，内容无段头，粘贴至 QX `[filter_local]`，不导入重写。
 - `optional/15-12123.DISABLED.txt`、`optional/16-bilibili.DISABLED.txt`：全部注释的人工核对材料，不能直接启用。`optional/12123-original.js` 是存在日志隐私风险的原件，未放进 ready。
 - `audit/scripts.md`：每个 Script 条目的类型、来源、下载文件、SHA256、API 与 binary/argument 标记；每条脚本的功能判定结合下面对应模块说明阅读。
 - `script-inventory.json`：25 个唯一远端脚本来源中成功下载 **23 个**；高德原脚本 TLS 验证失败，京东脚本 HTTP 403，均未关闭 TLS 校验或绕过访问限制。
@@ -36,7 +36,7 @@ QX 手册明确支持 `$task.fetch`、`$prefs`、`$notify` 和对应重写上下
 
 ### 01 Reloc Anti-Snapback — 可直接转（仅分流）
 
-原模块未声明作者。原始 2 条 `DOMAIN ... REJECT` → 2 条 `host ... reject`，在 `routing.rules`。没有 URL 重写、脚本或 MITM。会阻断 Apple 定位校验域名，可能影响位置功能；不保证任何虚拟定位效果。
+原模块未声明作者。原始 2 条 `DOMAIN ... REJECT` → 2 条 `host ... reject`，在 `Rule/Converted.rules`。没有 URL 重写、脚本或 MITM。会阻断 Apple 定位校验域名，可能影响位置功能；不保证任何虚拟定位效果。
 
 ### 02 搜图神器 — 可直接转（1 条重写）
 
