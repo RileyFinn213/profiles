@@ -13,6 +13,18 @@ function draw(rows,stale){
  const hot=r=>fresh(r)&&[r.cpu,r.mem,r.disk].some(v=>Number.isFinite(v)&&v>=90);
  const remaining=r=>r.expiry?(Date.parse(r.expiry+'T00:00:00Z')-Date.UTC(new Date(now).getUTCFullYear(),new Date(now).getUTCMonth(),new Date(now).getUTCDate()))/86400000:Infinity;
  const tail=stale?['缓存 · 刷新失败']:[];
+ if(a.node==='all'){
+  const off=rows.filter(r=>!fresh(r)),lines=[];
+  const order={AWS:0,PC:1,DR:2};
+  for(const r of [...rows].sort((x,y)=>(order[x.name]??9)-(order[y.name]??9))){
+   const flag={AWS:'🇸🇬',PC:'🇩🇪',DR:'🇺🇸'}[r.name]||'',pr=ratio(r);
+   lines.push(flag+' '+r.name+(fresh(r)?'':' · 离线')+' · '+(pr===null?'流量未上报':`${Number((r.used/1e9).toFixed(1))}/${r.limit/1e9}GB (${pr.toFixed(1)}%)`)+(r.resetDay?` · ${r.resetDay}日重置`:''));
+   lines.push(`CPU ${pct(r.cpu)} · 内存 ${pct(r.mem)} · 磁盘 ${pct(r.disk)} · ↑${speed(r.up)} ↓${speed(r.down)}`+(r.expiry?` · ${r.expiry}到期`:''));
+  }
+  const warn=rows.some(r=>hot(r)||high(r)||remaining(r)<=14);
+  const t=new Date(Math.max(...rows.map(r=>r.ts||0)));lines.push('更新于 '+String(t.getHours()).padStart(2,'0')+':'+String(t.getMinutes()).padStart(2,'0'));
+  return out(`VPS ${rows.length-off.length}/${rows.length} 在线`,lines.concat(tail),off.length?'error':warn||stale?'alert':'good','globe.asia.australia.fill');
+ }
  if(a.node==='overview'){
   const off=rows.filter(r=>!fresh(r)),lines=[];
   for(const [label,items] of [['离线',off],['资源 ≥90%',rows.filter(hot)],['流量告警',rows.filter(high)],['到期提醒',rows.filter(r=>remaining(r)<=14)]])if(items.length)lines.push(label+'：'+items.map(r=>r.name).join(' · '));
