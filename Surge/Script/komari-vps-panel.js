@@ -17,12 +17,13 @@ function draw(rows,stale){
   const off=rows.filter(r=>!fresh(r)),lines=[];
   const order={AWS:0,PC:1,DR:2};
   for(const r of [...rows].sort((x,y)=>(order[x.name]??9)-(order[y.name]??9))){
+   if(lines.length)lines.push('');
    const flag={AWS:'🇸🇬',PC:'🇩🇪',DR:'🇺🇸'}[r.name]||'',pr=ratio(r);
    lines.push(flag+' '+r.name+(fresh(r)?'':' · 离线')+' · '+(pr===null?'流量未上报':`${Number((r.used/1e9).toFixed(1))}/${r.limit/1e9}GB (${pr.toFixed(1)}%)`)+(r.resetDay?` · ${r.resetDay}日重置`:''));
    lines.push(`CPU ${pct(r.cpu)} · 内存 ${pct(r.mem)} · 磁盘 ${pct(r.disk)} · ↑${speed(r.up)} ↓${speed(r.down)}`+(r.expiry?` · ${r.expiry}到期`:''));
   }
   const warn=rows.some(r=>hot(r)||high(r)||remaining(r)<=14);
-  const t=new Date(Math.max(...rows.map(r=>r.ts||0)));lines.push('更新于 '+String(t.getHours()).padStart(2,'0')+':'+String(t.getMinutes()).padStart(2,'0'));
+  const t=new Date(Math.max(...rows.map(r=>r.ts||0)));lines.push('','更新于 '+String(t.getHours()).padStart(2,'0')+':'+String(t.getMinutes()).padStart(2,'0'));
   return out(`VPS ${rows.length-off.length}/${rows.length} 在线`,lines.concat(tail),off.length?'error':warn||stale?'alert':'good','globe.asia.australia.fill');
  }
  if(a.node==='overview'){

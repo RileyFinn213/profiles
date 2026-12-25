@@ -8,4 +8,4 @@
 KomariVPS-总览 = script-name=KomariVPS-总览,update-interval=90
 
 [Script]
-KomariVPS-总览 = type=generic,timeout=18,script-path=https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Script/komari-vps-panel.js?v=4,argument=node=all&warn={{{流量告警百分比}}}&url={{{快照地址}}}
+KomariVPS-总览 = type=generic,timeout=18,script-path=https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Script/komari-vps-panel.js?v=5,argument=node=all&warn={{{流量告警百分比}}}&url={{{快照地址}}}
