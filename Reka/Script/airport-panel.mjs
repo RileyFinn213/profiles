@@ -67,13 +67,17 @@ function gradColor(pr) {
   return "#ef4444";
 }
 
-export function buildPanel(name, info, resetDay, stale) {
+function cardShell(children) {
+  return { type: "vstack", spacing: 6, padding: 12, background: "well", cornerRadius: 16, children };
+}
+
+export function buildCard(name, info, resetDay, stale) {
   const used = (Number(info.upload) || 0) + (Number(info.download) || 0);
   const total = Number(info.total) || 0;
   const remaining = Math.max(0, total - used);
   const pr = total > 0 ? (used / total) * 100 : null;
   const tone = gradColor(pr);
-  const lines = [];
+  const lines = [name];
   if (total > 0) {
     lines.push("已用 " + usageGB(used) + " / " + usageGB(total) + "（" + pr.toFixed(0) + "%）");
     lines.push("剩余 " + usageGB(remaining));
@@ -110,26 +114,60 @@ export function buildPanel(name, info, resetDay, stale) {
     text("caption", total > 0 ? "总量 " + usageGB(total) : "总量不限", { color: "secondary" })
   ] });
   for (const m of meta) children.push(text("caption", m, { color: "secondary" }));
+  return { view: cardShell(children), lines, pr, stale: !!stale };
+}
+
+export function errorCard(name, message) {
   return {
-    title: name + " 机场流量",
-    chrome: "minimal",
-    tone: stale ? "warn" : pr !== null && pr >= 90 ? "error" : pr !== null && pr >= 80 ? "warn" : "good",
-    content: lines.join("\n"),
-    view: { type: "vstack", spacing: 8, padding: 12, background: "well", cornerRadius: 16, children }
+    view: cardShell([
+      { type: "hstack", spacing: 8, children: [
+        { type: "icon", symbol: "airplane", size: 18, color: "coral" },
+        text("title", name, { color: "coral", weight: "semibold" }),
+        { type: "spacer" },
+        { type: "badge", text: "获取失败", tone: "error" }
+      ] },
+      text("caption", String(message), { color: "secondary" })
+    ]),
+    lines: [name + " 获取失败：" + String(message)],
+    pr: null,
+    stale: false,
+    error: true
   };
 }
 
-export default async function (ctx) {
-  const args = ctx.args || {};
-  const name = String(args["AIRPORT_NAME_1"] || args["airport-name"] || "lx");
-  const resetDay = Number(args["RESET_DAY_1"] || args["reset-day"]) >= 1 && Number(args["RESET_DAY_1"] || args["reset-day"]) <= 31 ? Number(args["RESET_DAY_1"] || args["reset-day"]) : null;
-  const url = String(args["SUBSCRIPTION_URL_1"] || args["subscription-url"] || "");
-  if (!/^https?:\/\//i.test(url)) {
-    return { title: name + " 机场流量", chrome: "minimal", tone: "warn", content: "请在模块参数里填写订阅 URL（secret）" };
+export function buildPanel(cards) {
+  const worst = cards.reduce((a, c) => (c.pr !== null && (a === null || c.pr > a) ? c.pr : a), null);
+  const anyError = cards.some((c) => c.error);
+  const anyStale = cards.some((c) => c.stale);
+  return {
+    title: "机场流量",
+    chrome: "minimal",
+    tone: anyError || (worst !== null && worst >= 90) ? "error" : anyStale || (worst !== null && worst >= 80) ? "warn" : "good",
+    content: cards.map((c) => c.lines.join("\n")).join("\n\n"),
+    view: { type: "vstack", spacing: 10, children: cards.map((c) => c.view) }
+  };
+}
+
+function readGroups(args) {
+  const groups = [];
+  for (let i = 1; i <= 3; i++) {
+    const legacy = i === 1;
+    const name = String(args["AIRPORT_NAME_" + i] || (legacy ? args["airport-name"] : "") || "").trim();
+    const resetRaw = args["RESET_DAY_" + i] ?? (legacy ? args["reset-day"] : undefined);
+    const resetNum = Number(resetRaw);
+    const resetDay = resetNum >= 1 && resetNum <= 31 ? resetNum : null;
+    const url = String(args["SUBSCRIPTION_URL_" + i] || (legacy ? args["subscription-url"] : "") || "").trim();
+    if (/^https?:\/\//i.test(url)) {
+      groups.push({ index: i, name: name || "机场 " + i, resetDay, url });
+    }
   }
-  const cacheKey = "airport-traffic:" + name;
+  return groups;
+}
+
+async function fetchGroup(g) {
+  const cacheKey = "airport-traffic:" + g.name + (g.index > 1 ? "#" + g.index : "");
   try {
-    const res = await reka.fetch(url, {
+    const res = await reka.fetch(g.url, {
       timeout: 15,
       headers: { "User-Agent": "Clash/1.18.0", Accept: "*/*", "Accept-Encoding": "identity" }
     });
@@ -143,21 +181,33 @@ export default async function (ctx) {
     if (!info) throw new Error("HTTP " + res.status + " 无流量头");
     info.t = Date.now();
     try { await reka.store.setJSON(cacheKey, info); } catch (e) { /* ignore */ }
-    return buildPanel(name, info, resetDay, false);
+    return buildCard(g.name, info, g.resetDay, false);
   } catch (e) {
     try {
       const cached = await reka.store.getJSON(cacheKey);
       if (cached && (cached.total || cached.upload || cached.download)) {
-        return buildPanel(name, cached, resetDay, true);
+        return buildCard(g.name, cached, g.resetDay, true);
       }
     } catch (err) { /* no cache */ }
+    return errorCard(g.name, (e && e.message) || e);
+  }
+}
+
+export default async function (ctx) {
+  const groups = readGroups(ctx.args || {});
+  if (!groups.length) {
     return {
-      title: name + " 机场流量", chrome: "minimal", tone: "error",
-      content: "获取失败：" + String((e && e.message) || e),
-      view: { type: "vstack", spacing: 6, padding: 12, background: "well", cornerRadius: 16, children: [
-        text("headline", "获取失败", { color: "coral", weight: "semibold" }),
-        text("caption", String((e && e.message) || e), { color: "secondary" })
-      ] }
+      title: "机场流量", chrome: "minimal", tone: "warn",
+      content: "请在模块参数里填写订阅 URL（secret），最多可填 3 家机场",
+      view: { type: "vstack", spacing: 10, children: [cardShell([
+        { type: "hstack", spacing: 8, children: [
+          { type: "icon", symbol: "airplane", size: 18, color: "aqua" },
+          text("title", "机场流量", { color: "aqua", weight: "semibold" })
+        ] },
+        text("caption", "请在模块参数里填写订阅 URL（secret），最多可填 3 家机场", { color: "secondary" })
+      ])] }
     };
   }
+  const cards = await Promise.all(groups.map(fetchGroup));
+  return buildPanel(cards);
 }
