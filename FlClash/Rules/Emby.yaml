@@ -28,6 +28,7 @@ payload:
   - "DOMAIN-SUFFIX,xsz102.com"
   - "DOMAIN-SUFFIX,jugaoqing.com"
   - "DOMAIN-SUFFIX,tuxianimg.com"
+  - "DOMAIN-SUFFIX,aurx.top"
   - "IP-CIDR,23.224.44.130/32,no-resolve"
   - "IP-CIDR,110.42.3.227/32,no-resolve"
   - "IP-CIDR,198.16.60.3/32,no-resolve"

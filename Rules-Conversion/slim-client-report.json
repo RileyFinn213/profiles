@@ -264,13 +264,13 @@
     },
     "rejectAd": {
       "source": "Surge/Rules/rejectAd.list",
-      "source_rules": 1997,
-      "Loon": 1997,
-      "Stash": 1997,
-      "FlClash": 1997,
-      "Egern_normal": 1997,
+      "source_rules": 2000,
+      "Loon": 2000,
+      "Stash": 2000,
+      "FlClash": 2000,
+      "Egern_normal": 2000,
       "Egern_no_resolve": 0,
-      "QuantumultX": 1997
+      "QuantumultX": 2000
     },
     "SystemOTA": {
       "source": "Surge/Rules/SystemOTA.list",
@@ -294,13 +294,13 @@
     },
     "Emby": {
       "source": "Surge/Rules/Emby.list",
-      "source_rules": 32,
-      "Loon": 32,
-      "Stash": 32,
-      "FlClash": 32,
-      "Egern_normal": 27,
+      "source_rules": 33,
+      "Loon": 33,
+      "Stash": 33,
+      "FlClash": 33,
+      "Egern_normal": 28,
       "Egern_no_resolve": 5,
-      "QuantumultX": 32
+      "QuantumultX": 33
     },
     "TMDB": {
       "source": "Surge/Rules/TMDB.list",

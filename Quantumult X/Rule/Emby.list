@@ -28,6 +28,7 @@ host-suffix, lmentor.dpdns.org, proxy
 host-suffix, xsz102.com, proxy
 host-suffix, jugaoqing.com, proxy
 host-suffix, tuxianimg.com, proxy
+host-suffix, aurx.top, proxy
 ip-cidr, 23.224.44.130/32, proxy
 ip-cidr, 110.42.3.227/32, proxy
 ip-cidr, 198.16.60.3/32, proxy
