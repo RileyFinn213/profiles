@@ -1,0 +1,89 @@
+# Reka 现行配置 rules 段单行规则（2026-12-29 提取，87 条）
+# 只含规则行：目标为策略组/出口名，规则集引用见 ../README.md
+IP-CIDR, 17.0.0.0/8, direct, no-resolve
+DOMAIN-SUFFIX, crashlytics.com, direct
+DOMAIN, seed-sequoia.siri.apple.com, direct
+DOMAIN-SUFFIX, sequoia.apple.com, direct
+DOMAIN-SUFFIX, muse.ai, ai
+DOMAIN-SUFFIX, drivemby.com, direct
+DOMAIN-KEYWORD, 115899, pc-de-festival-snell
+DOMAIN, cdn.coderelay.cn, direct
+DOMAIN, coderelay.cn, ai
+DOMAIN, liangxin.xyz, sg
+DOMAIN-SUFFIX, ping0.cc, manual
+DOMAIN-KEYWORD, vvebo, direct
+DOMAIN-KEYWORD, danmu, direct
+DOMAIN, iosapps.itunes.apple.com, manual
+DOMAIN-SUFFIX, tailscale.com, direct
+DOMAIN-SUFFIX, tail95f4d9.ts.net, ts-komari
+IP-CIDR, 100.64.0.0/10, ts-komari, no-resolve
+DOMAIN-SUFFIX, scontent-vie1-1.xx.fbcdn.net, private
+DOMAIN-SUFFIX, meituan.com, direct
+DOMAIN-KEYWORD, imazing, direct
+DOMAIN-SUFFIX, nssurge.com, manual
+DOMAIN, www.91porn.com, manual
+DOMAIN-SUFFIX, btc620.com, manual
+DOMAIN-SUFFIX, nektony.com, reject
+DOMAIN-SUFFIX, charliemonroe.net, reject
+DOMAIN, jable.tv, hk
+DOMAIN-KEYWORD, javdb, hk
+DOMAIN, surrit.com, direct
+DOMAIN-KEYWORD, syemby, sg
+DOMAIN, dash-s3-n50-fr-cdn.eporner.com, hk
+DOMAIN-SUFFIX, eporner.com, sg
+DOMAIN-KEYWORD, javday7, direct
+DOMAIN-KEYWORD, jdbstatic, direct
+DOMAIN-SUFFIX, missav.ai, sg
+DOMAIN-SUFFIX, fourhoi.com, sg
+DOMAIN-SUFFIX, pics.dmm.co.jp, jp
+DOMAIN-SUFFIX, awsimgsrc.dmm.co.jp, jp
+DOMAIN-SUFFIX, image.mgstage.com, sg
+DOMAIN-SUFFIX, javtrailers.com, sg
+DOMAIN-SUFFIX, javp.cc.cd, sg
+IP-CIDR, 192.168.1.120/32, direct, no-resolve
+IP-CIDR, 192.168.0.0/16, direct, no-resolve
+IP-CIDR, 10.0.0.0/8, direct, no-resolve
+IP-CIDR, 172.16.0.0/12, direct, no-resolve
+DOMAIN, cu-cn-north00002.gala.convection.cn, direct
+DOMAIN-SUFFIX, cm.steampowered.com, direct
+DOMAIN-SUFFIX, steampowered.com, select
+DOMAIN-SUFFIX, steamcommunity.com, select
+DOMAIN, appldnld.apple.com.edgesuite.net, apple
+RULE-SET, lan, direct
+RULE-SET, systemota, reject
+RULE-SET, rejectad, cleanup
+RULE-SET, reading, direct
+RULE-SET, tmdb, tmdb
+RULE-SET, domestic-social-ip-cidr, landing, no-resolve
+RULE-SET, domestic-social-domain, landing
+RULE-SET, emby, emby
+RULE-SET, rex, tmdb
+RULE-SET, openai, ai
+RULE-SET, claude, ai
+RULE-SET, gemini, ai
+RULE-SET, ai-other, ai
+RULE-SET, netflix, netflix
+RULE-SET, youtube, youtube
+RULE-SET, spotify, spotify
+RULE-SET, tiktok, tiktok
+RULE-SET, bilibili, bilibili
+RULE-SET, speedtest, speedtest
+RULE-SET, bahamut, tw
+RULE-SET, social, social
+RULE-SET, streaming, streaming
+RULE-SET, direct-exceptions, direct
+RULE-SET, gaming, gaming
+RULE-SET, github, github
+RULE-SET, paypal, paypal
+RULE-SET, google, google
+RULE-SET, microsoft, microsoft
+RULE-SET, apple, apple
+RULE-SET, china, direct
+RULE-SET, pixiv, select
+RULE-SET, lsp, select
+RULE-SET, substore, select
+RULE-SET, proxy, select
+IP-CIDR, 91.108.56.105/32, social, no-resolve
+RULE-SET, telegram-ip, social, no-resolve
+GEOIP, CN, direct, no-resolve
+MATCH, final

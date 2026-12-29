@@ -1,0 +1,193 @@
+schema-version: 1
+kind: module
+meta:
+  id: rileyfinn213.airport-traffic
+  name:
+    zh-Hans: 机场流量
+    en: Airport Traffic
+  description: 读取订阅响应头 subscription-userinfo，原生面板显示剩余流量、已用/总量、重置日与到期。
+  version: 1.0.0
+  author: RileyFinn213
+  homepage: https://github.com/RileyFinn213/profiles
+  icon: airplane
+  category: network
+  tags: [airport, traffic, panel]
+  platforms: [ios, macos]
+arguments:
+  airport-name:
+    type: string
+    default: lx
+    label: 机场名
+  reset-day:
+    type: number
+    default: 18
+    min: 1
+    max: 31
+    label: 重置日
+    description: 每月流量重置的日期。
+  subscription-url:
+    type: secret
+    label: 订阅 URL
+    description: 订阅链接，secret 类型，只存本机钥匙串，不进仓库。
+scripts:
+  - id: airport-traffic-panel
+    name: 机场流量
+    on: panel
+    api: reka/1
+    timeout: 20
+    code: |
+      const GB = 1000000000;
+
+      function pad(n) { return n < 10 ? "0" + n : "" + n; }
+      function ymd(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+      function usageGB(v) { return (Math.max(0, Number(v) || 0) / GB).toFixed(1) + " GB"; }
+      function text(style, value, extra) {
+        return Object.assign({ type: "text", style, text: value }, extra || {});
+      }
+      function headerValue(headers, key) {
+        if (!headers) return "";
+        if (typeof headers.get === "function") {
+          const v = headers.get(key);
+          if (v) return v;
+        }
+        if (typeof headers.toObject === "function") headers = headers.toObject();
+        const lk = key.toLowerCase();
+        for (const k in headers) if (String(k).toLowerCase() === lk) return headers[k];
+        return "";
+      }
+      function parseUserInfo(s) {
+        const o = {};
+        String(s || "").split(";").forEach((seg) => {
+          const i = seg.indexOf("=");
+          if (i < 0) return;
+          const k = seg.slice(0, i).trim().toLowerCase();
+          const v = seg.slice(i + 1).trim();
+          if (/^\d+$/.test(v)) o[k] = parseInt(v, 10);
+        });
+        return o;
+      }
+      function resetInfo(day) {
+        const now = new Date();
+        const y = now.getFullYear(), m = now.getMonth(), d = now.getDate();
+        const dayCur = Math.min(day, new Date(y, m + 1, 0).getDate());
+        let next, days;
+        if (d <= dayCur) {
+          next = new Date(y, m, dayCur);
+          days = dayCur - d;
+        } else {
+          const nd = Math.min(day, new Date(y, m + 2, 0).getDate());
+          next = new Date(y, m + 1, nd);
+          days = Math.round((next - new Date(y, m, d)) / 86400000);
+        }
+        return { date: next, days };
+      }
+      function expireOf(v) {
+        let t = Number(v) || 0;
+        if (t <= 0) return null;
+        if (t > 1e12) t = Math.floor(t / 1000);
+        const d = new Date(t * 1000);
+        return isNaN(d.getTime()) || d.getFullYear() < 2000 ? null : d;
+      }
+
+      export function buildPanel(name, info, resetDay, stale) {
+        const used = (Number(info.upload) || 0) + (Number(info.download) || 0);
+        const total = Number(info.total) || 0;
+        const remaining = Math.max(0, total - used);
+        const pr = total > 0 ? (used / total) * 100 : null;
+        const tone = pr !== null && pr >= 90 ? "coral" : pr !== null && pr >= 80 ? "ember" : "tide";
+        const lines = [];
+        if (total > 0) {
+          lines.push("已用 " + usageGB(used) + " / " + usageGB(total) + "（" + pr.toFixed(0) + "%）");
+          lines.push("剩余 " + usageGB(remaining));
+        } else {
+          lines.push("已用 " + usageGB(used) + " · 总量不限");
+        }
+        const meta = [];
+        if (resetDay) {
+          const ri = resetInfo(resetDay);
+          meta.push("每月 " + resetDay + " 日重置 · 下次 " + ymd(ri.date) + "（" + ri.days + " 天后）");
+        }
+        const exp = expireOf(info.expire);
+        if (exp) meta.push("到期 " + ymd(exp));
+        if (stale) meta.push("缓存数据，本次更新失败");
+        lines.push(...meta);
+        const children = [
+          { type: "hstack", spacing: 8, children: [
+            { type: "icon", symbol: "airplane", size: 18, color: "aqua" },
+            text("title", name, { color: "aqua", weight: "semibold" }),
+            { type: "spacer" },
+            { type: "badge", text: resetDay ? resetDay + " 日重置" : "流量", tone: "neutral" }
+          ] },
+          text("caption", "REMAINING", { color: "secondary" }),
+          { type: "hstack", spacing: 8, align: "firstTextBaseline", children: [
+            text("hero", total > 0 ? usageGB(remaining) : "不限量", { color: tone, weight: "bold", monospacedDigits: true }),
+            { type: "spacer" },
+            text("headline", pr === null ? "--" : pr.toFixed(1) + "%", { color: tone, monospacedDigits: true })
+          ] }
+        ];
+        if (pr !== null) children.push({ type: "progress", value: Math.min(1, Math.max(0, pr / 100)), height: 6, tone });
+        children.push({ type: "hstack", spacing: 8, children: [
+          text("caption", "已用 " + usageGB(used), { color: "secondary" }),
+          { type: "spacer" },
+          text("caption", total > 0 ? "总量 " + usageGB(total) : "总量不限", { color: "secondary" })
+        ] });
+        for (const m of meta) children.push(text("caption", m, { color: "secondary" }));
+        return {
+          title: name + " 机场流量",
+          chrome: "minimal",
+          tone: stale ? "warn" : pr !== null && pr >= 90 ? "error" : pr !== null && pr >= 80 ? "warn" : "good",
+          content: lines.join("\n"),
+          view: { type: "vstack", spacing: 8, padding: 12, background: "well", cornerRadius: 16, children }
+        };
+      }
+
+      export default async function (ctx) {
+        const args = ctx.args || {};
+        const name = String(args["airport-name"] || "lx");
+        const resetDay = Number(args["reset-day"]) >= 1 && Number(args["reset-day"]) <= 31 ? Number(args["reset-day"]) : null;
+        const url = String(args["subscription-url"] || "");
+        if (!/^https?:\/\//i.test(url)) {
+          return { title: name + " 机场流量", chrome: "minimal", tone: "warn", content: "请在模块参数里填写订阅 URL（secret）" };
+        }
+        const cacheKey = "airport-traffic:" + name;
+        try {
+          const res = await reka.fetch(url, {
+            timeout: 15,
+            headers: { "User-Agent": "Clash/1.18.0", Accept: "*/*", "Accept-Encoding": "identity" }
+          });
+          let info = parseUserInfo(
+            headerValue(res.headers, "subscription-userinfo") ||
+            headerValue(res.headers, "userinfo") ||
+            headerValue(res.headers, "x-userinfo") ||
+            headerValue(res.headers, "traffic-userinfo")
+          );
+          if (info.total === undefined && info.download === undefined && info.upload === undefined) info = null;
+          if (!info) throw new Error("HTTP " + res.status + " 无流量头");
+          info.t = Date.now();
+          try { await reka.store.setJSON(cacheKey, info); } catch (e) { /* ignore */ }
+          return buildPanel(name, info, resetDay, false);
+        } catch (e) {
+          try {
+            const cached = await reka.store.getJSON(cacheKey);
+            if (cached && (cached.total || cached.upload || cached.download)) {
+              return buildPanel(name, cached, resetDay, true);
+            }
+          } catch (err) { /* no cache */ }
+          return {
+            title: name + " 机场流量", chrome: "minimal", tone: "error",
+            content: "获取失败：" + String((e && e.message) || e),
+            view: { type: "vstack", spacing: 6, padding: 12, background: "well", cornerRadius: 16, children: [
+              text("headline", "获取失败", { color: "coral", weight: "semibold" }),
+              text("caption", String((e && e.message) || e), { color: "secondary" })
+            ] }
+          };
+        }
+      }
+panels:
+  - id: airport-traffic
+    title: 机场流量
+    content: Tap to refresh
+    icon: airplane
+    tone: neutral
+    script: airport-traffic-panel
+    interval: 600
