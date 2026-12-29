@@ -209,7 +209,6 @@ scripts:
           title: "机场流量",
           chrome: "minimal",
           tone: anyError || (worst !== null && worst >= 90) ? "error" : anyStale || (worst !== null && worst >= 80) ? "warn" : "good",
-          content: cards.map((c) => c.lines.join("\n")).join("\n\n"),
           view: { type: "vstack", spacing: 10, children: cards.map((c) => c.view) }
         };
       }

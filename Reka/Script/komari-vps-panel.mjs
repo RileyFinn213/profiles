@@ -177,7 +177,6 @@ export function buildPanel(rows, warnAt, stale, now) {
     title: "VPS " + online + "/" + sorted.length + " 在线",
     chrome: "minimal",
     tone: online < sorted.length ? "error" : anyWarn || stale ? "warn" : "good",
-    content: lines.join("\n"),
     view: { type: "vstack", spacing: 10, children: [
       { type: "hstack", spacing: 8, children: [
         { type: "icon", symbol: "server.rack", size: 18, color: "aqua" },
