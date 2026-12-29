@@ -6,7 +6,7 @@ meta:
     zh-Hans: Komari VPS 状态
     en: Komari VPS Status
   description: 读取 Komari JSON 快照，原生面板显示 AWS/PC/DR 流量、资源、速率与到期。
-  version: 1.2.0
+  version: 1.3.0
   author: RileyFinn213
   homepage: https://github.com/RileyFinn213/profiles
   icon: server.rack
@@ -92,15 +92,55 @@ scripts:
       }
       function cell(label, pr, sub, color) {
         const kids = [
-          { type: "hstack", spacing: 4, children: [
-            text("micro", label, { color: "secondary" }),
-            { type: "spacer" },
-            text("body", pct1(pr), { color: color || "aqua", weight: "semibold", monospacedDigits: true })
-          ] }
+          text("caption", label + "  " + pct1(pr), { color: color || "aqua", weight: "semibold", monospacedDigits: true })
         ];
         if (Number.isFinite(pr)) kids.push({ type: "progress", value: Math.min(1, Math.max(0, pr / 100)), height: 4, color: color || "#14b8a6", tone: "tide" });
         kids.push(text("micro", sub, { color: "secondary", monospacedDigits: true }));
         return { type: "vstack", spacing: 4, padding: 8, background: "frost", cornerRadius: 10, children: kids };
+      }
+      // 三网（网页版顺序/配色：联通红、电信蓝、移动绿）
+      const CARRIERS = [["unicom", "🔴 联通"], ["telecom", "🔵 电信"], ["mobile", "🟢 移动"]];
+      function latColor(v) {
+        if (!Number.isFinite(v)) return "#6b7280";
+        return v < 100 ? "#22c55e" : v < 180 ? "#84cc16" : v < 250 ? "#eab308" : "#ef4444";
+      }
+      function lossColor(v) {
+        if (!Number.isFinite(v)) return "#6b7280";
+        if (v <= 0) return "#22c55e";
+        const t = Math.min(1, v / 50), c0 = [234, 179, 8], c1 = [239, 68, 68];
+        return "#" + c0.map((x, i) => Math.round(x + (c1[i] - x) * t).toString(16).padStart(2, "0")).join("");
+      }
+      function histBars(hist, kind, latest) {
+        const arr = Array.isArray(hist) ? hist.slice(-24) : [];
+        while (arr.length < 24) arr.unshift(-1);
+        const values = arr.map((v) => {
+          if (!Number.isFinite(v) || v < 0) return 0;
+          return kind === "lat" ? Math.min(300, Math.max(12, v)) : Math.max(12, Math.min(100, v));
+        });
+        return { type: "bars", values, height: 16, highlightLast: true,
+          color: kind === "lat" ? latColor(latest) : lossColor(latest),
+          padding: 6, background: "frost", cornerRadius: 8 };
+      }
+      function pingGrid(r) {
+        const ping = r.ping || {}, loss = r.pingLoss || {};
+        const has = CARRIERS.some(([k]) => Number.isFinite(ping[k]) || Number.isFinite(loss[k]) ||
+          (Array.isArray((r.pingHist || {})[k]) && r.pingHist[k].some((v) => v >= 0)));
+        if (!has) return null;
+        const kids = [
+          text("caption", "延迟 · 三网", { weight: "semibold", padding: 6, background: "frost", cornerRadius: 8 }),
+          text("caption", "丢包 · 三网", { weight: "semibold", padding: 6, background: "frost", cornerRadius: 8 })
+        ];
+        for (const [k, label] of CARRIERS) {
+          kids.push(
+            text("caption", label + "  " + (Number.isFinite(ping[k]) ? ping[k] + " ms" : "--"),
+              { monospacedDigits: true, padding: 6, background: "frost", cornerRadius: 8 }),
+            text("caption", label + "  " + (Number.isFinite(loss[k]) ? loss[k].toFixed(1) + "%" : "--"),
+              { monospacedDigits: true, padding: 6, background: "frost", cornerRadius: 8 }),
+            histBars((r.pingHist || {})[k], "lat", ping[k]),
+            histBars((r.pingLossHist || {})[k], "loss", loss[k])
+          );
+        }
+        return { type: "grid", columns: 2, spacing: 6, children: kids };
       }
 
       export function buildPanel(rows, warnAt, stale, now) {
@@ -120,8 +160,10 @@ scripts:
           const dReset = daysToReset(r.resetDay, now);
           const dExpiry = daysToExpiry(r.expiry, now);
           const ping = r.ping || {};
-          const pingLine = ["telecom", "unicom", "mobile"].some((k) => Number.isFinite(ping[k]))
-            ? "三网延迟 电信 " + (ping.telecom ?? "--") + "ms · 联通 " + (ping.unicom ?? "--") + "ms · 移动 " + (ping.mobile ?? "--") + "ms"
+          const loss = r.pingLoss || {};
+          const pingLine = CARRIERS.some(([k]) => Number.isFinite(ping[k]))
+            ? "三网 " + CARRIERS.map(([k, label]) => label.slice(2) + " " + (ping[k] ?? "--") + "ms" +
+                (Number.isFinite(loss[k]) ? "/" + loss[k].toFixed(1) + "%" : "")).join(" · ")
             : null;
           const head = flag + " " + r.name + (isFresh ? "" : " · 离线") + " · " +
             (pr === null ? "流量未上报" : gb(r.used) + " / " + gb(r.limit) + " (" + pct1(pr) + ")") +
@@ -141,8 +183,7 @@ scripts:
           const downDisp = pr !== null && upShare !== null ? r.used * (1 - upShare) : r.downTotal;
           const children = [
             { type: "hstack", spacing: 8, children: [
-              text("headline", flag + " " + r.name, { color: "aqua", weight: "semibold" }),
-              { type: "spacer" },
+              text("headline", flag + " " + r.name, { color: "aqua", weight: "semibold", frame: { maxWidth: "infinity" } }),
               { type: "badge", text: isFresh ? "在线 " + (r.uptimeDays ?? "--") + " 天" : "离线", tone: isFresh ? "good" : "error" }
             ] },
             { type: "grid", columns: 2, spacing: 8, children: [
@@ -154,22 +195,14 @@ scripts:
             text("caption",
               "↑" + speed(r.up) + "  ↓" + speed(r.down) +
               " · 累计 ↑" + gb(upDisp) + " ↓" + gb(downDisp) +
-              " · TCP " + (r.tcp ?? "--") + " · UDP " + (r.udp ?? "--") + " · 进程 " + (r.proc ?? "--"),
-              { color: "secondary", monospacedDigits: true })
+              " · TCP " + (r.tcp ?? "--") + " · UDP " + (r.udp ?? "--") + " · 进程 " + (r.proc ?? "--") +
+              "\n剩余 " + (remain === null ? "--" : gb(remain)) +
+              " · " + (r.resetDay ? r.resetDay + "日重置" + (dReset !== null ? " · 还有 " + dReset + " 天" : "") : "重置日 --") +
+              " · " + (r.expiry ? r.expiry + " 到期" + (dExpiry !== null ? " · 剩 " + dExpiry + " 天" : "") : "到期 --"),
+              { color: "secondary", monospacedDigits: true, lines: 2 })
           ];
-          if (["telecom", "unicom", "mobile"].some((k) => Number.isFinite(ping[k]))) {
-            const loss = r.pingLoss || {};
-            const seg = (label, k) => label + " " + (ping[k] ?? "--") + "ms" +
-              (Number.isFinite(loss[k]) ? "/" + loss[k].toFixed(1) + "%" : "");
-            children.push(text("caption",
-              "三网延迟 " + seg("电信", "telecom") + " · " + seg("联通", "unicom") + " · " + seg("移动", "mobile"),
-              { color: "secondary", monospacedDigits: true }));
-          }
-          children.push(text("caption",
-            "剩余 " + (remain === null ? "--" : gb(remain)) +
-            " · " + (r.resetDay ? r.resetDay + "日重置" + (dReset !== null ? " · 还有 " + dReset + " 天" : "") : "重置日 --") +
-            " · " + (r.expiry ? r.expiry + " 到期" + (dExpiry !== null ? " · 剩 " + dExpiry + " 天" : "") : "到期 --"),
-            { color: "secondary", monospacedDigits: true }));
+          const pg = pingGrid(r);
+          if (pg) children.push(pg);
           cards.push({ type: "vstack", spacing: 8, padding: 12, background: "well", cornerRadius: 16, children });
         }
         lines.push("", "更新于 " + updated);
@@ -183,8 +216,7 @@ scripts:
           view: { type: "vstack", spacing: 10, children: [
             { type: "hstack", spacing: 8, children: [
               { type: "icon", symbol: "server.rack", size: 18, color: "aqua" },
-              text("title", "VPS " + online + "/" + sorted.length + " 在线", { color: "aqua", weight: "semibold" }),
-              { type: "spacer" },
+              text("title", "VPS " + online + "/" + sorted.length + " 在线", { color: "aqua", weight: "semibold", frame: { maxWidth: "infinity" } }),
               { type: "badge", text: (stale ? "缓存 " : "") + updated, tone: stale ? "warn" : "neutral" }
             ] },
             ...cards
@@ -196,7 +228,7 @@ scripts:
         const url = String((ctx.args || {})["snapshot-url"] || "");
         const warnAt = Number((ctx.args || {}).warn) || 80;
         const now = Date.now();
-        const cacheKey = "komari-snapshot:" + url;
+        const cacheKey = "komari-snapshot-v2:" + url;
         if (!/^https:\/\//i.test(url)) {
           return { title: "VPS 状态", chrome: "minimal", tone: "warn", content: "请设置模块参数「快照地址」" };
         }
