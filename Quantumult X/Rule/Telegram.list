@@ -2,10 +2,6 @@
 # Generated from published slim rules; keep upstream attribution.
 # Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
 host-suffix, cdn-telegram.org, proxy
-host-suffix, comments.app, proxy
-host-suffix, graph.org, proxy
-host-suffix, legra.ph, proxy
-host-suffix, quiz.directory, proxy
 host-suffix, t.me, proxy
 host-suffix, tdesktop.com, proxy
 host-suffix, telega.one, proxy
@@ -17,18 +13,22 @@ host-suffix, telegram.org, proxy
 host-suffix, telegram.space, proxy
 host-suffix, telesco.pe, proxy
 host-suffix, tg.dev, proxy
+host-suffix, comments.app, proxy
+host-suffix, graph.org, proxy
+host-suffix, legra.ph, proxy
+host-suffix, quiz.directory, proxy
 host-suffix, tx.me, proxy
-ip-cidr, 149.154.160.0/20, proxy
-ip-cidr, 185.76.151.0/24, proxy
-ip-cidr, 91.105.192.0/23, proxy
-ip-cidr, 91.108.12.0/22, proxy
-ip-cidr, 91.108.16.0/22, proxy
-ip-cidr, 91.108.20.0/22, proxy
-ip-cidr, 91.108.4.0/22, proxy
 ip-cidr, 91.108.56.0/22, proxy
+ip-cidr, 91.108.4.0/22, proxy
 ip-cidr, 91.108.8.0/22, proxy
-ip6-cidr, 2001:67c:4e8::/48, proxy
-ip6-cidr, 2001:b28:f23c::/48, proxy
+ip-cidr, 91.108.16.0/22, proxy
+ip-cidr, 91.108.12.0/22, proxy
+ip-cidr, 149.154.160.0/20, proxy
+ip-cidr, 91.105.192.0/23, proxy
+ip-cidr, 91.108.20.0/22, proxy
+ip-cidr, 185.76.151.0/24, proxy
 ip6-cidr, 2001:b28:f23d::/48, proxy
 ip6-cidr, 2001:b28:f23f::/48, proxy
+ip6-cidr, 2001:67c:4e8::/48, proxy
+ip6-cidr, 2001:b28:f23c::/48, proxy
 ip6-cidr, 2a0a:f280::/32, proxy

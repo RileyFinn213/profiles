@@ -3,10 +3,6 @@
 {
   "domain_suffix_set": [
     "cdn-telegram.org",
-    "comments.app",
-    "graph.org",
-    "legra.ph",
-    "quiz.directory",
     "t.me",
     "tdesktop.com",
     "telega.one",
@@ -18,6 +14,10 @@
     "telegram.space",
     "telesco.pe",
     "tg.dev",
+    "comments.app",
+    "graph.org",
+    "legra.ph",
+    "quiz.directory",
     "tx.me"
   ]
 }

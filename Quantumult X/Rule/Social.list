@@ -10,11 +10,9 @@ host-suffix, bsky.app, proxy
 host-suffix, bsky.network, proxy
 host-suffix, bsky.social, proxy
 host-suffix, buicha.social, proxy
-host-suffix, cdn-telegram.org, proxy
 host-suffix, cdn-vk.net, proxy
 host-suffix, cdn-vk.ru, proxy
 host-suffix, cdninstagram.com, proxy
-host-suffix, comments.app, proxy
 host-suffix, discord.co, proxy
 host-suffix, discord.com, proxy
 host-suffix, discord.gg, proxy
@@ -27,7 +25,6 @@ host-suffix, fb.com, proxy
 host-suffix, fb.me, proxy
 host-suffix, fbcdn.com, proxy
 host-suffix, fbcdn.net, proxy
-host-suffix, graph.org, proxy
 host-suffix, gyutte.site, proxy
 host-suffix, insideok.ru, proxy
 host-suffix, instagr.am, proxy
@@ -36,7 +33,6 @@ host-suffix, joinmastodon.org, proxy
 host-suffix, l-0005.dc-msedge.net, proxy
 host-suffix, l-0005.l-msedge.net, proxy
 host-suffix, labo.wovs.tk, proxy
-host-suffix, legra.ph, proxy
 host-suffix, licdn.com, proxy
 host-suffix, linkedin.at, proxy
 host-suffix, linkedin.com, proxy
@@ -99,7 +95,6 @@ host-suffix, pinimg.com, proxy
 host-suffix, pinit.com, proxy
 host-suffix, pinterest.com, proxy
 host-suffix, pscp.tv, proxy
-host-suffix, quiz.directory, proxy
 host-suffix, redd.it, proxy
 host-suffix, reddit.com, proxy
 host-suffix, redditmedia.com, proxy
@@ -107,17 +102,6 @@ host-suffix, redditstatic.com, proxy
 host-suffix, submarin.online, proxy
 host-suffix, sushi.ski, proxy
 host-suffix, t.co, proxy
-host-suffix, t.me, proxy
-host-suffix, tdesktop.com, proxy
-host-suffix, telega.one, proxy
-host-suffix, telegra.ph, proxy
-host-suffix, telegram-cdn.org, proxy
-host-suffix, telegram.dog, proxy
-host-suffix, telegram.me, proxy
-host-suffix, telegram.org, proxy
-host-suffix, telegram.space, proxy
-host-suffix, telesco.pe, proxy
-host-suffix, tg.dev, proxy
 host-suffix, threads.com, proxy
 host-suffix, threads.net, proxy
 host-suffix, trpger.us, proxy
@@ -128,7 +112,6 @@ host-suffix, twimg.org, proxy
 host-suffix, twitpic.com, proxy
 host-suffix, twitter.com, proxy
 host-suffix, twitter.jp, proxy
-host-suffix, tx.me, proxy
 host-suffix, userapi.com, proxy
 host-suffix, userapi.ru, proxy
 host-suffix, vine.co, proxy

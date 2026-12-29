@@ -15,7 +15,7 @@
     "Surge/Rules/Apple.list",
     "Surge/Rules/PayPal.list",
     "Surge/Rules/Proxy.list",
-    "Surge/Rules/Telegram-IP.list",
+    "Surge/Rules/Telegram.list",
     "Surge/Rules/Social.domainset",
     "Surge/Rules/Streaming.domainset",
     "Surge/Rules/Gaming.domainset",

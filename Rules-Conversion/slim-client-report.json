@@ -142,25 +142,25 @@
       "Egern_no_resolve": 0,
       "QuantumultX": 26659
     },
-    "Telegram-IP": {
-      "source": "Surge/Rules/Telegram-IP.list",
-      "source_rules": 14,
-      "Loon": 14,
-      "Stash": 14,
-      "FlClash": 14,
-      "Egern_normal": 0,
+    "Telegram": {
+      "source": "Surge/Rules/Telegram.list",
+      "source_rules": 31,
+      "Loon": 31,
+      "Stash": 31,
+      "FlClash": 31,
+      "Egern_normal": 17,
       "Egern_no_resolve": 14,
-      "QuantumultX": 14
+      "QuantumultX": 31
     },
     "Social": {
       "source": "Surge/Rules/Social.domainset",
-      "source_rules": 168,
-      "Loon": 168,
-      "Stash": 168,
-      "FlClash": 168,
-      "Egern_normal": 168,
+      "source_rules": 151,
+      "Loon": 151,
+      "Stash": 151,
+      "FlClash": 151,
+      "Egern_normal": 151,
       "Egern_no_resolve": 0,
-      "QuantumultX": 168
+      "QuantumultX": 151
     },
     "Streaming": {
       "source": "Surge/Rules/Streaming.domainset",
