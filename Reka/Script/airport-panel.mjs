@@ -51,12 +51,28 @@ function expireOf(v) {
   return isNaN(d.getTime()) || d.getFullYear() < 2000 ? null : d;
 }
 
+// 流量预警渐变：0% 青绿 → 50% 黄 → 75% 橙 → 90%+ 红，段间线性插值
+const STOPS = [[0, [20, 184, 166]], [50, [234, 179, 8]], [75, [249, 115, 22]], [90, [239, 68, 68]]];
+function gradColor(pr) {
+  if (!Number.isFinite(pr)) return "#14b8a6";
+  const p = Math.min(90, Math.max(0, pr));
+  for (let i = 1; i < STOPS.length; i++) {
+    if (p <= STOPS[i][0]) {
+      const [p0, c0] = STOPS[i - 1], [p1, c1] = STOPS[i];
+      const t = (p - p0) / (p1 - p0);
+      const c = c0.map((v, j) => Math.round(v + (c1[j] - v) * t));
+      return "#" + c.map((v) => v.toString(16).padStart(2, "0")).join("");
+    }
+  }
+  return "#ef4444";
+}
+
 export function buildPanel(name, info, resetDay, stale) {
   const used = (Number(info.upload) || 0) + (Number(info.download) || 0);
   const total = Number(info.total) || 0;
   const remaining = Math.max(0, total - used);
   const pr = total > 0 ? (used / total) * 100 : null;
-  const tone = pr !== null && pr >= 90 ? "coral" : pr !== null && pr >= 80 ? "ember" : "tide";
+  const tone = gradColor(pr);
   const lines = [];
   if (total > 0) {
     lines.push("已用 " + usageGB(used) + " / " + usageGB(total) + "（" + pr.toFixed(0) + "%）");
@@ -87,7 +103,7 @@ export function buildPanel(name, info, resetDay, stale) {
       text("headline", pr === null ? "--" : pr.toFixed(1) + "%", { color: tone, monospacedDigits: true })
     ] }
   ];
-  if (pr !== null) children.push({ type: "progress", value: Math.min(1, Math.max(0, pr / 100)), height: 6, tone });
+  if (pr !== null) children.push({ type: "progress", value: Math.min(1, Math.max(0, pr / 100)), height: 6, color: tone, tone: "tide" });
   children.push({ type: "hstack", spacing: 8, children: [
     text("caption", "已用 " + usageGB(used), { color: "secondary" }),
     { type: "spacer" },
@@ -105,9 +121,9 @@ export function buildPanel(name, info, resetDay, stale) {
 
 export default async function (ctx) {
   const args = ctx.args || {};
-  const name = String(args["airport-name"] || "lx");
-  const resetDay = Number(args["reset-day"]) >= 1 && Number(args["reset-day"]) <= 31 ? Number(args["reset-day"]) : null;
-  const url = String(args["subscription-url"] || "");
+  const name = String(args["AIRPORT_NAME_1"] || args["airport-name"] || "lx");
+  const resetDay = Number(args["RESET_DAY_1"] || args["reset-day"]) >= 1 && Number(args["RESET_DAY_1"] || args["reset-day"]) <= 31 ? Number(args["RESET_DAY_1"] || args["reset-day"]) : null;
+  const url = String(args["SUBSCRIPTION_URL_1"] || args["subscription-url"] || "");
   if (!/^https?:\/\//i.test(url)) {
     return { title: name + " 机场流量", chrome: "minimal", tone: "warn", content: "请在模块参数里填写订阅 URL（secret）" };
   }

@@ -1,7 +1,19 @@
 const ORDER = { AWS: 0, PC: 1, DR: 2 };
 const FLAG = { AWS: "🇸🇬", PC: "🇩🇪", DR: "🇺🇸" };
 
-function pct(x) { return Number.isFinite(x) ? Math.round(x) + "%" : "--"; }
+function pct1(x) { return Number.isFinite(x) ? x.toFixed(1) + "%" : "--"; }
+function gb(bytes) {
+  if (!Number.isFinite(bytes)) return "--";
+  const v = bytes / 1e9;
+  return (v >= 100 ? Math.round(v) : v.toFixed(1)) + " GB";
+}
+function gib(bytes) {
+  if (!Number.isFinite(bytes)) return "--";
+  const v = bytes / 1073741824;
+  return (v >= 10 ? v.toFixed(1) : v.toFixed(2)).replace(/\.?0+$/, "") + " GiB";
+}
+function mb(bytes) { return Number.isFinite(bytes) ? (bytes / 1048576).toFixed(1) + " MB" : "--"; }
+function gbAbs(bytes) { return Number.isFinite(bytes) ? (bytes / 1073741824).toFixed(1) + " GB" : "--"; }
 function speed(x) {
   if (!Number.isFinite(x)) return "--";
   let i = 0;
@@ -14,6 +26,46 @@ function hhmm(ts) {
 }
 function text(style, value, extra) {
   return Object.assign({ type: "text", style, text: value }, extra || {});
+}
+// 流量预警渐变：0% 青绿 → 50% 黄 → 75% 橙 → 90%+ 红，段间线性插值
+const STOPS = [[0, [20, 184, 166]], [50, [234, 179, 8]], [75, [249, 115, 22]], [90, [239, 68, 68]]];
+function gradColor(pr) {
+  if (!Number.isFinite(pr)) return "#14b8a6";
+  const p = Math.min(90, Math.max(0, pr));
+  for (let i = 1; i < STOPS.length; i++) {
+    if (p <= STOPS[i][0]) {
+      const [p0, c0] = STOPS[i - 1], [p1, c1] = STOPS[i];
+      const t = (p - p0) / (p1 - p0);
+      const c = c0.map((v, j) => Math.round(v + (c1[j] - v) * t));
+      return "#" + c.map((v) => v.toString(16).padStart(2, "0")).join("");
+    }
+  }
+  return "#ef4444";
+}
+function daysToReset(resetDay, now) {
+  if (!resetDay) return null;
+  const d = new Date(now); d.setHours(0, 0, 0, 0);
+  let next = new Date(d.getFullYear(), d.getMonth(), resetDay);
+  if (next < d) next = new Date(d.getFullYear(), d.getMonth() + 1, resetDay);
+  return Math.round((next - d) / 86400000);
+}
+function daysToExpiry(expiry, now) {
+  if (!expiry) return null;
+  const d = new Date(now); d.setHours(0, 0, 0, 0);
+  const e = new Date(expiry + "T00:00:00");
+  return Number.isNaN(e.getTime()) ? null : Math.round((e - d) / 86400000);
+}
+function cell(label, pr, sub, color) {
+  const kids = [
+    { type: "hstack", spacing: 4, children: [
+      text("micro", label, { color: "secondary" }),
+      { type: "spacer" },
+      text("body", pct1(pr), { color: color || "aqua", weight: "semibold", monospacedDigits: true })
+    ] }
+  ];
+  if (Number.isFinite(pr)) kids.push({ type: "progress", value: Math.min(1, Math.max(0, pr / 100)), height: 4, color: color || "#14b8a6", tone: "tide" });
+  kids.push(text("micro", sub, { color: "secondary", monospacedDigits: true }));
+  return { type: "vstack", spacing: 4, padding: 8, background: "frost", cornerRadius: 10, children: kids };
 }
 
 export function buildPanel(rows, warnAt, stale, now) {
@@ -28,31 +80,62 @@ export function buildPanel(rows, warnAt, stale, now) {
     const pr = ratio(r);
     const isFresh = fresh(r);
     const flag = FLAG[r.name] || "";
-    const traffic = pr === null
-      ? "流量未上报"
-      : Number((r.used / 1e9).toFixed(1)) + "/" + r.limit / 1e9 + " GB";
-    const head = flag + " " + r.name + (isFresh ? "" : " · 离线") + " · " + traffic +
-      (pr === null ? "" : " (" + pr.toFixed(1) + "%)") + (r.resetDay ? " · " + r.resetDay + "日重置" : "");
-    const detail = "CPU " + pct(r.cpu) + " · 内存 " + pct(r.mem) + " · 磁盘 " + pct(r.disk) +
-      " · ↑" + speed(r.up) + " ↓" + speed(r.down) + (r.expiry ? " · " + r.expiry + "到期" : "");
+    const color = isFresh ? gradColor(pr) : "#f2604c";
+    const remain = pr === null ? null : Math.max(0, r.limit - r.used);
+    const dReset = daysToReset(r.resetDay, now);
+    const dExpiry = daysToExpiry(r.expiry, now);
+    const ping = r.ping || {};
+    const pingLine = ["telecom", "unicom", "mobile"].some((k) => Number.isFinite(ping[k]))
+      ? "三网延迟 电信 " + (ping.telecom ?? "--") + "ms · 联通 " + (ping.unicom ?? "--") + "ms · 移动 " + (ping.mobile ?? "--") + "ms"
+      : null;
+    const head = flag + " " + r.name + (isFresh ? "" : " · 离线") + " · " +
+      (pr === null ? "流量未上报" : gb(r.used) + " / " + gb(r.limit) + " (" + pct1(pr) + ")") +
+      (remain !== null ? " · 剩 " + gb(remain) : "") +
+      (r.resetDay ? " · " + r.resetDay + "日重置" + (dReset !== null ? "(还有" + dReset + "天)" : "") : "");
+    const detail = "CPU " + pct1(r.cpu) + " · 内存 " + pct1(r.mem) + " · 磁盘 " + pct1(r.disk) +
+      " · ↑" + speed(r.up) + " ↓" + speed(r.down) +
+      (Number.isFinite(r.load) ? " · 负载 " + r.load.toFixed(2) : "") +
+      (Number.isFinite(r.proc) ? " · 进程 " + r.proc : "") +
+      (Number.isFinite(r.tcp) ? " · TCP " + r.tcp + " UDP " + (r.udp ?? "--") : "") +
+      (r.expiry ? " · " + r.expiry + "到期" + (dExpiry !== null ? "(剩" + dExpiry + "天)" : "") : "");
     if (lines.length) lines.push("");
-    lines.push(head, detail);
-    const tone = !isFresh ? "coral" : pr !== null && pr >= warnAt ? "ember" : "tide";
+    lines.push(head, detail); if (pingLine) lines.push(pingLine);
+    const upShare = Number.isFinite(r.upTotal) && Number.isFinite(r.downTotal) && r.upTotal + r.downTotal > 0
+      ? r.upTotal / (r.upTotal + r.downTotal) : null;
+    const upDisp = pr !== null && upShare !== null ? r.used * upShare : r.upTotal;
+    const downDisp = pr !== null && upShare !== null ? r.used * (1 - upShare) : r.downTotal;
     const children = [
       { type: "hstack", spacing: 8, children: [
         text("headline", flag + " " + r.name, { color: "aqua", weight: "semibold" }),
         { type: "spacer" },
-        { type: "badge", text: isFresh ? "在线" : "离线", tone: isFresh ? "good" : "error" }
+        { type: "badge", text: isFresh ? "在线 " + (r.uptimeDays ?? "--") + " 天" : "离线", tone: isFresh ? "good" : "error" }
       ] },
-      { type: "hstack", spacing: 8, align: "firstTextBaseline", children: [
-        text("hero", traffic, { color: tone, weight: "bold", monospacedDigits: true }),
-        { type: "spacer" },
-        text("headline", pr === null ? "--" : pr.toFixed(1) + "%", { color: tone, monospacedDigits: true })
-      ] }
+      { type: "grid", columns: 2, spacing: 8, children: [
+        cell("CPU", r.cpu, "负载 " + (Number.isFinite(r.load) ? r.load.toFixed(2) : "--")),
+        cell("内存", r.mem, mb(r.memUsed) + " / " + mb(r.memTotal)),
+        cell("硬盘", r.disk, gbAbs(r.diskUsed) + " / " + gbAbs(r.diskTotal)),
+        cell("累计流量", pr, pr === null ? "未上报" : gb(r.used) + " / " + gb(r.limit), color)
+      ] },
+      text("caption",
+        "↑" + speed(r.up) + "  ↓" + speed(r.down) +
+        " · 累计 ↑" + gb(upDisp) + " ↓" + gb(downDisp) +
+        " · TCP " + (r.tcp ?? "--") + " · UDP " + (r.udp ?? "--") + " · 进程 " + (r.proc ?? "--"),
+        { color: "secondary", monospacedDigits: true })
     ];
-    if (pr !== null) children.push({ type: "progress", value: Math.min(1, Math.max(0, pr / 100)), height: 6, tone });
-    children.push(text("caption", detail, { color: "secondary" }));
-    cards.push({ type: "vstack", spacing: 6, padding: 12, background: "well", cornerRadius: 16, children });
+    if (["telecom", "unicom", "mobile"].some((k) => Number.isFinite(ping[k]))) {
+      const loss = r.pingLoss || {};
+      const seg = (label, k) => label + " " + (ping[k] ?? "--") + "ms" +
+        (Number.isFinite(loss[k]) ? "/" + loss[k].toFixed(1) + "%" : "");
+      children.push(text("caption",
+        "三网延迟 " + seg("电信", "telecom") + " · " + seg("联通", "unicom") + " · " + seg("移动", "mobile"),
+        { color: "secondary", monospacedDigits: true }));
+    }
+    children.push(text("caption",
+      "剩余 " + (remain === null ? "--" : gb(remain)) +
+      " · " + (r.resetDay ? r.resetDay + "日重置" + (dReset !== null ? " · 还有 " + dReset + " 天" : "") : "重置日 --") +
+      " · " + (r.expiry ? r.expiry + " 到期" + (dExpiry !== null ? " · 剩 " + dExpiry + " 天" : "") : "到期 --"),
+      { color: "secondary", monospacedDigits: true }));
+    cards.push({ type: "vstack", spacing: 8, padding: 12, background: "well", cornerRadius: 16, children });
   }
   lines.push("", "更新于 " + updated);
   if (stale) lines.push("缓存 · 刷新失败");
