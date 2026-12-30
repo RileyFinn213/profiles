@@ -304,13 +304,13 @@
     },
     "TMDB": {
       "source": "Surge/Rules/TMDB.list",
-      "source_rules": 8,
-      "Loon": 8,
-      "Stash": 8,
-      "FlClash": 8,
-      "Egern_normal": 8,
+      "source_rules": 13,
+      "Loon": 13,
+      "Stash": 13,
+      "FlClash": 13,
+      "Egern_normal": 13,
       "Egern_no_resolve": 0,
-      "QuantumultX": 8
+      "QuantumultX": 13
     },
     "Rex": {
       "source": "Surge/Rules/Rex.list",

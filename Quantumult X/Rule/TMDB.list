@@ -9,3 +9,8 @@ host-suffix, tmdb.org, proxy
 host, p1.music.126.net, proxy
 host-keyword, trakt, proxy
 host, imdb-video.media-imdb.com, proxy
+host, api.theintrodb.org, proxy
+host, api.introdb.app, proxy
+host, playback.theotherdb.org, proxy
+host, next.xifanacg.com, proxy
+host, subhd.one, proxy

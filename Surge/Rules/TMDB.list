@@ -9,3 +9,8 @@ DOMAIN,p1.music.126.net
 DOMAIN-KEYWORD,trakt
 # IMDb video observed in Rex; follows TMDB policy, direct/proxy comparison pending.
 DOMAIN,imdb-video.media-imdb.com
+DOMAIN,api.theintrodb.org
+DOMAIN,api.introdb.app
+DOMAIN,playback.theotherdb.org
+DOMAIN,next.xifanacg.com
+DOMAIN,subhd.one

@@ -6,7 +6,12 @@
     "tmdb-web-image-prod.b-cdn.net",
     "tmdb.saltpi.cn",
     "p1.music.126.net",
-    "imdb-video.media-imdb.com"
+    "imdb-video.media-imdb.com",
+    "api.theintrodb.org",
+    "api.introdb.app",
+    "playback.theotherdb.org",
+    "next.xifanacg.com",
+    "subhd.one"
   ],
   "domain_suffix_set": [
     "themoviedb.org",
