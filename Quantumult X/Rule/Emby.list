@@ -1,6 +1,7 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Emby.list
 # Generated from published slim rules; keep upstream attribution.
 # Policies are placeholders; set force-policy when importing if needed. QX DNS-resolution behavior is not identical to Surge no-resolve.
+host-suffix, ftp2.eu.org, proxy
 host-suffix, origamiart.fun, proxy
 host-suffix, okemby.org, proxy
 host-suffix, sadchicktv.com, proxy

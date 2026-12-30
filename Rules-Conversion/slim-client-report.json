@@ -294,13 +294,13 @@
     },
     "Emby": {
       "source": "Surge/Rules/Emby.list",
-      "source_rules": 33,
-      "Loon": 33,
-      "Stash": 33,
-      "FlClash": 33,
-      "Egern_normal": 28,
+      "source_rules": 34,
+      "Loon": 34,
+      "Stash": 34,
+      "FlClash": 34,
+      "Egern_normal": 29,
       "Egern_no_resolve": 5,
-      "QuantumultX": 33
+      "QuantumultX": 34
     },
     "TMDB": {
       "source": "Surge/Rules/TMDB.list",

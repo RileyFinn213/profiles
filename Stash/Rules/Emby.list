@@ -1,5 +1,6 @@
 # Source: https://raw.githubusercontent.com/RileyFinn213/profiles/main/Surge/Rules/Emby.list
 # Generated from published slim rules; keep upstream attribution.
+DOMAIN-SUFFIX,ftp2.eu.org
 DOMAIN-SUFFIX,origamiart.fun
 DOMAIN-SUFFIX,okemby.org
 DOMAIN-SUFFIX,sadchicktv.com
